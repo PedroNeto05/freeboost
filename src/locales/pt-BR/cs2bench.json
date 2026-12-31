@@ -1,0 +1,347 @@
+{
+  "full": {
+    "button": "Benchmark completo",
+    "confirm": "Começar",
+    "intro": "Reserve cerca de {{minutes}} min sem usar o PC nem trocar de janela. O CS2 abre e fecha várias vezes. A resolução e os gráficos voltam ao final.",
+    "introUnknown": "Não use o PC nem troque de janela até o teste terminar. O CS2 abre e fecha várias vezes. A resolução e os gráficos voltam ao final.",
+    "levelLabel": "Nível do benchmark",
+    "level": {
+      "quick": {
+        "title": "Rápido",
+        "description": "Normal, Leve e Pesada · {{rounds}} rodadas · ~{{minutes}} min",
+        "short": "Normal, Leve e Pesada"
+      },
+      "detailed": {
+        "title": "Detalhado",
+        "description": "Separa resolução e gráficos · {{rounds}} rodadas · ~{{minutes}} min",
+        "short": "Separa resolução e gráficos"
+      },
+      "maximum": {
+        "title": "Máximo",
+        "description": "Testa cada ajuste gráfico · {{rounds}} rodadas · ~{{minutes}} min",
+        "short": "Testa cada ajuste gráfico"
+      }
+    },
+    "stage": {
+      "normal": "Normal",
+      "light": "Leve",
+      "heavy": "Pesada",
+      "nativeLow": "Nativa · gráficos no mínimo",
+      "lowHigh": "Resolução baixa · gráficos no máximo",
+      "mediumLow": "Resolução intermediária · gráficos no mínimo",
+      "mediumHigh": "Resolução intermediária · gráficos no máximo",
+      "heavyNoMsaa": "Pesada sem MSAA",
+      "heavyLowShadows": "Pesada com sombras no mínimo",
+      "heavyLowShaders": "Pesada com sombreadores no mínimo",
+      "heavyLowTextures": "Pesada com modelos/texturas no mínimo",
+      "heavyLowParticles": "Pesada com partículas no mínimo",
+      "heavyLowAo": "Pesada com oclusão de ambiente no mínimo"
+    },
+    "setting": {
+      "heavyNoMsaa": "MSAA",
+      "heavyLowShadows": "Sombras",
+      "heavyLowShaders": "Sombreadores",
+      "heavyLowTextures": "Modelos / texturas",
+      "heavyLowParticles": "Partículas",
+      "heavyLowAo": "Oclusão de ambiente"
+    },
+    "phase": {
+      "preparing": "Preparando",
+      "launching": "Abrindo o CS2 e carregando o mapa",
+      "benchmarking": "Medindo no mapa",
+      "closing": "Fechando o CS2",
+      "closeManually": "Feche o CS2 para continuar",
+      "finishing": "Restaurando as configurações"
+    },
+    "round": "{{stage}} · Rodada {{round}} de {{total}}",
+    "remaining": "Faltam cerca de {{time}}",
+    "overtime": "Demorando mais que o previsto",
+    "cancelled": "Benchmark completo cancelado. Configurações restauradas.",
+    "closeBody": "O CS2 aberto pelo teste será fechado e suas configurações serão restauradas.",
+    "closing": "Cancelando o benchmark completo e restaurando suas configurações.",
+    "restorePending": "Ainda falta restaurar as configurações de um benchmark completo. Feche o CS2 e tente de novo.",
+    "restore": "Restaurar configurações",
+    "restored": "Configurações do benchmark completo restauradas.",
+    "result": "Resultado do benchmark completo",
+    "partial": "Resultado parcial: {{completed}} de {{planned}} configurações concluídas.",
+    "summaryWithHz": "Normal: {{avg}} FPS de média · {{p1}} de 1% low · monitor de {{hz}}",
+    "summary": "Normal: {{avg}} FPS de média · {{p1}} de 1% low",
+    "monitor": {
+      "headroom": "Bem ajustado para o seu monitor",
+      "dips": "O FPS médio atende aos {{hz}} do monitor, mas cai abaixo disso em momentos pesados",
+      "tight": "O FPS atende aos {{hz}} do monitor com pouca folga",
+      "below": "O FPS fica abaixo dos {{hz}} do monitor",
+      "keep": "Mantenha suas configurações.",
+      "recommended": "Maior qualidade testada dentro da margem da meta de {{targetAvg}} FPS de média e {{targetP1}} de 1% low: {{stage}} ({{avg}} e {{p1}}).",
+      "noneMet": "Nenhuma configuração testada ficou dentro da margem da meta de {{targetAvg}} FPS de média e {{targetP1}} de 1% low."
+    },
+    "verdict": {
+      "gpu": {
+        "title": "A placa de vídeo limita o FPS",
+        "action": "Reduza a resolução ou a qualidade gráfica para ganhar FPS."
+      },
+      "cpu": {
+        "title": "O processador provavelmente limita o FPS",
+        "action": "Feche apps que usam muito o processador. Baixar os gráficos trouxe pouco ganho."
+      },
+      "balanced": {
+        "title": "Placa de vídeo e processador estão próximos do mesmo limite",
+        "action": "Baixar os gráficos trouxe um ganho pequeno."
+      },
+      "fpsCap": {
+        "title": "Pode haver um limite de FPS ativo",
+        "action": "Confira o fps_max, o V-Sync e o limite de FPS do driver antes de testar de novo."
+      },
+      "gpuUnderLoad": {
+        "title": "A placa de vídeo chega ao limite na etapa Pesada",
+        "action": "Mantenha gráficos mais leves para ganhar FPS."
+      },
+      "missingTelemetry": {
+        "title": "Não deu para descobrir o limite",
+        "action": "Faltaram leituras válidas do mapa, da placa de vídeo, do processador ou da memória."
+      },
+      "inconsistent": {
+        "title": "Não deu para descobrir o limite",
+        "action": "As rodadas de pelo menos uma configuração variaram demais.",
+        "stages": "Variou demais: {{stages}}."
+      },
+      "noContrast": {
+        "title": "Não deu para descobrir o limite",
+        "action": "As mudanças de FPS e uso da placa de vídeo ficaram sem um padrão claro."
+      }
+    },
+    "same": "A etapa Normal usou os mesmos ajustes da Leve. A comparação usou a Pesada.",
+    "headroom": "A placa de vídeo ainda tinha folga na etapa Pesada.",
+    "lowRam": "O Windows recorreu ao disco quando faltou RAM. Feche apps que usam muita memória antes de jogar.",
+    "vramFull": "A memória de vídeo quase encheu e o 1% low caiu. Reduza a qualidade das texturas ou a resolução.",
+    "hotGpu": "A placa de vídeo esquentou e perdeu velocidade sob carga. Confira a ventilação e a refrigeração.",
+    "missingExtras": "Faltaram leituras de alguns sensores para avaliar a memória ou a temperatura da placa.",
+    "crossover": {
+      "title": "Resolução × gráficos",
+      "resolution": "Baixar só a resolução",
+      "graphics": "Baixar só os gráficos"
+    },
+    "impacts": {
+      "title": "Impacto de cada ajuste",
+      "setting": "Ajuste"
+    },
+    "noClearDiff": "Sem diferença clara",
+    "roundsTitle": "Detalhes das rodadas",
+    "applyTitle": "Aplicar esta configuração do CS2?",
+    "inUse": "Em uso",
+    "samplingInfo": "Sobre a coleta das leituras",
+    "samplingMissing": "Cerca de uma leitura por segundo. Impacto no FPS ainda não medido.",
+    "filters": {
+      "resolution": "Resolução",
+      "aspect": "Proporção",
+      "all": "Todas",
+      "empty": "Nenhuma rodada combina com esses filtros."
+    },
+    "discarded": "Não usada na conta",
+    "roundName": "Rodada {{round}} · {{stage}}",
+    "config": "Configuração do CS",
+    "readings": "Resultado",
+    "columns": {
+      "round": "Rodada",
+      "average": "Média",
+      "max": "Máxima",
+      "min": "Mínima"
+    },
+    "unavailable": "Sem dado",
+    "numbers": {
+      "gpu": "Uso da GPU (%)",
+      "temperature": "Temperatura da GPU (°C)",
+      "hotspot": "Ponto quente da GPU (°C)",
+      "clock": "Clock da GPU (MHz)",
+      "power": "Consumo da GPU (W)",
+      "vram": "Memória de vídeo usada / total",
+      "cpu": "Uso da CPU (%)",
+      "threads": "Uso da CPU por núcleo lógico (%)",
+      "ram": "Menor RAM livre",
+      "committed": "Memória comprometida",
+      "pages": "Leituras de página do disco/s",
+      "samples": "Amostras no mapa"
+    }
+  },
+  "play": {
+    "button": "Abrir CS2",
+    "opened": "Abrindo o CS2 pela Steam…",
+    "failed": "Não foi possível abrir o CS2"
+  },
+  "section": {
+    "info": "Sobre o benchmark",
+    "title": "Perfis de vídeo do CS2",
+    "description_one": "Mede FPS médio e 1% low em {{count}} rodada antes e {{count}} depois dos ajustes.",
+    "description_other": "Mede FPS médio e 1% low em {{count}} rodadas antes e {{count}} depois dos ajustes."
+  },
+  "profile": {
+    "provisional": "Provisório",
+    "choose": "Escolha um perfil de vídeo",
+    "photoAlt": "Exemplo do CS2 com o perfil {{profile}}",
+    "photoCaption": "Imagem de exemplo",
+    "settings": "Configurações",
+    "skinsDetails": "Qualidade do perfil: Muito alta.",
+    "graphics": "Gráficos",
+    "antiAliasing": "Antisserrilhamento",
+    "start": "Testar e aplicar",
+    "savedTo": "Um backup das configurações atuais é salvo antes de aplicar.",
+    "nvidiaOnly": "Disponível em GPUs NVIDIA",
+    "keepCurrent": "Manter valor atual",
+    "currentValue": "Valor atual: {{value}}",
+    "reset": "Restaurar padrão do perfil",
+    "applyFirst": "Para testar, aplique antes a mudança do limite de FPS nos menus.",
+    "testKeepsScreen": "O teste mantém a tela atual. Para mudá-la, use Aplicar.",
+    "changeCount_zero": "Nenhum ajuste para aplicar",
+    "changeCount_one": "{{total}} ajuste vai mudar",
+    "changeCount_other": "{{total}} ajustes vão mudar"
+  },
+  "screen": {
+    "title": "Tela",
+    "info": "Sobre os ajustes de tela",
+    "displayMode": "Modo de exibição",
+    "mode": {
+      "windowed": "Modo janela",
+      "fullscreen": "Tela cheia",
+      "fullscreenWindowed": "Tela cheia em janela"
+    },
+    "aspectRatio": "Proporção da tela",
+    "aspect": {
+      "0": "Normal 4:3",
+      "1": "Widescreen 16:9",
+      "2": "Widescreen 16:10"
+    },
+    "resolution": "Resolução",
+    "refreshRate": "Taxa de atualização",
+    "refreshByWindows": "O Windows define a taxa de atualização neste modo.",
+    "systemRate": "definida pelo Windows",
+    "hint": "Resolução do perfil indisponível? Aplicar mantém a atual. Para esticar o 4:3, use o painel da placa de vídeo.",
+    "noModes": "Não foi possível ler as resoluções. Confira os ajustes de tela no Windows.",
+    "crosshairWarning": "Trocar a resolução pode mudar o tamanho da mira no CS2. O Reverter não desfaz isso."
+  },
+  "convars": {
+    "title": "Limites de FPS",
+    "unavailable": "O CS2 ainda não gravou esta opção nesta conta. Mude uma vez no jogo para poder editar aqui.",
+    "hint": "O limite nos menus só muda se você escolher outro valor."
+  },
+  "blockers": {
+    "title": "Antes de começar",
+    "recheck": "Verificar de novo",
+    "openMap": "Abrir mapa na Oficina Steam",
+    "openMapFailed": "Não foi possível abrir a Oficina Steam"
+  },
+  "running": {
+    "progress": "Andamento do benchmark",
+    "stage": {
+      "before": "Antes",
+      "applying": "Aplicando",
+      "after": "Depois",
+      "awaitingRestart": "Reinício"
+    },
+    "step": "{{stage}} · rodada {{round}} de {{total}}",
+    "starting": "Começando…",
+    "cancelling": "Cancelando…",
+    "hint": "Deixe o mouse, o teclado e o CS2 sem uso até o fim do teste.",
+    "needsFocus": "Clique no CS2 na barra de tarefas."
+  },
+  "pending": {
+    "interrupted": "O benchmark do perfil <name>{{profile}}</name> foi interrompido. Cancele para começar de novo.",
+    "interruptedApplying": "O benchmark do perfil <name>{{profile}}</name> foi interrompido enquanto aplicava o perfil. Cancele para começar de novo.",
+    "waiting": "O benchmark do perfil <name>{{profile}}</name> está esperando para continuar.",
+    "waitingRestart": "Reinicie o PC para concluir o benchmark de <name>{{profile}}</name>. Desligar ou sair da conta não conta.",
+    "restartNow": "Reiniciar agora",
+    "cancelBench": "Cancelar benchmark"
+  },
+  "fps": {
+    "pendingNote": "Limite de FPS pendente. Na próxima abertura do FreeBoost, feche o CS2 para verificar. Se você mudou o limite, sua escolha será mantida.",
+    "problemTitle": "O fps_max do CS2 não pôde ser restaurado",
+    "reason": "Motivo: {{reason}}",
+    "originalValue": "Digite fps_max {{value}} no console do CS2 para recuperar o limite. Ou feche o jogo e substitua cs2_machine_convars.vcfg pelo backup.",
+    "noLine": "O arquivo usava o limite padrão do jogo. Ajuste o limite no CS2 ou feche o jogo e substitua cs2_machine_convars.vcfg pelo backup.",
+    "backup": "Backup: {{path}}",
+    "discard": "Descartar pendência"
+  },
+  "revert": {
+    "title": "Configurações de vídeo originais",
+    "pendingFirst": "Continue ou cancele o benchmark pendente antes de reverter.",
+    "backupFrom": "Backup de {{date}}. As otimizações do Windows são revertidas em Restauração.",
+    "button": "Reverter vídeo do CS2"
+  },
+  "start": {
+    "confirm": "Começar o teste",
+    "summary_one": "Perfil <name>{{profile}}</name>: configurações de vídeo do CS2 (com backup) e {{count}} otimização do Windows (perfil {{windowsProfile}}).",
+    "summary_other": "Perfil <name>{{profile}}</name>: configurações de vídeo do CS2 (com backup) e {{count}} otimizações do Windows (perfil {{windowsProfile}}).",
+    "summaryNone": "O teste aplica as configurações de vídeo do perfil <name>{{profile}}</name> com backup. Os ajustes do Windows desse perfil já estão ativos.",
+    "restorePoint": "Criar ponto de restauração antes de aplicar",
+    "resumeConfirm": "Continuar o teste",
+    "withoutPoint": "Testar sem ponto"
+  },
+  "warning": {
+    "title": "Não use o PC durante o teste",
+    "body_one": "Reserve {{min}}–{{max}} min. O CS2 abre e fecha {{count}} vez.",
+    "body_other": "Reserve {{min}}–{{max}} min. O CS2 abre e fecha {{count}} vezes.",
+    "localOnly": "O FreeBoost só abre o CS2 num mapa local de benchmark: não entra em partida nem em servidor. Deixe a FACEIT e a Gamers Club fechadas até o fim.",
+    "mayRestart": "Alguns ajustes do Windows podem exigir reinício antes da segunda medição."
+  },
+  "restart": {
+    "title": "Reiniciar para continuar o teste",
+    "applied": "Perfil aplicado. Falta medir o FPS com os ajustes do Windows.",
+    "autoResume": "Depois do reinício o FreeBoost abre sozinho e pergunta se pode continuar.",
+    "manualResume": "Depois do reinício, abra o FreeBoost para continuar.",
+    "steamHint": "Abra a Steam depois de reiniciar. Deixe a FACEIT e a Gamers Club fechadas.",
+    "later": "Depois"
+  },
+  "close": {
+    "title": "Fechar o FreeBoost no meio do teste?",
+    "closing": "Cancelando o teste, fechando o CS2 e verificando o fps_max. O FreeBoost fecha em seguida.",
+    "body": "O FreeBoost cancela o teste e fecha o CS2 se o abriu. Se o limite de FPS ainda estiver com o valor do mapa, o FreeBoost tenta restaurá-lo.",
+    "keepTesting": "Continuar o teste",
+    "confirm": "Cancelar e fechar"
+  },
+  "resume": {
+    "notRestartedTitle": "Reinicie o PC para continuar",
+    "notRestartedBody": "Benchmark do perfil {{profile}}. Desligar ou sair da conta não conta.",
+    "warmup": "Antes das rodadas, o FreeBoost espera a Steam abrir e o Windows terminar de carregar (cerca de 1 min).",
+    "interruptedTitle": "Benchmark do CS2 interrompido",
+    "askTitle": "Continuar o benchmark do perfil {{profile}}?",
+    "applyingBody": "O FreeBoost fechou enquanto aplicava o perfil. Ele restaura o fps_max se a alteração do mapa ainda estiver lá. Para desfazer as alterações do perfil, use Reverter vídeo do CS2 (tela Counter-Strike 2) e Restauração (Windows).",
+    "interruptedBody": "O FreeBoost fechou antes de aplicar o perfil. Ele restaura o fps_max se a alteração do mapa ainda estiver lá.",
+    "appliedBody": "O perfil já foi aplicado. Falta medir o FPS com ele ativo.",
+    "gotIt": "Entendi"
+  },
+  "result": {
+    "before": "Antes",
+    "after": "Depois",
+    "fps": "{{value}} FPS",
+    "profile": "Perfil {{profile}}",
+    "avgFps": "FPS médio",
+    "p1": "1% low",
+    "mapChanged": "O mapa foi atualizado entre as medições. Teste de novo para confirmar o resultado.",
+    "windowsFailed": "Algumas otimizações do Windows falharam:",
+    "details": "Detalhes",
+    "rounds": "Rodadas antes: {{before}} — depois: {{after}} (FPS médio/1% low).",
+    "windowsLine": "Windows: {{items}}.",
+    "tweaks_one": "{{count}} ajuste ativado",
+    "tweaks_other": "{{count}} ajustes ativados",
+    "tools_one": "{{count}} ferramenta",
+    "tools_other": "{{count}} ferramentas",
+    "withRestart": "com reinício do PC",
+    "videoUnchanged": "As configurações de vídeo do CS2 já estavam iguais às do perfil."
+  },
+  "completion": {
+    "title": "Benchmark concluído",
+    "partialTitle": "Benchmark interrompido com resultado parcial"
+  },
+  "toast": {
+    "applyFailed": "Não foi possível aplicar as configurações de vídeo",
+    "revertFailed": "Não foi possível reverter",
+    "restarting": "Reiniciando em 5 segundos…",
+    "restartFailed": "Não foi possível reiniciar",
+    "discardFailed": "Não foi possível cancelar o benchmark",
+    "discardFpsFailed": "Não foi possível descartar",
+    "cancelFailed": "Não foi possível cancelar",
+    "cancelled": "Benchmark cancelado",
+    "cancelledDescription": "Para desfazer ajustes aplicados, use Reverter vídeo do CS2 e Restauração para o Windows.",
+    "stillPending": "O benchmark continua pendente",
+    "stopped": "O benchmark do CS2 parou"
+  }
+}

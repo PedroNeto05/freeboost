@@ -1,0 +1,122 @@
+{
+  "title": "Hardware & BIOS",
+  "biosVersion": "BIOS {{version}}",
+  "rescan": "Reanalisar",
+  "rescanningLabel": "Analisando",
+  "diagnostic": {
+    "title": "Diagnóstico",
+    "closeGames": "Feche os jogos antes de medir.",
+    "measure": "Medir uma vez",
+    "running": "Medindo…",
+    "findings": "Achados",
+    "noFindings": "Nenhum achado nas leituras disponíveis.",
+    "disksAdmin": "Abra o FreeBoost como administrador para ler temperatura, desgaste e erros dos discos.",
+    "gpu": "Placas de vídeo",
+    "noGpu": "Nenhuma leitura de placa de vídeo disponível.",
+    "noGpuSensors": "Este adaptador não tem leituras de sensores disponíveis.",
+    "temperatureNote": "Temperaturas medidas fora do jogo.",
+    "temperature": "Temperatura",
+    "hotspot": "Ponto quente",
+    "power": "Consumo",
+    "usage": "Uso da GPU",
+    "clock": "Clock da GPU",
+    "fan": "Velocidade da ventoinha",
+    "fanTarget": "Velocidade-alvo da ventoinha",
+    "memory": "Memória de vídeo usada",
+    "storage": "Discos físicos",
+    "noDisks": "Nenhuma leitura de disco disponível.",
+    "disk": "Disco {{number}}",
+    "diskType": "Tipo",
+    "health": "Saúde",
+    "wear": "Desgaste",
+    "readErrors": "Erros de leitura",
+    "writeErrors": "Erros de gravação",
+    "readUncorrected": "Erros de leitura não corrigidos",
+    "writeUncorrected": "Erros de gravação não corrigidos",
+    "latency": "Travadinhas · medição de 15 s",
+    "max": "Maior tempo (µs)",
+    "total": "Tempo total (µs)",
+    "unit": { "celsius": "{{value}} °C", "watts": "{{value}} W", "mhz": "{{value}} MHz", "rpm": "{{value}} RPM" },
+    "media": { "hdd": "HDD", "ssd": "SSD", "nvme": "SSD NVMe", "scm": "Memória de classe de armazenamento" },
+    "diskHealth": { "healthy": "Saudável", "warning": "Atenção", "unhealthy": "Com problema" },
+    "severity": { "advisory": "Verificar", "warning": "Atenção", "critical": "Crítico" },
+    "block": {
+      "gameOpen": "Feche o jogo para medir.",
+      "processListUnavailable": "Não foi possível verificar se há jogo aberto.",
+      "cancelled": "Medição cancelada."
+    },
+    "trace": {
+      "adminRequired": "Abra o FreeBoost como administrador para medir as travadinhas.",
+      "antiCheat": "Medição de travadinhas bloqueada com anti-cheat ativo.",
+      "antiCheatUnknown": "Não foi possível verificar se há anti-cheat ativo.",
+      "unavailable": "Não foi possível medir as travadinhas.",
+      "incomplete": "Captura incompleta. Os tempos podem estar abaixo dos valores reais.",
+      "empty": "Nenhuma rotina medida pôde ser associada a um driver."
+    },
+    "advice": {
+      "gpuTemperature": "A placa de vídeo estava quente nesta leitura. Verifique a ventilação e o acúmulo de poeira.",
+      "diskHealth": "O Windows sinalizou este disco. Faça backup e verifique a unidade com a ferramenta do fabricante.",
+      "diskWear": "O disco informa desgaste alto. Mantenha um backup atualizado e planeje a substituição.",
+      "diskErrors": "O disco informa erros não corrigidos. Faça backup e execute o diagnóstico do fabricante.",
+      "diskTemperature": "O disco estava quente nesta leitura. Verifique a ventilação e a faixa de temperatura do fabricante.",
+      "driverTime": "Rotinas longas do driver podem contribuir para travadinhas. Verifique se o fabricante do dispositivo oferece uma atualização."
+    }
+  },
+  "refresh": {
+    "backups": "Backups da taxa de atualização",
+    "use": "Usar {{rate}} Hz",
+    "restore": "Restaurar {{rate}} Hz",
+    "confirm": "Manter esta taxa?",
+    "countdown": "A taxa anterior volta em {{seconds}} s.",
+    "undo": "Desfazer",
+    "keep": "Manter",
+    "failed": "Não foi possível alterar a taxa de atualização"
+  },
+  "scan": {
+    "failedTitle": "Não foi possível analisar o hardware",
+    "rescanFailed": "Não foi possível reanalisar ({{error}}). Resultado anterior em exibição."
+  },
+  "improvementsTitle": "O que pode melhorar",
+  "filter": {
+    "ariaLabel": "Filtrar verificações por status",
+    "all": "Todos",
+    "improve": "Pode melhorar",
+    "unknown": "Verificar",
+    "ok": "Tudo certo",
+    "tip": "Dicas",
+    "emptyTitle": "Nenhuma verificação com esse status.",
+    "showAll": "Mostrar todos"
+  },
+  "status": {
+    "improve": "Pode melhorar",
+    "unknown": "Verificar manualmente",
+    "ok": "Tudo certo",
+    "tip": "Dica"
+  },
+  "location": {
+    "bios": "Na BIOS",
+    "windows": "No Windows",
+    "hardware": "Hardware",
+    "driver": "Driver"
+  },
+  "category": {
+    "memory": "Memória",
+    "cpu": "Processador",
+    "gpu": "Placa de vídeo",
+    "display": "Monitor",
+    "storage": "Armazenamento",
+    "bios": "BIOS",
+    "security": "Segurança / anti-cheat"
+  },
+  "impact": {
+    "high": "Ganho alto",
+    "medium": "Ganho médio",
+    "low": "Ganho baixo",
+    "none": "Sem efeito no FPS",
+    "antiCheat": "Importante para anti-cheat"
+  },
+  "check": {
+    "howTo": "Como fazer",
+    "changesTo": "para"
+  }
+}

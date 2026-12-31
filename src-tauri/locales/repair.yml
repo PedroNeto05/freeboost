@@ -1,0 +1,35 @@
+_version: 2
+
+repair.alreadyRunning:
+  en: "Wait for the current Windows check or repair to finish."
+  pt-BR: "Aguarde a verificação ou o reparo do Windows terminar."
+repair.restartScheduled:
+  en: Wait for the scheduled Windows restart before starting a repair
+  pt-BR: Aguarde a reinicialização agendada do Windows antes de iniciar um reparo
+repair.taskFailed:
+  en: "The repair task failed: %{error}"
+  pt-BR: "A tarefa de reparo falhou: %{error}"
+repair.volumeUnavailable:
+  en: "Could not identify the Windows volume: %{error}"
+  pt-BR: "Não foi possível identificar o volume do Windows: %{error}"
+repair.openEnvironmentFailed:
+  en: "Could not open Advanced System Properties (Windows code %{code})"
+  pt-BR: "Não foi possível abrir as Propriedades Avançadas do Sistema (código do Windows %{code})"
+repair.blocked:
+  en: "Windows refused to open %{program}, even as administrator. A security program or PC policy may be blocking it. Nothing was changed."
+  pt-BR: "O Windows recusou abrir o %{program}, mesmo como administrador. Um programa de segurança ou uma política do PC pode estar bloqueando. Nada foi alterado."
+repair.blockedVanguard:
+  en: "Windows couldn't open %{program}. Riot Vanguard may block this tool. To try again, exit Vanguard from its taskbar icon. Restart your PC before playing VALORANT. Nothing was changed."
+  pt-BR: "O Windows não abriu o %{program}. O Riot Vanguard pode bloquear a ferramenta. Para tentar de novo, feche o Vanguard pelo ícone na barra de tarefas. Reinicie o PC antes de jogar VALORANT. Nada foi alterado."
+repair.systemCompleted:
+  en: DISM and SFC finished without reporting an error.
+  pt-BR: O DISM e o SFC terminaram sem indicar erro.
+repair.systemInterrupted:
+  en: "%{program} was interrupted."
+  pt-BR: "%{program} foi interrompido."
+repair.systemExitFailure:
+  en: "%{program} failed (exit code %{code})."
+  pt-BR: "%{program} falhou (código de saída %{code})."
+repair.systemNoExitCode:
+  en: "%{program} did not return an exit code."
+  pt-BR: "%{program} não retornou um código de saída."

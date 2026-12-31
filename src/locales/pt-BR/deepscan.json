@@ -1,0 +1,201 @@
+{
+  "title": "Deep Scan",
+  "description": "Encontre arquivos antigos e sobras de programas.",
+  "newScan": "Nova varredura",
+  "idle": {
+    "title": "Varredura do PC",
+    "description": "A varredura pode levar alguns minutos.",
+    "start": "Iniciar varredura",
+    "checked": {
+      "title": "O que entra na varredura",
+      "unused": {
+        "title": "Arquivos antigos e caches",
+        "description": "Instaladores antigos, logs, relatórios de erro e caches."
+      },
+      "registry": {
+        "title": "Entradas órfãs do registro",
+        "description": "Entradas de programas desinstalados. O FreeBoost faz um backup antes de apagar."
+      },
+      "orphanFolders": {
+        "title": "Pastas órfãs de programas",
+        "description": "Pastas que programas desinstalados deixaram para trás. Elas vão para a Lixeira se você as remover."
+      }
+    }
+  },
+  "scanning": {
+    "label": "Varrendo",
+    "preparing": "Preparando varredura…",
+    "progress": "Progresso da varredura",
+    "cancelling": "Cancelando…",
+    "cancellingLabel": "Cancelando",
+    "filesScanned": "Arquivos analisados",
+    "foundSoFar": "Encontrado até agora",
+    "phases": {
+      "registry": "Analisando registro…",
+      "done": "Concluído"
+    }
+  },
+  "results": {
+    "emptyTitle": "Nenhum item encontrado",
+    "emptyDescription": "Varredura concluída em {{duration}}.",
+    "found": "Encontrado",
+    "items": "Itens",
+    "duration": "Duração",
+    "title": "Resultados",
+    "description": "Abra um grupo para revisar os itens."
+  },
+  "footer": {
+    "selected_zero": "<strong>{{size}}</strong> em {{count, number}} itens selecionados",
+    "selected_one": "<strong>{{size}}</strong> em {{count, number}} item selecionado",
+    "selected_other": "<strong>{{size}}</strong> em {{count, number}} itens selecionados",
+    "clean": "Limpar selecionados",
+    "cleaning": "Limpando…",
+    "cleaningLabel": "Limpando"
+  },
+  "confirm": {
+    "title": "Apagar os itens selecionados?",
+    "description": "Entradas do registro ganham um backup .reg que você pode recuperar em Restauração. Instaladores antigos vão para a Lixeira. Os demais arquivos são apagados permanentemente.",
+    "deleteSize": "Apagar {{size}}",
+    "deleteItems_zero": "Apagar {{count, number}} itens",
+    "deleteItems_one": "Apagar {{count, number}} item",
+    "deleteItems_other": "Apagar {{count, number}} itens"
+  },
+  "orphanConfirm": {
+    "title": "Mover pastas para a Lixeira?",
+    "description": "Essas pastas podem conter configurações ou dados salvos. Desmarque as que quiser manter. Você pode recuperar as pastas removidas na Lixeira.",
+    "action": "Mover para a Lixeira"
+  },
+  "group": {
+    "selectAll": "Selecionar todo o grupo {{name}}",
+    "registry": "Registro",
+    "review": "Revise antes de apagar",
+    "items_zero": "{{count, number}} itens",
+    "items_one": "{{count, number}} item",
+    "items_other": "{{count, number}} itens",
+    "partial_one": "{{partial}} de {{count, number}} item",
+    "partial_other": "{{partial}} de {{count, number}} itens",
+    "backupNote": "Um backup .reg é criado antes de remover (restaurável em Restauração).",
+    "recycleNote": "Pastas removidas vão para a Lixeira.",
+    "noItems": "Nenhum item para mostrar.",
+    "showing": "Mostrando os {{shown}} maiores de {{total}}. Marque o grupo inteiro para incluir todos.",
+    "truncated": "A varredura incluiu só os {{total}} maiores itens. Após limpar, reanalise para encontrar o restante.",
+    "listLabel": "Itens de {{name}}"
+  },
+  "item": {
+    "select": "Selecionar {{path}}"
+  },
+  "done": {
+    "title": "Limpeza concluída",
+    "freed": "<strong>{{size}}</strong> liberados",
+    "recycled": "<strong>{{size}}</strong> movidos para a Lixeira",
+    "removed_zero": "{{count, number}} itens removidos",
+    "removed_one": "{{count, number}} item removido",
+    "removed_other": "{{count, number}} itens removidos",
+    "skipped_one": "{{count, number}} item ignorado",
+    "skipped_other": "{{count, number}} itens ignorados",
+    "skippedNote": "Itens ignorados podem estar em uso, exigir acesso de administrador ou ter mudado desde a varredura.",
+    "moreWarnings_one": "e mais {{count, number}} aviso",
+    "moreWarnings_other": "e mais {{count, number}} avisos"
+  },
+  "toast": {
+    "scanFailed": "Falha no Deep Scan",
+    "cancelFailed": "Não foi possível cancelar",
+    "cleanFailed": "Falha na limpeza",
+    "freed": "{{size}} liberados",
+    "recycled": "{{size}} movidos para a Lixeira",
+    "onlyListed": {
+      "title": "Só os itens listados continuam marcados",
+      "description_one": "{{count, number}} item deste grupo que não aparece na lista ficou de fora. Marque o grupo inteiro de novo para incluir todos.",
+      "description_other": "{{count, number}} itens deste grupo que não aparecem na lista ficaram de fora. Marque o grupo inteiro de novo para incluir todos."
+    }
+  },
+  "groups": {
+    "temp": {
+      "name": "Arquivos temporários",
+      "description": "Temporários do usuário e do Windows com mais de 1 dia. Arquivos em uso ficam de fora.",
+      "reason": "Arquivo temporário",
+      "phase": "Analisando temporários…"
+    },
+    "browser_cache": {
+      "name": "Cache de navegadores",
+      "description": "Limpa arquivos temporários dos navegadores. Mantém perfis, senhas, cookies e histórico.",
+      "reason": "Cache de navegador",
+      "phase": "Analisando cache de navegadores…"
+    },
+    "app_cache": {
+      "name": "Cache de aplicativos",
+      "description": "Cache do Discord, Spotify, Teams, Slack e VS Code. É recriado automaticamente.",
+      "reason": "Cache de aplicativo",
+      "phase": "Analisando cache de aplicativos…"
+    },
+    "shader_cache": {
+      "name": "Cache de shaders do DirectX, NVIDIA e AMD",
+      "description": "Os jogos recriam esses caches, então a primeira partida pode ter travadas. A limpeza não é feita com um jogo aberto.",
+      "reason": "Cache de shaders (recriado automaticamente)",
+      "phase": "Analisando cache de shaders…"
+    },
+    "crash_dumps": {
+      "name": "Despejos de memória e relatórios de erro",
+      "description": "Arquivos usados para investigar falhas e telas azuis.",
+      "reason": "Despejo de memória / relatório de erro",
+      "phase": "Analisando despejos de memória e relatórios de erro…"
+    },
+    "wu_leftovers": {
+      "name": "Sobras do Windows Update",
+      "description": "O Windows baixa de novo as atualizações removidas se precisar. A limpeza pula este grupo enquanto houver atualização aguardando reinício.",
+      "reason": "Download do Windows Update",
+      "phase": "Analisando sobras do Windows Update…"
+    },
+    "old_temp": {
+      "name": "Temporários antigos em AppData",
+      "description": "Temporários de aplicativos sem alterações há mais de 30 dias.",
+      "reason": "Temporário sem uso há mais de 30 dias",
+      "phase": "Procurando temporários antigos em AppData…"
+    },
+    "old_logs": {
+      "name": "Logs antigos do Windows",
+      "description": "Registros de atividade do Windows com mais de 14 dias.",
+      "reason": "Log com mais de 14 dias",
+      "phase": "Analisando logs do Windows…"
+    },
+    "old_installers": {
+      "name": "Instaladores antigos em Downloads",
+      "description": "Arquivos .exe e .msi na pasta Downloads baixados há mais de 90 dias. Vão para a Lixeira, então dá para recuperar se mudar de ideia.",
+      "reason": "Instalador baixado há mais de 90 dias",
+      "phase": "Analisando instaladores antigos em Downloads…"
+    },
+    "orphan_folders": {
+      "name": "Pastas órfãs de programas",
+      "description": "Pastas sem uso e sem alterações há mais de 30 dias. Podem conter dados ou configurações.",
+      "phase": "Procurando pastas órfãs de programas…"
+    },
+    "reg_uninstall": {
+      "name": "Registro: programas desinstalados",
+      "description": "Entradas de \"Programas e Recursos\" cujos arquivos não existem mais no disco."
+    },
+    "reg_muicache": {
+      "name": "Registro: nomes de programas removidos",
+      "description": "Nomes de programas guardados pelo Explorer cujos executáveis não existem mais."
+    },
+    "reg_run": {
+      "name": "Registro: inicialização quebrada",
+      "description": "Itens de inicialização automática (Run) que apontam para arquivos inexistentes."
+    },
+    "reg_app_paths": {
+      "name": "Registro: caminhos de programas inválidos",
+      "description": "Atalhos de execução (App Paths) para executáveis que não existem mais."
+    },
+    "reg_shared_dlls": {
+      "name": "Registro: DLLs compartilhadas inexistentes",
+      "description": "Contadores de DLLs compartilhadas (SharedDLLs) para arquivos que não existem mais."
+    }
+  },
+  "reasons": {
+    "orphanFolder": "Nenhum uso detectado.",
+    "orphanFolderNeedsAdmin": "Nenhum uso detectado. Requer administrador para remover.",
+    "programUninstalled": "Programa não está mais instalado: {{program}} (não existe: {{path}})",
+    "missingExecutable": "Executável não existe mais: {{path}}",
+    "brokenStartup": "Inicialização aponta para arquivo inexistente: {{path}}",
+    "missingSharedFile": "Arquivo compartilhado não existe mais: {{path}}"
+  }
+}

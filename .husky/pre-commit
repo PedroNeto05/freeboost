@@ -1,0 +1,3 @@
+# oxlint + oxfmt nos arquivos staged e `cargo fmt --check` se houver .rs (config em lint-staged.config.js).
+. "$(dirname "$0")/cargo-env.sh"
+npx lint-staged

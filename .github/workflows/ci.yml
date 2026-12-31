@@ -1,0 +1,87 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  # Reaproveitado pelo release.yml: as mesmas checagens rodam antes de gerar o instalador.
+  workflow_call:
+
+permissions:
+  contents: read
+
+# Chamado pelo release.yml, `github.workflow` é "Release": um push na main não cancela as checagens de uma release.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, tipos, build e testes
+    runs-on: windows-latest
+    env:
+      CARGO_TERM_COLOR: always
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: oxlint
+        run: npm run lint
+
+      - name: oxfmt
+        run: npm run format:check
+
+      # Traduções do front (src/locales: mesmas chaves em en e pt-BR) e CHANGELOG bilíngue. As do backend
+      # (src-tauri/locales) são checadas pelo teste Rust i18n::tests, em "Testes do backend".
+      - name: Traduções
+        run: npm run i18n:check
+
+      # `npm run build` = `tsc && vite build`: checa os tipos e o bundle do front num passo só.
+      # O Rust não depende deste dist/: sem a feature custom-protocol (clippy/test abaixo) o
+      # tauri::generate_context! usa o devUrl e não embute o frontendDist.
+      - name: Tipos e build do front
+        run: npm run build
+
+      # Vitest + Testing Library (jsdom), backend Tauri mockado: nada toca o sistema. Guia: docs/testing.md.
+      - name: Testes do front
+        run: npm run test
+
+      - name: rustfmt
+        working-directory: src-tauri
+        run: cargo fmt --check
+
+      - name: clippy
+        working-directory: src-tauri
+        run: cargo clippy --locked --all-targets -- -D warnings
+
+      - name: Testes do backend
+        working-directory: src-tauri
+        run: cargo test --locked --lib
+
+      - name: Testes dos scripts
+        run: node --test scripts/release.test.mjs scripts/third-party-notices.test.mjs
+
+      - name: Avisos de terceiros
+        working-directory: src-tauri
+        run: cargo fetch --locked --target x86_64-pc-windows-msvc
+
+      - name: Conferir avisos de terceiros
+        run: npm run notices:check

@@ -1,0 +1,14 @@
+﻿{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "endOfLine": "lf",
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "dist/**",
+    "src-tauri/target/**",
+    "src-tauri/gen/**",
+    "src/components/ui/**",
+    "src/hooks/use-mobile.ts",
+    "package-lock.json"
+  ]
+}

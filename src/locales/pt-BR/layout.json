@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "groups": {
+      "overview": "Visão geral",
+      "optimize": "Otimizar",
+      "system": "Sistema"
+    },
+    "dashboard": "Painel",
+    "profiles": "Perfis",
+    "optimizations": "Otimizações",
+    "cleanup": "Limpeza",
+    "deepscan": "Deep Scan",
+    "games": "Jogos",
+    "cs2": "Counter-Strike 2",
+    "hardware": "Hardware & BIOS",
+    "apps": "Apps",
+    "repair": "Reparos do Windows",
+    "restore": "Restauração",
+    "settings": "Configurações"
+  },
+  "operationProgress": {
+    "title": "Ferramentas em execução",
+    "openTool": "{{name}} ({{value}}). Abrir ferramenta",
+    "indeterminate": "Em andamento"
+  },
+  "sidebar": {
+    "collapse": "Recolher menu",
+    "expand": "Expandir menu",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "menuTitle": "Menu",
+    "menuDescription": "Vá para outra tela do app.",
+    "language": "Idioma"
+  },
+  "titleBar": {
+    "minimize": "Minimizar",
+    "maximize": "Maximizar",
+    "restore": "Restaurar",
+    "close": "Fechar"
+  },
+  "admin": {
+    "title": "Acesso de administrador necessário",
+    "detail": "Alguns ajustes exigem essa permissão.",
+    "relaunch": "Reiniciar como administrador",
+    "relaunchFailed": "Não foi possível reiniciar como administrador"
+  },
+  "vanguard": {
+    "notice": "O Riot Vanguard está aberto. Ele pode bloquear alguns reparos do Windows.",
+    "dismiss": "Dispensar aviso"
+  },
+  "antiCheatGate": {
+    "title": "Feche a {{names}} para usar o FreeBoost",
+    "bothNames": "{{first}} e a {{second}}",
+    "description": "Feche o programa e o anti-cheat por completo, inclusive o ícone perto do relógio.",
+    "checkAgain": "Verificar de novo",
+    "stillOpen": "Ainda falta fechar a {{names}}.",
+    "checkFailed": "Não foi possível verificar agora. Tente de novo."
+  },
+  "update": {
+    "menuItem": "Atualizar",
+    "menuTooltip": "Atualizar para a versão {{version}}",
+    "blockedByBench": "Termine o benchmark do CS2 antes de atualizar",
+    "blockedByRepair": "Aguarde a ferramenta de reparo do Windows terminar antes de atualizar",
+    "dialog": {
+      "title": "Atualização disponível",
+      "description": "Versão instalada {{current}} → <version>{{version}}</version>",
+      "whatsNew": "Novidades",
+      "downloading": "Baixando…",
+      "downloadingProgress": "Baixando… {{progress}}%",
+      "installing": "Instalando… O FreeBoost vai reiniciar.",
+      "failed": "Não foi possível atualizar: {{error}}",
+      "adminHint": "O Windows pode pedir permissão de administrador para instalar.",
+      "updateNow": "Atualizar agora"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+_version: 2
+
+repair-paths.internalError:
+  en: "The PATH scan could not finish: %{error}"
+  pt-BR: "A análise do PATH não pôde ser concluída: %{error}"
+repair-paths.invalidPathValue:
+  en: Windows stored PATH in an unexpected registry format
+  pt-BR: O Windows armazenou o PATH em um formato de registro inesperado

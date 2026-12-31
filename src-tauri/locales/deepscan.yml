@@ -1,0 +1,44 @@
+# Backend texts of src-tauri/src/deepscan/ (Deep Scan). Format and rules: docs/i18n.md.
+# Every key in this file starts with "deepscan.".
+#
+# Group names/descriptions, item reasons and progress phases are NOT here: the scan result stays in memory
+# (frontend Zustand + `state.last`) and may be shown after a language switch, so the backend sends codes
+# (group id, reason code, phase code) and the frontend translates them (src/locales/*/deepscan.json).
+_version: 2
+
+deepscan.stateCorrupted:
+  en: Deep Scan state corrupted
+  pt-BR: Estado do Deep Scan corrompido
+deepscan.noScan:
+  en: No scan available. Run the Deep Scan again.
+  pt-BR: Nenhuma varredura disponível. Rode o Deep Scan novamente.
+deepscan.nothingSelected:
+  en: No items selected.
+  pt-BR: Nenhum item selecionado.
+deepscan.recycleFailed_one:
+  en: "%{count} installer couldn't be moved to the Recycle Bin, so it wasn't deleted."
+  pt-BR: "%{count} instalador não pôde ir para a Lixeira; ele não foi apagado."
+deepscan.recycleFailed_other:
+  en: "%{count} installers couldn't be moved to the Recycle Bin; none of them were deleted."
+  pt-BR: "%{count} instaladores não puderam ir para a Lixeira; nada foi apagado."
+deepscan.folderRecycleFailed_one:
+  en: "%{count} folder couldn't be moved to the Recycle Bin, so it wasn't removed."
+  pt-BR: "%{count} pasta não pôde ir para a Lixeira; ela não foi removida."
+deepscan.folderRecycleFailed_other:
+  en: "%{count} folders couldn't be moved to the Recycle Bin, so they weren't removed."
+  pt-BR: "%{count} pastas não puderam ir para a Lixeira; elas não foram removidas."
+deepscan.foldersNeedAdmin_one:
+  en: "%{count} folder requires administrator (Program Files or ProgramData). Restart FreeBoost as administrator to remove it."
+  pt-BR: "%{count} pasta exige administrador (Arquivos de Programas ou ProgramData). Reinicie o FreeBoost como administrador para removê-la."
+deepscan.foldersNeedAdmin_other:
+  en: "%{count} folders require administrator (Program Files or ProgramData). Restart FreeBoost as administrator to remove them."
+  pt-BR: "%{count} pastas exigem administrador (Arquivos de Programas ou ProgramData). Reinicie o FreeBoost como administrador para removê-las."
+deepscan.backupFailed:
+  en: "Backing up %{key} failed, so nothing was deleted in that key: %{error}"
+  pt-BR: "Backup de %{key} falhou; nada foi apagado nessa chave: %{error}"
+deepscan.registryNeedsAdmin_one:
+  en: "%{count} registry item requires administrator (HKLM). Restart FreeBoost as administrator to remove it."
+  pt-BR: "%{count} item do registro exige administrador (HKLM). Reinicie o FreeBoost como administrador para removê-lo."
+deepscan.registryNeedsAdmin_other:
+  en: "%{count} registry items require administrator (HKLM). Restart FreeBoost as administrator to remove them."
+  pt-BR: "%{count} itens do registro exigem administrador (HKLM). Reinicie o FreeBoost como administrador para removê-los."

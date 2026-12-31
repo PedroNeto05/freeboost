@@ -1,0 +1,248 @@
+# Backend texts of src-tauri/src/apps.rs, programs.rs, usage.rs (Apps). Format and rules: docs/i18n.md.
+# Every key in this file starts with "apps.".
+_version: 2
+
+# --- Microsoft Store apps (bloatware) ---
+apps.remove.noneSelected:
+  en: No apps selected.
+  pt-BR: Nenhum app selecionado.
+apps.remove.notAllowed:
+  en: "%{name}: removal not allowed"
+  pt-BR: "%{name}: remoção não permitida"
+apps.remove.notFound:
+  en: "%{name}: not found or protected"
+  pt-BR: "%{name}: não encontrado ou protegido"
+apps.remove.unknownError:
+  en: unknown error
+  pt-BR: erro desconhecido
+apps.remove.notConfirmed:
+  en: "%{name}: removal not confirmed"
+  pt-BR: "%{name}: remoção não confirmada"
+apps.remove.summaryOk_one:
+  en: "%{removed} removed."
+  pt-BR: "%{removed} removido."
+apps.remove.summaryOk_other:
+  en: "%{removed} removed."
+  pt-BR: "%{removed} removidos."
+apps.remove.summary:
+  en: "%{removed} removed, %{failed} failed"
+  pt-BR: "%{removed} removidos, %{failed} falharam"
+apps.remove.summaryUnconfirmed:
+  en: "%{removed} removed, %{failed} failed, %{unconfirmed} not confirmed"
+  pt-BR: "%{removed} removidos, %{failed} falharam, %{unconfirmed} sem confirmação"
+
+# Friendly names of known Store apps (product names that don't change are kept in apps.rs).
+apps.known.bingNews:
+  en: News (Microsoft Start)
+  pt-BR: Notícias (Microsoft Start)
+apps.known.bingWeather:
+  en: Weather (MSN)
+  pt-BR: Clima (MSN)
+apps.known.bingFinance:
+  en: Finance (MSN)
+  pt-BR: Finanças (MSN)
+apps.known.bingSports:
+  en: Sports (MSN)
+  pt-BR: Esportes (MSN)
+apps.known.bingSearch:
+  en: Bing Search
+  pt-BR: Pesquisa do Bing
+apps.known.news:
+  en: News
+  pt-BR: Notícias
+apps.known.getHelp:
+  en: Get Help
+  pt-BR: Obter Ajuda
+apps.known.tips:
+  en: Tips
+  pt-BR: Dicas
+apps.known.people:
+  en: People
+  pt-BR: Pessoas
+apps.known.feedbackHub:
+  en: Feedback Hub
+  pt-BR: Hub de Comentários
+apps.known.maps:
+  en: Maps
+  pt-BR: Mapas
+apps.known.mediaPlayer:
+  en: Media Player (Groove Music)
+  pt-BR: Media Player (Groove Música)
+apps.known.moviesTv:
+  en: Movies & TV
+  pt-BR: Filmes e TV
+apps.known.clipchamp:
+  en: Clipchamp (video editor)
+  pt-BR: Clipchamp (editor de vídeo)
+apps.known.teamsPersonal:
+  en: Microsoft Teams (personal)
+  pt-BR: Microsoft Teams (pessoal)
+apps.known.phoneLink:
+  en: Phone Link
+  pt-BR: Vincular ao Celular (Phone Link)
+apps.known.xboxConsoleCompanion:
+  en: Xbox Console Companion (legacy)
+  pt-BR: Xbox Console Companion (antigo)
+apps.known.viewer3d:
+  en: 3D Viewer
+  pt-BR: Visualizador 3D
+apps.known.mixedReality:
+  en: Mixed Reality Portal
+  pt-BR: Portal de Realidade Misturada
+apps.known.oneNote10:
+  en: OneNote for Windows 10
+  pt-BR: OneNote para Windows 10
+apps.known.messaging:
+  en: Messaging
+  pt-BR: Mensagens
+apps.known.mobilePlans:
+  en: Mobile Plans
+  pt-BR: Planos Móveis
+apps.known.widgets:
+  en: Widgets (News and Interests)
+  pt-BR: Widgets (Notícias e Interesses)
+apps.known.kingGame:
+  en: Promotional game (King)
+  pt-BR: Jogo promocional (King)
+apps.known.disney:
+  en: Disney+ (promotional)
+  pt-BR: Disney+ (promocional)
+apps.known.tiktok:
+  en: TikTok (promotional)
+  pt-BR: TikTok (promocional)
+apps.known.facebook:
+  en: Facebook/Instagram (promotional)
+  pt-BR: Facebook/Instagram (promocional)
+apps.known.xboxSpeechToText:
+  en: Xbox Game Bar (speech to text)
+  pt-BR: Xbox Game Bar (legendas de voz)
+apps.known.xboxTcui:
+  en: Xbox (gaming UI)
+  pt-BR: Xbox (interface de jogos)
+apps.known.calculator:
+  en: Calculator
+  pt-BR: Calculadora
+apps.known.camera:
+  en: Camera
+  pt-BR: Câmera
+apps.known.clock:
+  en: Clock & Alarms
+  pt-BR: Relógio e Alarmes
+apps.known.notepad:
+  en: Notepad
+  pt-BR: Bloco de Notas
+apps.known.terminal:
+  en: Windows Terminal
+  pt-BR: Terminal do Windows
+apps.known.photos:
+  en: Photos
+  pt-BR: Fotos
+apps.known.snippingTool:
+  en: Snipping Tool
+  pt-BR: Ferramenta de Captura
+apps.known.soundRecorder:
+  en: Sound Recorder
+  pt-BR: Gravador de Som
+apps.known.stickyNotes:
+  en: Sticky Notes
+  pt-BR: Notas Autoadesivas
+apps.known.outlookNew:
+  en: Outlook (new)
+  pt-BR: Outlook (novo)
+apps.known.mailCalendar:
+  en: Mail and Calendar
+  pt-BR: Email e Calendário
+apps.known.crossDevice:
+  en: Cross Device Experience (Phone Link)
+  pt-BR: Experiência entre dispositivos (Phone Link)
+apps.known.quickAssist:
+  en: Quick Assist
+  pt-BR: Assistência Rápida
+apps.known.hevc:
+  en: HEVC Video Extension
+  pt-BR: Extensão de vídeo HEVC
+apps.known.av1:
+  en: AV1 Video Extension
+  pt-BR: Extensão de vídeo AV1
+apps.known.avcEncoder:
+  en: AVC Encoder Video Extension
+  pt-BR: Extensão de codificação AVC
+apps.known.mpeg2:
+  en: MPEG-2 Video Extension
+  pt-BR: Extensão de vídeo MPEG-2
+apps.known.vp9:
+  en: VP9 Video Extensions
+  pt-BR: Extensão de vídeo VP9
+apps.known.heif:
+  en: HEIF Image Extension
+  pt-BR: Extensão de imagem HEIF
+apps.known.webp:
+  en: WebP Image Extension
+  pt-BR: Extensão de imagem WebP
+apps.known.raw:
+  en: Raw Image Extension
+  pt-BR: Extensão de imagem RAW
+apps.known.webMedia:
+  en: Web Media Extensions
+  pt-BR: Extensões de mídia da Web
+
+# --- Startup ---
+apps.startup.location.hklmRun32:
+  en: HKLM Run (32-bit)
+  pt-BR: HKLM Run (32 bits)
+apps.startup.location.userFolder:
+  en: Startup folder
+  pt-BR: Pasta Inicializar
+apps.startup.location.commonFolder:
+  en: Startup folder (all users)
+  pt-BR: Pasta Inicializar (todos os usuários)
+apps.startup.storeTask:
+  en: "%{family} · task %{task}"
+  pt-BR: "%{family} · tarefa %{task}"
+apps.startup.itemNotFound:
+  en: Item not found. Click Refresh.
+  pt-BR: Item não encontrado. Clique em Atualizar.
+apps.startup.protectedDetail:
+  en: "%{name} startup"
+  pt-BR: "inicialização de %{name}"
+apps.startup.managedByPolicy:
+  en: "%{name} startup is set by a work or school policy: only an administrator can change it."
+  pt-BR: "A inicialização de %{name} é definida por uma política da empresa ou escola: só o administrador pode mudar."
+
+# --- Installed programs ---
+apps.programs.uninstallerOpened:
+  en: "%{name} uninstaller opened."
+  pt-BR: "Desinstalador do %{name} aberto."
+apps.programs.invalid:
+  en: Invalid program.
+  pt-BR: Programa inválido.
+apps.programs.notFound:
+  en: Program not found. Refresh the list.
+  pt-BR: Programa não encontrado. Atualize a lista.
+apps.programs.noRemove:
+  en: "%{name} can't be uninstalled from here (the program itself blocks removal)."
+  pt-BR: "O %{name} não pode ser desinstalado por aqui (o próprio programa bloqueia a remoção)."
+apps.programs.uninstallerNotFound:
+  en: Uninstaller not found.
+  pt-BR: Desinstalador não encontrado.
+apps.programs.uacDenied:
+  en: Administrator permission was denied.
+  pt-BR: Permissão de administrador negada.
+apps.programs.openFailed:
+  en: "Couldn't open the uninstaller (%{exe})."
+  pt-BR: "Não foi possível abrir o desinstalador (%{exe})."
+
+# --- Leftovers of the complete uninstall ---
+apps.leftovers.unavailable:
+  en: "Complete uninstall isn't available for %{name}."
+  pt-BR: "A desinstalação completa não está disponível para o %{name}."
+apps.leftovers.expired:
+  en: This review is no longer valid. Nothing was removed.
+  pt-BR: Esta revisão não vale mais. Nada foi apagado.
+apps.programs.uninstallerStarted:
+  en: "Started uninstalling %{name}"
+  pt-BR: "Desinstalação de %{name} iniciada"
+
+apps.programs.uninstallBusy:
+  en: "Wait for the current uninstall or cleanup to finish."
+  pt-BR: "Espere a desinstalação ou a limpeza atual terminar."

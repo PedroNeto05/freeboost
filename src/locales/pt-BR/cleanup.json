@@ -1,0 +1,97 @@
+{
+  "title": "Limpeza",
+  "lastCleaned": "Última limpeza: {{date}}.",
+  "neverCleaned": "Nenhuma limpeza feita ainda.",
+  "rescan": "Reanalisar",
+  "tabs": {
+    "files": "Arquivos",
+    "memory": "Memória RAM"
+  },
+  "memory": {
+    "check": "Verificar",
+    "usage": {
+      "used": "Usada",
+      "total": "Total",
+      "free": "Livre"
+    },
+    "apps": {
+      "title": "Apps abertos",
+      "infoLabel": "Sobre apps abertos",
+      "hint": "Fechar apps pode liberar RAM quando ela estiver quase cheia.",
+      "empty": "Nenhum app para fechar",
+      "processes_zero": "{{count, number}} processos",
+      "processes_one": "{{count, number}} processo",
+      "processes_other": "{{count, number}} processos",
+      "noWindow": "Sem janela: só dá para forçar",
+      "background": "Foi para segundo plano",
+      "stillOpen": "Continua aberto",
+      "force": "Forçar fechamento"
+    },
+    "footer": {
+      "none": "Nenhum app marcado",
+      "selected_one": "Cerca de <strong>{{size}}</strong> em {{count, number}} app marcado",
+      "selected_other": "Cerca de <strong>{{size}}</strong> em {{count, number}} apps marcados",
+      "close": "Fechar selecionados",
+      "closing": "Fechando…"
+    },
+    "confirm": {
+      "title": "Forçar o fechamento de {{name}}?",
+      "description": "O que não foi salvo nele se perde."
+    },
+    "report": {
+      "gained": "A RAM livre foi de {{before}} para {{after}} (+{{size}}).",
+      "noGain": "A RAM livre não aumentou: {{before}} antes, {{after}} agora.",
+      "failed": "Não foi possível fechar"
+    },
+    "cache": {
+      "title": "Memória em cache",
+      "infoLabel": "Sobre memória em cache",
+      "description": "O Windows libera esse cache quando precisa de memória.",
+      "needsAdmin": "Precisa de administrador.",
+      "action": "Esvaziar cache do Windows",
+      "emptying": "Esvaziando",
+      "failed": "Não foi possível esvaziar o cache"
+    }
+  },
+  "empty": { "title": "Nada para limpar" },
+  "targets": {
+    "title": "O que limpar"
+  },
+  "row": {
+    "noRestore": "Sem restaurar depois",
+    "irreversible": "Não dá para recuperar",
+    "empty": "Vazio",
+    "files_zero": "{{count, number}} arquivos",
+    "files_one": "{{count, number}} arquivo",
+    "files_other": "{{count, number}} arquivos"
+  },
+  "footer": {
+    "selected_zero": "<strong>{{size}}</strong> em {{count, number}} itens selecionados",
+    "selected_one": "<strong>{{size}}</strong> em {{count, number}} item selecionado",
+    "selected_other": "<strong>{{size}}</strong> em {{count, number}} itens selecionados",
+    "clean": "Limpar selecionados",
+    "cleaning": "Limpando…",
+    "cleaningLabel": "Limpando"
+  },
+  "confirm": {
+    "backupsTitle": "Apagar os backups do FreeBoost?",
+    "backups": "Os backups do FreeBoost vão para a Lixeira. Depois disso o FreeBoost não consegue restaurar essas cópias.",
+    "backupsAction": "Apagar backups",
+    "title": "Apagar itens que não dá para recuperar?",
+    "description": "Itens marcados: {{items}}. Eles serão apagados para sempre.",
+    "action": "Apagar mesmo assim"
+  },
+  "report": {
+    "recycled": "{{size}} na Lixeira",
+    "freed": "{{size}} liberados",
+    "deleted_zero": "{{count, number}} arquivos removidos",
+    "deleted_one": "{{count, number}} arquivo removido",
+    "deleted_other": "{{count, number}} arquivos removidos",
+    "skipped_one": "{{count, number}} arquivo ignorado (em uso ou sem permissão)",
+    "skipped_other": "{{count, number}} arquivos ignorados (em uso ou sem permissão)",
+    "failed": "Falha na limpeza"
+  },
+  "queryStates": {
+    "loadFailed": "Não foi possível carregar"
+  }
+}

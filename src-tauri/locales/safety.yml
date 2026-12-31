@@ -1,0 +1,87 @@
+# Backend texts of src-tauri/src/safety.rs and anticheat.rs (safety guards and anti-cheat detection). Format and rules: docs/i18n.md.
+# Every key in this file starts with "safety.".
+_version: 2
+
+# Details of AppError::AntiCheatProtected ("Blocked by the anti-cheat protection: <detail>").
+safety.protected.service:
+  en: "service %{name}"
+  pt-BR: "serviço %{name}"
+safety.protected.path:
+  en: "path %{path}"
+  pt-BR: "caminho %{path}"
+safety.protected.registry:
+  en: "registry %{key}"
+  pt-BR: "registro %{key}"
+safety.protected.read:
+  en: "reading %{path}"
+  pt-BR: "leitura de %{path}"
+safety.protected.scheduledTask:
+  en: "scheduled task %{name}"
+  pt-BR: "tarefa agendada %{name}"
+
+safety.protected.process:
+  en: "process %{name}"
+  pt-BR: "processo %{name}"
+safety.process.refused:
+  en: "FreeBoost doesn't close %{name}."
+  pt-BR: "O FreeBoost não fecha %{name}."
+
+# Microsoft Store apps startup state (AppModel\SystemAppData).
+safety.appx.onlyFromStartupTab:
+  en: "The registry key %{key} can only be changed from the Startup tab (Microsoft Store apps)."
+  pt-BR: "O registro %{key} só pode ser alterado pela aba Inicialização (apps da Microsoft Store)."
+safety.appx.denied:
+  en: "Change refused in %{key} (%{reason})."
+  pt-BR: "Alteração recusada em %{key} (%{reason})."
+safety.appx.hkcuOnly:
+  en: HKCU only
+  pt-BR: só no HKCU
+safety.appx.outsideSystemAppData:
+  en: outside AppModel\SystemAppData
+  pt-BR: fora de AppModel\SystemAppData
+safety.appx.incompleteKey:
+  en: incomplete key
+  pt-BR: chave incompleta
+safety.appx.invalidKey:
+  en: invalid key
+  pt-BR: chave inválida
+safety.appx.stateValueOnly:
+  en: only the State value
+  pt-BR: só o valor State
+safety.appx.allowedStates:
+  en: only on (2) or turned off by the user (1)
+  pt-BR: só ligar (2) ou desligar pelo usuário (1)
+
+# CS2 benchmark write guard (reasons shown after the file name).
+safety.cs2.onlyUserConfigFiles:
+  en: only the user's cs2_video.txt and cs2_machine_convars.vcfg
+  pt-BR: só cs2_video.txt e cs2_machine_convars.vcfg do usuário
+safety.cs2.realPathDiffers:
+  en: the real path is somewhere else
+  pt-BR: o caminho real é outro
+safety.cs2.disallowedLines:
+  en: the edit would touch lines that aren't allowed
+  pt-BR: a edição mexeria em linhas não permitidas
+safety.cs2.onlyAutoexec:
+  en: "only the autoexec.cfg in the installed CS2's cfg folder, with no links or shortcuts on the way"
+  pt-BR: "só o autoexec.cfg da pasta cfg do CS2 instalado, sem links ou atalhos no caminho"
+
+# anticheat.rs
+safety.hvciLock:
+  en: The FACEIT client (or FACEIT AC) is on this PC, and FACEIT AC requires Memory Integrity (HVCI) to be on — with it off, you can't play on FACEIT.
+  pt-BR: O cliente da FACEIT (ou o FACEIT AC) está neste PC, e o FACEIT AC exige a Integridade de Memória (HVCI) ligada — com ela desligada, você não consegue jogar na FACEIT.
+safety.anticheatCheckFailed:
+  en: "Couldn't check the anti-cheats: %{error}"
+  pt-BR: "Falha ao verificar os anti-cheats: %{error}"
+safety.openCoreIsolationFailed:
+  en: "Couldn't open Windows Security (code %{code}). Open it manually: Windows Security > Device security > Core isolation."
+  pt-BR: "Não foi possível abrir a Segurança do Windows (código %{code}). Abra manualmente: Segurança do Windows > Segurança do dispositivo > Isolamento do núcleo."
+safety.gate.blockedFaceit:
+  en: Close FACEIT and its anti-cheat to use FreeBoost.
+  pt-BR: Feche a FACEIT e o anti-cheat dela para usar o FreeBoost.
+safety.gate.blockedGamersClub:
+  en: Close Gamers Club and its anti-cheat to use FreeBoost.
+  pt-BR: Feche a Gamers Club e o anti-cheat dela para usar o FreeBoost.
+safety.gate.blockedBoth:
+  en: Close FACEIT, Gamers Club and their anti-cheats to use FreeBoost.
+  pt-BR: Feche a FACEIT, a Gamers Club e os anti-cheats delas para usar o FreeBoost.

@@ -1,0 +1,604 @@
+# Backend texts of src-tauri/src/tweaks/catalog.rs (name, description and details of every tweak and tool, plus the
+# anti-cheat warnings). Format and rules: docs/i18n.md.
+# Every key in this file starts with "catalog.". Tweak keys are `catalog.<id in camelCase>.<name|description|details>`
+# (id "game-mode" -> `catalog.gameMode.name`); `catalog.rs` builds them from the id, so renaming an id renames its keys.
+_version: 2
+
+# ---------------------------------------------------------------- Anti-cheat warnings (`anticheat_warning`)
+catalog.warnings.hvci:
+  en: "To play FACEIT, Memory Integrity (HVCI) must stay ON: with it off, FACEIT AC blocks your matches. Riot Vanguard may require it on some PCs, and Gamers Club may also require secure Windows settings. To turn it back on, open Windows Security › Device security › Core isolation, turn on Memory Integrity and restart your PC."
+  pt-BR: "Para jogar FACEIT, a Integridade de Memória (HVCI) precisa ficar LIGADA: com ela desligada, o FACEIT AC bloqueia suas partidas. O Riot Vanguard pode exigir em alguns PCs, e a Gamers Club também pode exigir uma configuração segura do Windows. Para religar, abra Segurança do Windows › Segurança do dispositivo › Isolamento do Núcleo, ative a Integridade de Memória e reinicie o PC."
+catalog.warnings.defender:
+  en: "Your PC loses real-time virus protection. Anti-cheat software like FACEIT AC and Vanguard may block matches while protection is off. Any performance gain is usually small."
+  pt-BR: "Seu PC fica sem proteção contra vírus em tempo real. Anti-cheats como FACEIT AC e Vanguard podem bloquear partidas com a proteção desativada. O ganho de desempenho costuma ser pequeno."
+
+# ---------------------------------------------------------------- Games
+catalog.gameMode.name:
+  en: "Enable Game Mode"
+  pt-BR: "Ativar Modo de Jogo"
+catalog.gameMode.description:
+  en: "Prioritizes your game and holds off background updates while you play."
+  pt-BR: "Prioriza o jogo e evita atualizações em segundo plano durante a partida."
+catalog.gameMode.details:
+  en: "Turns on Windows Game Mode (Settings > Gaming). The system gives CPU/GPU priority to the game in focus and postpones Windows Update installs and notifications while you play."
+  pt-BR: "Liga o Modo de Jogo do Windows (Configurações > Jogos). Com ele, o sistema dá prioridade de CPU/GPU ao jogo em foco e adia instalações do Windows Update e notificações enquanto você joga."
+
+catalog.hags.name:
+  en: "Enable HAGS"
+  pt-BR: "Ativar HAGS"
+catalog.hags.description:
+  en: "Lets the graphics card manage more of its work queue."
+  pt-BR: "Deixa a placa de vídeo gerenciar mais da sua fila de tarefas."
+catalog.hags.details:
+  en: "Requires a compatible graphics card and driver. The status comes from the driver when Windows has no saved override. Restart Windows to apply."
+  pt-BR: "Requer placa de vídeo e driver compatíveis. Sem ajuste salvo no Windows, o estado exibido vem do driver. Reinicie o Windows para aplicar."
+
+catalog.windowedOptimizations.name:
+  en: "Optimizations for windowed games"
+  pt-BR: "Otimizações para jogos em janela"
+catalog.windowedOptimizations.description:
+  en: "Can cut display lag and enable VRR in windowed games."
+  pt-BR: "Pode reduzir atraso e liberar VRR em jogos em janela."
+catalog.windowedOptimizations.details:
+  en: "Can reduce display lag and enable variable refresh rates in compatible DirectX 10/11 games on supported displays. Restart the game."
+  pt-BR: "Pode reduzir o atraso da imagem e ativar taxa de atualização variável em jogos DirectX 10/11 e telas compatíveis. Reinicie o jogo."
+
+catalog.gamePriority.name:
+  en: "GPU/CPU priority for games"
+  pt-BR: "Prioridade de GPU/CPU para jogos"
+catalog.gamePriority.description:
+  en: "Gives compatible games more processor time."
+  pt-BR: "Dá mais tempo de processamento aos jogos compatíveis."
+catalog.gamePriority.details:
+  en: "Windows gives higher scheduling priority to game tasks that register with its multimedia scheduler (MMCSS). Restart Windows to apply."
+  pt-BR: "O Windows dá mais prioridade de processamento às tarefas de jogos que usam o agendador multimídia (MMCSS). Reinicie o Windows para aplicar."
+
+catalog.win32Priority.name:
+  en: "Foreground app priority"
+  pt-BR: "Prioridade para o app em foco"
+catalog.win32Priority.description:
+  en: "Gives the active app more turns on the CPU."
+  pt-BR: "Dá mais prioridade de CPU ao app que você está usando."
+catalog.win32Priority.details:
+  en: "Favors the active app with short, fixed turns on the CPU. Takes effect immediately, with no restart needed."
+  pt-BR: "Favorece o app em foco com turnos curtos e fixos na CPU. Vale na hora, sem reiniciar."
+
+catalog.mouseAcceleration.name:
+  en: "Disable mouse acceleration"
+  pt-BR: "Desativar aceleração do mouse"
+catalog.mouseAcceleration.description:
+  en: "Makes cursor travel match mouse movement."
+  pt-BR: "Deixa o ponteiro acompanhar o movimento do mouse."
+catalog.mouseAcceleration.details:
+  en: "Turns off Enhance pointer precision for the desktop and games without raw input. CS2 uses raw input."
+  pt-BR: "Desliga Aumentar precisão do ponteiro na área de trabalho e em jogos sem entrada bruta. O CS2 usa entrada bruta."
+
+catalog.gameDvr.name:
+  en: "Disable Xbox Game DVR"
+  pt-BR: "Desativar Xbox Game DVR"
+catalog.gameDvr.description:
+  en: "Turns off Xbox Game Bar background recording."
+  pt-BR: "Desliga a gravação em segundo plano da Xbox Game Bar."
+catalog.gameDvr.details:
+  en: "Turns off Xbox Game Bar capture. OBS and NVIDIA ShadowPlay still work."
+  pt-BR: "Desliga a captura da Xbox Game Bar. OBS e NVIDIA ShadowPlay continuam funcionando."
+
+catalog.stickyKeys.name:
+  en: "Disable Sticky Keys"
+  pt-BR: "Desativar Teclas de Aderência"
+catalog.stickyKeys.description:
+  en: "Stops the Sticky Keys prompt when you press Shift 5 times."
+  pt-BR: "Impede o aviso de Teclas de Aderência ao apertar Shift 5 vezes."
+catalog.stickyKeys.details:
+  en: "Turns off the Sticky Keys shortcut (Flags=506; default 510). Pressing Shift repeatedly during a game no longer opens the accessibility window or minimizes the game. Takes effect after you sign out and back in to Windows."
+  pt-BR: "Desliga o atalho das Teclas de Aderência (Flags=506; padrão 510). Assim, apertar Shift várias vezes durante o jogo não abre a janela de acessibilidade e não minimiza o jogo. Vale após sair e entrar de novo no Windows."
+
+catalog.filterKeys.name:
+  en: "Disable Filter Keys"
+  pt-BR: "Desativar Teclas de Filtragem"
+catalog.filterKeys.description:
+  en: "Stops the Filter Keys prompt when you hold the right Shift key."
+  pt-BR: "Impede o aviso de Teclas de Filtragem ao segurar o Shift direito."
+catalog.filterKeys.details:
+  en: "Turns off the Filter Keys shortcut (Flags=122; default 126). Holding the right Shift key for 8 seconds during a game no longer opens the accessibility window or minimizes the game. Takes effect after you sign out and back in to Windows."
+  pt-BR: "Desliga o atalho das Teclas de Filtragem (Flags=122; padrão 126). Assim, segurar o Shift direito por 8 segundos durante o jogo não abre a janela de acessibilidade e não minimiza o jogo. Vale após sair e entrar de novo no Windows."
+
+catalog.toggleKeys.name:
+  en: "Disable Toggle Keys"
+  pt-BR: "Desativar Teclas de Alternância"
+catalog.toggleKeys.description:
+  en: "Stops the Toggle Keys prompt when you hold Num Lock."
+  pt-BR: "Impede o aviso de Teclas de Alternância ao segurar o Num Lock."
+catalog.toggleKeys.details:
+  en: "Turns off the Toggle Keys shortcut (Flags=58; default 62). Holding Num Lock for 5 seconds during a game no longer opens the accessibility window or minimizes the game. Takes effect after you sign out and back in to Windows."
+  pt-BR: "Desliga o atalho das Teclas de Alternância (Flags=58; padrão 62). Assim, segurar o Num Lock por 5 segundos durante o jogo não abre a janela de acessibilidade e não minimiza o jogo. Vale após sair e entrar de novo no Windows."
+
+# ---------------------------------------------------------------- Performance
+catalog.ultimatePower.name:
+  en: "Ultimate Performance power plan"
+  pt-BR: "Plano de energia Desempenho Máximo"
+catalog.ultimatePower.description:
+  en: "Prioritizes performance and can increase power use."
+  pt-BR: "Prioriza desempenho e pode aumentar o consumo de energia."
+catalog.ultimatePower.details:
+  en: "Creates and activates Ultimate Performance if needed. It can use more power. Keep laptops plugged in. Turning it off restores the previous plan or Balanced."
+  pt-BR: "Cria o plano Desempenho Máximo se for preciso e o ativa. Pode gastar mais energia. Em notebooks, use na tomada. Ao desativar, volta ao plano anterior ou ao Equilibrado."
+
+catalog.menuDelay.name:
+  en: "Remove menu delay"
+  pt-BR: "Eliminar atraso de menus"
+catalog.menuDelay.description:
+  en: "Submenus open instantly, without the default 400 ms wait."
+  pt-BR: "Submenus abrem na hora, sem os 400 ms de espera padrão."
+catalog.menuDelay.details:
+  en: "Menus and submenus open on hover without the usual 400 ms wait. Takes effect immediately."
+  pt-BR: "Menus e submenus abrem ao passar o mouse, sem a espera de 400 ms. Vale na hora."
+
+catalog.startupDelay.name:
+  en: "Remove startup programs delay"
+  pt-BR: "Remover atraso dos programas de inicialização"
+catalog.startupDelay.description:
+  en: "Startup programs open right after you sign in, without the default wait."
+  pt-BR: "Os programas da inicialização abrem logo após o login, sem a espera padrão."
+catalog.startupDelay.details:
+  en: "Startup apps open as soon as you sign in. On slower hard drives, the first few seconds may feel slower. Takes effect the next time you sign in."
+  pt-BR: "Os programas abrem logo após entrar no Windows. Em HDs lentos, os primeiros segundos podem ficar mais pesados. Vale a partir do próximo login."
+
+catalog.fastStartup.name:
+  en: "Disable Fast Startup"
+  pt-BR: "Desativar Inicialização Rápida"
+catalog.fastStartup.description:
+  en: "Turns off 'hybrid boot' for a full, clean shutdown."
+  pt-BR: "Desliga o 'boot híbrido' para um desligamento completo e limpo."
+catalog.fastStartup.details:
+  en: "Turns off Fast Startup (HiberbootEnabled=0). With it on, 'Shut down' actually hibernates the kernel and drivers, which can carry driver issues across sessions and delay updates. Boot gets a few seconds slower on HDDs and stays about the same on SSDs."
+  pt-BR: "Desativa a Inicialização Rápida (HiberbootEnabled=0). Com ela ligada, 'Desligar' na verdade hiberna o kernel e os drivers, o que pode manter problemas de driver entre sessões e atrasar atualizações. O boot fica alguns segundos mais lento em HDs, quase igual em SSDs."
+
+catalog.hibernation.name:
+  en: "Disable hibernation"
+  pt-BR: "Desativar hibernação"
+catalog.hibernation.description:
+  en: "Turns off hibernation and deletes hiberfil.sys (frees several GB)."
+  pt-BR: "Desliga a hibernação e apaga o hiberfil.sys (libera vários GB)."
+catalog.hibernation.details:
+  en: "Frees the disk space reserved for hibernation and turns off Fast Startup. On laptops, you lose the option to hibernate when the battery runs low."
+  pt-BR: "Libera no disco o espaço reservado à hibernação e desativa a Inicialização Rápida. Em notebooks, você perde a opção de hibernar quando a bateria estiver acabando."
+
+catalog.transparency.name:
+  en: "Disable transparency"
+  pt-BR: "Desativar transparência"
+catalog.transparency.description:
+  en: "Removes the transparency effect from the taskbar and menus."
+  pt-BR: "Remove o efeito de transparência da barra de tarefas e menus."
+catalog.transparency.details:
+  en: "Turns off transparency effects (EnableTransparency=0). The taskbar, Start menu and windows become opaque, which takes a little load off integrated GPUs and the window compositor (DWM)."
+  pt-BR: "Desliga os efeitos de transparência (EnableTransparency=0). A barra de tarefas, o menu Iniciar e janelas ficam opacos, o que alivia um pouco a GPU integrada e o compositor de janelas (DWM)."
+
+catalog.backgroundApps.name:
+  en: "Disable MS Store background apps"
+  pt-BR: "Desativar apps da MS Store em segundo plano"
+catalog.backgroundApps.description:
+  en: "Some apps may stop sending notifications while closed."
+  pt-BR: "Alguns apps podem deixar de enviar notificações quando fechados."
+catalog.backgroundApps.details:
+  en: "Microsoft Store apps such as WhatsApp and Teams may stop receiving notifications while closed."
+  pt-BR: "Apps da Microsoft Store como WhatsApp e Teams podem deixar de receber notificações quando fechados."
+
+catalog.servicesManual.name:
+  en: "Set services to manual"
+  pt-BR: "Definir serviços como manual"
+catalog.servicesManual.description:
+  en: "Unneeded services (telemetry, maps, Fax, Xbox) only start when needed."
+  pt-BR: "Serviços dispensáveis (telemetria, mapas, Fax, Xbox) só iniciam quando necessário."
+catalog.servicesManual.details:
+  en: "Switches these services from Automatic to Manual: DiagTrack, dmwappushservice, MapsBroker, RetailDemo, Fax, TrkWks, PcaSvc, WMPNetworkSvc and Xbox Live services. Windows can still start them when needed."
+  pt-BR: "Muda estes serviços de Automático para Manual: DiagTrack, dmwappushservice, MapsBroker, RetailDemo, Fax, TrkWks, PcaSvc, WMPNetworkSvc e serviços Xbox Live. O Windows ainda pode iniciá-los quando precisar."
+
+catalog.coreIsolation.name:
+  en: "Disable Core Isolation"
+  pt-BR: "Desativar Isolamento do Núcleo"
+catalog.coreIsolation.description:
+  en: "Turns off Memory Integrity (HVCI). FACEIT AC requires it. Riot Vanguard may also require it."
+  pt-BR: "Desativa a Integridade de Memória (HVCI). O FACEIT AC exige essa proteção. O Riot Vanguard também pode exigir."
+catalog.coreIsolation.details:
+  en: "Turning off Memory Integrity leaves your PC more exposed to malicious drivers. It must stay ON to play on FACEIT. Riot Vanguard may also require it for VALORANT or League of Legends. A restart is required. To turn it back on, go to Windows Security › Core isolation. Windows checks for incompatible drivers."
+  pt-BR: "Desligar a Integridade de Memória deixa o PC mais exposto a drivers maliciosos. Para jogar na FACEIT, ela deve ficar LIGADA. O Riot Vanguard também pode exigir a proteção para VALORANT ou LoL. Requer reinício. Para reativar, abra Segurança do Windows › Isolamento do Núcleo. O Windows verifica se há drivers incompatíveis."
+
+catalog.defenderRealtime.name:
+  en: "Disable Defender real-time protection"
+  pt-BR: "Desativar proteção em tempo real do Defender"
+catalog.defenderRealtime.description:
+  en: "Temporarily turns off Microsoft Defender real-time scanning."
+  pt-BR: "Desliga temporariamente a verificação em tempo real do Microsoft Defender."
+catalog.defenderRealtime.details:
+  en: "Defender stops scanning files when you open them. This requires Tamper Protection to be off. Windows can turn protection back on later or after a restart."
+  pt-BR: "O Defender deixa de verificar arquivos ao abrir. A mudança exige que a Proteção contra Adulterações esteja desligada. O Windows pode religar a proteção depois de algum tempo ou ao reiniciar."
+
+# ---------------------------------------------------------------- Network
+catalog.networkOptimization.name:
+  en: "Optimize network settings"
+  pt-BR: "Otimizar configurações de rede"
+catalog.networkOptimization.description:
+  en: "Lets small TCP packets go out without waiting to batch."
+  pt-BR: "Envia pacotes TCP pequenos sem esperar para agrupá-los."
+catalog.networkOptimization.details:
+  en: "Changes Windows multimedia scheduling and lets active network adapters send TCP acknowledgments and small TCP packets without waiting to group them. There is no proven gain in CS2. Restart Windows."
+  pt-BR: "Ajusta o agendamento multimídia do Windows. Nas conexões ativas, confirmações TCP e pacotes TCP pequenos saem sem esperar para formar um grupo. Não há ganho comprovado no CS2. Reinicie o Windows."
+
+catalog.wifiSense.name:
+  en: "Disable Wi-Fi Sense"
+  pt-BR: "Desativar WiFi Sense"
+catalog.wifiSense.description:
+  en: "Stops automatic connections to open hotspots and network sharing."
+  pt-BR: "Impede conexão automática a hotspots abertos e compartilhamento de redes."
+catalog.wifiSense.details:
+  en: "Turns off AllowWiFiHotSpotReporting and AllowAutoConnectToWiFiSenseHotspots. Windows stops connecting on its own to suggested open Wi-Fi networks and reporting hotspots to Microsoft."
+  pt-BR: "Desliga AllowWiFiHotSpotReporting e AllowAutoConnectToWiFiSenseHotspots. O Windows deixa de se conectar sozinho a redes Wi-Fi abertas sugeridas e de reportar hotspots à Microsoft."
+
+catalog.deliveryOptimization.name:
+  en: "Disable update sharing (P2P)"
+  pt-BR: "Desativar compartilhamento de atualizações (P2P)"
+catalog.deliveryOptimization.description:
+  en: "Your PC stops sending and receiving pieces of updates to and from other computers."
+  pt-BR: "O PC para de enviar e receber pedaços de atualizações de outros computadores."
+catalog.deliveryOptimization.details:
+  en: "Updates and Store apps are downloaded directly from Microsoft."
+  pt-BR: "Atualizações e apps da Store passam a ser baixados diretamente da Microsoft."
+
+# ---------------------------------------------------------------- Privacy
+catalog.telemetry.name:
+  en: "Disable telemetry"
+  pt-BR: "Desativar telemetria"
+catalog.telemetry.description:
+  en: "Cuts the diagnostic data sent to Microsoft down to the minimum."
+  pt-BR: "Reduz os dados de diagnóstico enviados à Microsoft ao mínimo."
+catalog.telemetry.details:
+  en: "Windows continues to send required diagnostic data."
+  pt-BR: "O Windows continua enviando os dados de diagnóstico obrigatórios."
+
+catalog.locationTracking.name:
+  en: "Disable location tracking"
+  pt-BR: "Desativar rastreamento de localização"
+catalog.locationTracking.description:
+  en: "Blocks apps from accessing your PC's location."
+  pt-BR: "Bloqueia o acesso de apps à localização do PC."
+catalog.locationTracking.details:
+  en: "Turns off automatic map updates. The time zone may also stop adjusting automatically."
+  pt-BR: "Desliga a atualização automática de mapas. O fuso horário também pode deixar de se ajustar sozinho."
+
+catalog.lockscreenTips.name:
+  en: "Disable lock screen tips"
+  pt-BR: "Desativar dicas da tela de bloqueio"
+catalog.lockscreenTips.description:
+  en: "Removes tips, fun facts and ads from the lock screen."
+  pt-BR: "Remove dicas, curiosidades e anúncios da tela de bloqueio."
+catalog.lockscreenTips.details:
+  en: "Turns off 'Get fun facts, tips, tricks, and more on your lock screen' (RotatingLockScreenOverlayEnabled and SubscribedContent-338387Enabled = 0). The lock screen shows just the picture, with no promotional content."
+  pt-BR: "Desliga 'Obter curiosidades, dicas e muito mais na tela de bloqueio' (RotatingLockScreenOverlayEnabled e SubscribedContent-338387Enabled = 0). A tela de bloqueio fica só com a imagem, sem conteúdo promocional."
+
+catalog.windowsSuggestions.name:
+  en: "Disable Windows suggestions and ads"
+  pt-BR: "Desativar sugestões e anúncios do Windows"
+catalog.windowsSuggestions.description:
+  en: "No suggested apps in Start, tips, 'welcome' screens after updates or ads in Settings."
+  pt-BR: "Sem apps sugeridos no Iniciar, dicas, 'boas-vindas' após atualizações e propaganda nas Configurações."
+catalog.windowsSuggestions.details:
+  en: "Hides suggestions in Start and Settings, Windows tips, and the welcome screen after updates."
+  pt-BR: "Oculta sugestões no Iniciar e nas Configurações, dicas do Windows e a tela de boas-vindas após atualizações."
+
+catalog.finishSetupScreen.name:
+  en: "Disable the 'Get even more out of Windows' screen"
+  pt-BR: "Desativar a tela 'Aproveite ainda mais o Windows'"
+catalog.finishSetupScreen.description:
+  en: "Stops the full-screen offer of a Microsoft account, OneDrive and Microsoft 365 after updates."
+  pt-BR: "Impede a tela cheia que oferece conta Microsoft, OneDrive e Microsoft 365 após atualizações."
+catalog.finishSetupScreen.details:
+  en: "Sets ScoobeSystemSettingEnabled=0 (Settings > Notifications > 'Suggest ways to get the most out of Windows and finish setting up this device'). After updates, Windows no longer opens the 'Let's finish setting up your device' screen with offers for a Microsoft account, OneDrive, Microsoft 365 and Game Pass."
+  pt-BR: "Define ScoobeSystemSettingEnabled=0 (Configurações > Notificações > 'Sugerir maneiras de aproveitar ao máximo o Windows e concluir a configuração deste dispositivo'). O Windows deixa de abrir, depois de atualizações, a tela 'Vamos concluir a configuração do seu dispositivo' com ofertas de conta Microsoft, OneDrive, Microsoft 365 e Game Pass."
+
+catalog.copilot.name:
+  en: "Disable Copilot"
+  pt-BR: "Desativar Copilot"
+catalog.copilot.details:
+  en: "Hides the Copilot button and panel, and stops it from running in the background."
+  pt-BR: "O botão e o painel do Copilot ficam ocultos e o recurso não roda em segundo plano."
+
+catalog.bingSearch.name:
+  en: "Disable Bing suggestions in Search"
+  pt-BR: "Desativar sugestões do Bing na Pesquisa"
+catalog.bingSearch.description:
+  en: "Start menu search only looks on your PC, with no web results."
+  pt-BR: "A pesquisa do menu Iniciar busca só no PC, sem resultados da web."
+catalog.bingSearch.details:
+  en: "Search shows only apps, files, and settings on your PC. Restart File Explorer or your PC to apply."
+  pt-BR: "A pesquisa mostra só apps, arquivos e configurações do PC. Reinicie o Explorador de Arquivos ou o PC para aplicar."
+
+# ---------------------------------------------------------------- Appearance
+catalog.darkMode.name:
+  en: "Enable dark mode"
+  pt-BR: "Ativar modo escuro"
+catalog.darkMode.description:
+  en: "Dark theme for Windows and apps."
+  pt-BR: "Tema escuro para o Windows e os aplicativos."
+catalog.darkMode.details:
+  en: "Sets AppsUseLightTheme=0 and SystemUsesLightTheme=0. The taskbar, Start menu, File Explorer and apps that follow the system theme turn dark. Applied immediately."
+  pt-BR: "Define AppsUseLightTheme=0 e SystemUsesLightTheme=0. Barra de tarefas, menu Iniciar, Explorer e apps que seguem o tema do sistema ficam escuros. Aplicado na hora."
+
+catalog.fileExtensions.name:
+  en: "Show file extensions"
+  pt-BR: "Mostrar extensões de arquivo"
+catalog.fileExtensions.description:
+  en: "Shows .exe, .pdf, etc. in File Explorer."
+  pt-BR: "Exibe .exe, .pdf etc. no Explorer."
+catalog.fileExtensions.details:
+  en: "Sets HideFileExt=0. File Explorer shows the extension of every file, which helps spot disguised files (e.g. 'photo.jpg.exe')."
+  pt-BR: "Define HideFileExt=0. O Explorer passa a mostrar a extensão de todos os arquivos, o que ajuda a identificar arquivos disfarçados (ex.: 'foto.jpg.exe')."
+
+catalog.taskbarLeft.name:
+  en: "Align taskbar to the left"
+  pt-BR: "Alinhar barra de tarefas à esquerda"
+catalog.taskbarLeft.description:
+  en: "Taskbar icons on the left, like in Windows 10."
+  pt-BR: "Ícones da barra de tarefas à esquerda, como no Windows 10."
+catalog.taskbarLeft.details:
+  en: "Sets TaskbarAl=0 (Windows 11). The Start button and pinned icons go back to the left corner of the taskbar. Has no effect on Windows 10."
+  pt-BR: "Define TaskbarAl=0 (Windows 11). O botão Iniciar e os ícones fixados voltam para o canto esquerdo da barra de tarefas. Não tem efeito no Windows 10."
+
+catalog.classicContextMenu.name:
+  en: "Restore classic context menu (Win10)"
+  pt-BR: "Reverter menu de contexto (Win10)"
+catalog.classicContextMenu.description:
+  en: "Brings back the full right-click menu, without 'Show more options'."
+  pt-BR: "Volta o menu do botão direito completo, sem 'Mostrar mais opções'."
+catalog.classicContextMenu.details:
+  en: "On Windows 11, right-clicking opens the full menu. Restart File Explorer or your PC to apply."
+  pt-BR: "No Windows 11, o botão direito abre o menu completo. Reinicie o Explorador de Arquivos ou o PC para aplicar."
+
+catalog.hiddenFiles.name:
+  en: "Show hidden files"
+  pt-BR: "Mostrar arquivos ocultos"
+catalog.hiddenFiles.description:
+  en: "Shows hidden files and folders (like AppData) in File Explorer."
+  pt-BR: "Exibe arquivos e pastas ocultos (como AppData) no Explorer."
+catalog.hiddenFiles.details:
+  en: "Sets Hidden=1 (Windows default: 2). File Explorer shows hidden files and folders, with a faded icon. Protected system files stay hidden."
+  pt-BR: "Define Hidden=1 (padrão do Windows: 2). O Explorer passa a mostrar arquivos e pastas ocultos, com o ícone mais claro. Arquivos protegidos do sistema continuam escondidos."
+
+catalog.explorerThisPc.name:
+  en: "Open File Explorer to This PC"
+  pt-BR: "Abrir o Explorer em Este Computador"
+catalog.explorerThisPc.description:
+  en: "File Explorer opens straight to your drives, without the recent files page."
+  pt-BR: "O Explorer abre direto nos discos, sem a página de arquivos recentes."
+catalog.explorerThisPc.details:
+  en: "Sets LaunchTo=1. When you open File Explorer (Win+E), it shows 'This PC', with your drives and user folders, instead of 'Home' (Windows 11) or 'Quick access' (Windows 10). Applies to newly opened windows."
+  pt-BR: "Define LaunchTo=1. Ao abrir o Explorador de Arquivos (Win+E), ele mostra 'Este Computador', com os discos e as pastas do usuário, em vez de 'Início' (Windows 11) ou 'Acesso rápido' (Windows 10). Vale para as próximas janelas abertas."
+
+catalog.hideGalleryHome.name:
+  en: "Hide Gallery and Home in File Explorer"
+  pt-BR: "Esconder Galeria e Início do Explorer"
+catalog.hideGalleryHome.description:
+  en: "Removes 'Gallery' and 'Home' from the File Explorer side pane (Windows 11)."
+  pt-BR: "Remove 'Galeria' e 'Início' do painel lateral do Explorer (Windows 11)."
+catalog.hideGalleryHome.details:
+  en: "Sets System.IsPinnedToNameSpaceTree=0 on the Gallery and Home items, for the current user only (Software\\Classes\\CLSID). Pinned folders, This PC and Network stay in the pane. Pair it with 'Open File Explorer to This PC'. Applies to newly opened windows; when turned off, the items come back."
+  pt-BR: "Define System.IsPinnedToNameSpaceTree=0 nos itens Galeria e Início, só para o usuário atual (Software\\Classes\\CLSID). As pastas fixadas, Este Computador e Rede continuam no painel. Combine com 'Abrir o Explorer em Este Computador'. Vale para as próximas janelas abertas; ao desligar, os itens voltam."
+
+catalog.aeroShake.name:
+  en: "Disable Aero Shake"
+  pt-BR: "Desativar Aero Shake"
+catalog.aeroShake.description:
+  en: "Shaking a window no longer minimizes all the others."
+  pt-BR: "Sacudir uma janela não minimiza mais todas as outras."
+catalog.aeroShake.details:
+  en: "Sets DisallowShaking=1. Dragging and shaking a window's title bar no longer minimizes every other window, which tends to happen by accident. On Windows 11 the feature already comes turned off."
+  pt-BR: "Define DisallowShaking=1. Arrastar e sacudir a barra de título de uma janela deixa de minimizar todas as outras, o que costuma acontecer sem querer. No Windows 11 o recurso já vem desligado de fábrica."
+
+catalog.taskbarSearch.name:
+  en: "Hide taskbar search"
+  pt-BR: "Esconder pesquisa da barra de tarefas"
+catalog.taskbarSearch.description:
+  en: "Removes the search box/icon from the taskbar."
+  pt-BR: "Remove a caixa/ícone de pesquisa da barra de tarefas."
+catalog.taskbarSearch.details:
+  en: "Sets SearchboxTaskbarMode=0. The search box or icon disappears from the taskbar, freeing up space. Search still works: open the Start menu and type, or press Win+S."
+  pt-BR: "Define SearchboxTaskbarMode=0. A caixa ou o ícone de pesquisa some da barra de tarefas, liberando espaço. A pesquisa continua funcionando: abra o menu Iniciar e digite, ou use Win+S."
+
+catalog.taskViewButton.name:
+  en: "Hide Task View button"
+  pt-BR: "Esconder botão Visão de Tarefas"
+catalog.taskViewButton.description:
+  en: "Removes the Task View button from the taskbar."
+  pt-BR: "Remove o botão de Visão de Tarefas da barra de tarefas."
+catalog.taskViewButton.details:
+  en: "Sets ShowTaskViewButton=0. The button that opens Task View (open windows and virtual desktops) disappears from the taskbar; the Win+Tab shortcut keeps working."
+  pt-BR: "Define ShowTaskViewButton=0. O botão que abre a Visão de Tarefas (janelas abertas e áreas de trabalho virtuais) some da barra de tarefas; o atalho Win+Tab continua funcionando."
+
+catalog.widgets.name:
+  en: "Disable widgets"
+  pt-BR: "Desativar widgets"
+catalog.widgets.description:
+  en: "Removes Widgets (news and weather) from the taskbar via policy."
+  pt-BR: "Remove os Widgets (notícias e clima) da barra de tarefas por política."
+catalog.widgets.details:
+  en: "Turns off the 'Allow widgets' policy (AllowNewsAndInterests=0) on Windows 11, or 'News and interests' (EnableFeeds=0) on Windows 10. The Widgets button and board disappear and Windows stops loading news in the background. Takes effect after restarting File Explorer or the PC."
+  pt-BR: "Aplica a política 'Permitir widgets' desligada (AllowNewsAndInterests=0) no Windows 11, ou 'Notícias e interesses' desligado (EnableFeeds=0) no Windows 10. O botão e o painel de Widgets somem e o Windows deixa de carregar notícias em segundo plano. Vale após reiniciar o Explorer ou o PC."
+
+catalog.taskbarNeverCombine.name:
+  en: "Never combine taskbar buttons"
+  pt-BR: "Nunca agrupar botões da barra de tarefas"
+catalog.taskbarNeverCombine.description:
+  en: "Each open window gets its own button, with its name."
+  pt-BR: "Cada janela aberta vira um botão separado, com o nome."
+catalog.taskbarNeverCombine.details:
+  en: "Sets TaskbarGlomLevel=2 ('Combine taskbar buttons: Never'), also on other monitors' taskbars. Each window shows up as a button with its title, which makes switching between them easier. Works on Windows 10 and Windows 11 23H2 or newer."
+  pt-BR: "Define TaskbarGlomLevel=2 ('Combinar botões da barra de tarefas: Nunca'), também nas barras de outros monitores. Cada janela aparece como um botão com o título, o que facilita alternar entre elas. Funciona no Windows 10 e no Windows 11 23H2 ou mais novo."
+
+catalog.clockSeconds.name:
+  en: "Show seconds in the clock"
+  pt-BR: "Mostrar segundos no relógio"
+catalog.clockSeconds.details:
+  en: "Shows hours, minutes, and seconds in the taskbar clock. Works on Windows 10 (after restarting File Explorer) and on Windows 11 22H2 or newer. Uses a bit more power, since the taskbar updates every second."
+  pt-BR: "Relógio da barra de tarefas em horas, minutos e segundos. Funciona no Windows 10 (após reiniciar o Explorer) e no Windows 11 22H2 atualizado ou mais novo. Usa um pouco mais de energia, por atualizar a barra a cada segundo."
+
+catalog.startRecommendations.name:
+  en: "Disable Start recommendations"
+  pt-BR: "Desativar recomendações no Iniciar"
+catalog.startRecommendations.description:
+  en: "Removes tips, shortcuts and suggested apps from the Start menu (Windows 11)."
+  pt-BR: "Tira dicas, atalhos e apps sugeridos do menu Iniciar (Windows 11)."
+catalog.startRecommendations.details:
+  en: "Sets Start_IrisRecommendations=0 ('Show recommendations for tips, shortcuts, new apps, and more'). The Start menu stops showing promotional suggestions and tips in the Recommended section. Recent files stay (you can remove them in Settings > Personalization > Start)."
+  pt-BR: "Define Start_IrisRecommendations=0 ('Mostrar recomendações de dicas, atalhos, novos aplicativos e muito mais'). O menu Iniciar deixa de mostrar sugestões promocionais e dicas na área de recomendados. Os arquivos recentes continuam (dá para tirar em Configurações > Personalização > Iniciar)."
+
+# ---------------------------------------------------------------- General
+catalog.endTask.name:
+  en: "Enable End task on right-click"
+  pt-BR: "Habilitar Finalizar tarefa com botão direito"
+catalog.endTask.description:
+  en: "Adds 'End task' when you right-click the taskbar."
+  pt-BR: "Adiciona 'Finalizar tarefa' ao clicar com o botão direito na barra de tarefas."
+catalog.endTask.details:
+  en: "Sets TaskbarEndTask=1 (Windows 11 23H2+, or 22H2 updated to build 22621.2361 or later). When you right-click a frozen app on the taskbar, the 'End task' option shows up, no need to open Task Manager."
+  pt-BR: "Liga TaskbarEndTask=1 (Windows 11 23H2+, ou 22H2 atualizado a partir da build 22621.2361). Ao clicar com o botão direito num app travado na barra de tarefas, aparece a opção 'Finalizar tarefa', sem precisar abrir o Gerenciador de Tarefas."
+
+catalog.verboseBsod.name:
+  en: "Blue screen details"
+  pt-BR: "Detalhes na tela azul"
+catalog.verboseBsod.description:
+  en: "Shows the error code and parameters on the blue screen."
+  pt-BR: "Mostra o código e os parâmetros do erro na tela azul."
+catalog.verboseBsod.details:
+  en: "Sets DisplayParameters=1 in CrashControl. If your PC hits a blue screen, the error's technical parameters show on screen, making it easier to find out which driver caused the problem."
+  pt-BR: "Define DisplayParameters=1 em CrashControl. Se o PC der tela azul, os parâmetros técnicos do erro aparecem na tela, facilitando descobrir qual driver causou o problema."
+
+catalog.verboseStatus.name:
+  en: "Detailed startup and shutdown messages"
+  pt-BR: "Mensagens detalhadas ao ligar e desligar"
+catalog.verboseStatus.description:
+  en: "Shows what Windows is doing during boot, sign-in and shutdown."
+  pt-BR: "Mostra o que o Windows está fazendo durante o boot, o login e o desligamento."
+catalog.verboseStatus.details:
+  en: "Applies the VerboseStatus=1 policy. Instead of just 'Please wait', Windows shows messages like 'Applying user settings' or 'Stopping services', which helps you find out what's making boot or shutdown slow."
+  pt-BR: "Aplica a política VerboseStatus=1. Em vez de só 'Aguarde', o Windows mostra mensagens como 'Aplicando configurações do usuário' ou 'Parando serviços', o que ajuda a descobrir o que está deixando o boot ou o desligamento lento."
+
+catalog.noLockScreen.name:
+  en: "Skip the lock screen"
+  pt-BR: "Pular tela de bloqueio"
+catalog.noLockScreen.description:
+  en: "Goes straight to the password/PIN, without the picture and clock screen."
+  pt-BR: "Vai direto para a senha/PIN, sem a tela com imagem e relógio."
+catalog.noLockScreen.details:
+  en: "Applies the NoLockScreen=1 policy. When you turn on or lock the PC, the picture and clock screen is skipped and sign-in shows up right away. Security is the same: password, PIN and Windows Hello are still required. Some Windows editions may ignore the policy."
+  pt-BR: "Aplica a política NoLockScreen=1. Ao ligar ou bloquear o PC, a tela com imagem e relógio é pulada e o login aparece direto. A segurança é a mesma: senha, PIN e Windows Hello continuam sendo pedidos. Em algumas edições do Windows a política pode ser ignorada."
+
+catalog.wuNoAutoReboot.name:
+  en: "No automatic restarts by Windows Update"
+  pt-BR: "Sem reinício automático pelo Windows Update"
+catalog.wuNoAutoReboot.description:
+  en: "Windows won't restart on its own to install updates while you're signed in."
+  pt-BR: "O Windows não reinicia sozinho para instalar atualizações com você logado."
+catalog.wuNoAutoReboot.details:
+  en: "While someone is signed in, Windows Update waits for a manual restart. Applies when updates install automatically. Some editions, including Home, may ignore this setting."
+  pt-BR: "Com alguém conectado, o Windows Update aguarda um reinício manual. Vale quando as atualizações são instaladas automaticamente. Algumas edições, como a Home, podem ignorar o ajuste."
+
+catalog.wuNoDrivers.name:
+  en: "Don't install drivers via Windows Update"
+  pt-BR: "Não instalar drivers pelo Windows Update"
+catalog.wuNoDrivers.description:
+  en: "Stops Windows Update from replacing your graphics card driver and other device drivers."
+  pt-BR: "Impede o Windows Update de trocar o driver da placa de vídeo e de outros dispositivos."
+catalog.wuNoDrivers.details:
+  en: "To install drivers for new devices, use the manufacturer's website."
+  pt-BR: "Para instalar drivers de dispositivos novos, use o site do fabricante."
+
+catalog.utcTime.name:
+  en: "Fix dual boot time (UTC)"
+  pt-BR: "Corrigir hora no dual boot (UTC)"
+catalog.utcTime.description:
+  en: "Keeps the motherboard clock in UTC, like Linux and macOS: the time stops going wrong when you switch systems."
+  pt-BR: "Relógio da placa-mãe em UTC, como no Linux e no macOS: a hora para de ficar errada ao trocar de sistema."
+catalog.utcTime.details:
+  en: "Sets RealTimeIsUniversal=1 and syncs the clock right away. Linux and macOS store the motherboard time in UTC; Windows, by default, stores it in local time. In dual boot this leaves the Windows clock off by your UTC offset (3 hours in Brasília) after using the other system. With this tweak, both agree. Without Linux or macOS on the PC, there's no reason to turn it on. Linux-side alternative: 'timedatectl set-local-rtc 1'."
+  pt-BR: "Define RealTimeIsUniversal=1 e sincroniza o relógio na hora. O Linux e o macOS guardam a hora da placa-mãe em UTC; o Windows, por padrão, em horário local. Em dual boot isso faz a hora do Windows ficar 3 horas errada (no fuso de Brasília) depois de usar o outro sistema. Com o ajuste, os dois concordam. Sem Linux ou macOS no PC não há motivo para ligar. Alternativa do lado do Linux: 'timedatectl set-local-rtc 1'."
+
+# ---------------------------------------------------------------- Tools (one-shot actions)
+catalog.flushDns.name:
+  en: "Flush DNS cache"
+  pt-BR: "Limpar cache DNS"
+catalog.flushDns.description:
+  en: "Clears the DNS cache (fixes sites/servers that won't connect)."
+  pt-BR: "Apaga o cache de DNS (resolve sites/servidores que não conectam)."
+catalog.flushDns.details:
+  en: "Windows looks up website addresses again. This may help if a site stopped loading after a network change."
+  pt-BR: "O Windows consulta novamente os endereços dos sites. Pode ajudar se algum site parou de abrir após uma mudança de rede."
+
+catalog.purgeStandby.name:
+  en: "Free standby memory"
+  pt-BR: "Liberar memória em espera"
+catalog.purgeStandby.description:
+  en: "Frees RAM by clearing cached files."
+  pt-BR: "Libera RAM ocupada pelo cache de arquivos."
+catalog.purgeStandby.details:
+  en: "Clears cached data from RAM without closing programs. This can help when free RAM is very low. Windows may have to read the data again later."
+  pt-BR: "Limpa dados em cache na RAM sem fechar programas. Pode ajudar quando sobra pouca RAM. O Windows pode precisar ler os dados de novo mais tarde."
+
+catalog.diskCleanup.name:
+  en: "Run Disk Cleanup"
+  pt-BR: "Executar Limpeza de Disco"
+catalog.diskCleanup.description:
+  en: "Choose what to delete in the Windows tool."
+  pt-BR: "Você escolhe o que apagar na ferramenta do Windows."
+catalog.diskCleanup.details:
+  en: "Opens cleanmgr.exe, the official Windows tool for deleting temporary files, update cache and other disposable items. You choose what to delete in the window that opens."
+  pt-BR: "Abre o cleanmgr.exe, a ferramenta oficial do Windows para apagar arquivos temporários, cache de atualizações e outros itens descartáveis. Você escolhe o que apagar na janela que abrir."
+
+catalog.ssdTrim.name:
+  en: "Optimize SSD (TRIM)"
+  pt-BR: "Otimizar SSD (TRIM)"
+catalog.ssdTrim.description:
+  en: "Tells the system SSD which space is free."
+  pt-BR: "Informa ao SSD do sistema quais espaços estão livres."
+catalog.ssdTrim.details:
+  en: "Windows runs TRIM regularly. You can run it after deleting many files. It doesn't defragment the SSD."
+  pt-BR: "O Windows já faz TRIM regularmente. Você pode executá-lo após apagar muitos arquivos. A operação não desfragmenta o SSD."
+
+catalog.repairSystem.name:
+  en: "Repair system files"
+  pt-BR: "Reparar arquivos do sistema"
+catalog.repairSystem.description:
+  en: "Runs DISM, then SFC, to fix corrupted Windows files."
+  pt-BR: "Roda o DISM e depois o SFC para corrigir arquivos corrompidos do Windows."
+catalog.repairSystem.details:
+  en: "DISM may download replacement components through Windows Update."
+  pt-BR: "O DISM pode baixar componentes de reposição pelo Windows Update."
+
+catalog.networkReset.name:
+  en: "Reset network"
+  pt-BR: "Redefinir rede"
+catalog.networkReset.description:
+  en: "May fix connection problems. Requires a restart."
+  pt-BR: "Pode corrigir problemas de conexão. Requer reinício."
+catalog.networkReset.details:
+  en: "Resets network settings. You may lose your static IP configuration. A restart is required."
+  pt-BR: "Restaura as configurações de rede. Você pode perder o IP fixo configurado. Requer reinício."
+
+catalog.removeOnedrive.name:
+  en: "Remove OneDrive"
+  pt-BR: "Remover OneDrive"
+catalog.removeOnedrive.description:
+  en: "Uninstalls OneDrive (your local files are kept)."
+  pt-BR: "Desinstala o OneDrive (seus arquivos locais são mantidos)."
+catalog.removeOnedrive.details:
+  en: "Closes OneDrive and runs the official uninstaller (OneDriveSetup.exe /uninstall). Cloud sync stops and the app no longer starts with Windows. Files already in the OneDrive folder stay on your PC."
+  pt-BR: "Fecha o OneDrive e executa o desinstalador oficial (OneDriveSetup.exe /uninstall). A sincronização com a nuvem para e o app deixa de iniciar com o Windows. Os arquivos que já estão na pasta OneDrive continuam no PC."
+
+catalog.syncTime.name:
+  en: "Sync clock now"
+  pt-BR: "Sincronizar relógio agora"
+catalog.syncTime.description:
+  en: 'Sets the clock right this one time. For dual boot, turn on "Fix dual boot time (UTC)".'
+  pt-BR: 'Acerta a hora só desta vez. Para dual boot, ligue "Corrigir hora no dual boot (UTC)".'
+catalog.syncTime.details:
+  en: "Syncs the clock now and requires internet access. To fix the clock when switching operating systems, use “Fix dual boot time (UTC)”."
+  pt-BR: "Acerta a hora agora e precisa de internet. Para corrigir a hora ao alternar entre sistemas, use “Corrigir hora no dual boot (UTC)”."

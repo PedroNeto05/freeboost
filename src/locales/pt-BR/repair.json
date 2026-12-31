@@ -1,0 +1,104 @@
+{
+  "title": "Reparos do Windows",
+  "tools": {
+    "verify": "Verificar",
+    "readOnly": "Só leitura",
+    "repair": "Reparar",
+    "order": "Se houver arquivos corrompidos, use Reparar imagem (DISM) antes de Reparar arquivos (SFC).",
+    "admin": "Reparos e verificações do sistema exigem administrador. A verificação do PATH continua disponível."
+  },
+  "actions": {
+    "dismScan": {
+      "title": "Imagem do Windows (DISM)",
+      "description": "Procura componentes danificados do Windows.",
+      "button": "Verificar imagem",
+      "confirmTitle": "Verificar a imagem do Windows?"
+    },
+    "sfcVerify": {
+      "title": "Arquivos de sistema (SFC)",
+      "description": "Procura arquivos danificados sem alterá-los.",
+      "button": "Verificar arquivos",
+      "confirmTitle": "Verificar os arquivos de sistema do Windows?"
+    },
+    "dismRepair": {
+      "title": "Reparo da imagem do Windows (DISM)",
+      "description": "Pode baixar arquivos pelo Windows Update.",
+      "button": "Reparar imagem",
+      "confirmTitle": "Reparar a imagem do Windows?"
+    },
+    "sfcRepair": {
+      "title": "Reparo de arquivos de sistema (SFC)",
+      "button": "Reparar arquivos",
+      "confirmTitle": "Reparar os arquivos de sistema do Windows?"
+    },
+    "diskScan": {
+      "title": "Verificação da unidade do Windows (CHKDSK)",
+      "description": "Pode corrigir erros durante a verificação.",
+      "button": "Verificar e corrigir unidade",
+      "confirmTitle": "Verificar a unidade do Windows?"
+    }
+  },
+  "confirm": {
+    "duration": "Isso pode levar vários minutos.",
+    "scanAdvice": "A ferramenta varre o PC inteiro. É melhor não jogar nem usar o PC enquanto isso, para não demorar mais. Você pode navegar pelo FreeBoost. Não desligue nem reinicie o PC até terminar."
+  },
+  "result": {
+    "title": "Resultado da ferramenta do Windows",
+    "running": "Em execução: {{action}}…",
+    "closeBlocked": "Aguarde a ferramenta do Windows terminar antes de fechar o FreeBoost.",
+    "restartBlocked": "Aguarde a ferramenta de reparo do Windows terminar antes de reiniciar.",
+    "finished": "{{action}} terminou",
+    "actionFailed": "{{action}} falhou",
+    "failed": "Não foi possível executar a ferramenta do Windows",
+    "dismScanFailed": "A verificação da imagem do Windows (DISM) falhou",
+    "exitCode": "Código de saída {{code}}",
+    "noExitCode": "Código de saída indisponível",
+    "restart": "O Windows informou que é necessário reiniciar. Salve seu trabalho e reinicie quando puder.",
+    "output": "Saída da ferramenta do Windows",
+    "noOutput": "A ferramenta não retornou texto.",
+    "imageHealth": {
+      "healthy": "O DISM não encontrou componentes danificados.",
+      "repairable": "O DISM encontrou componentes danificados que podem ser reparados.",
+      "nonRepairable": "O DISM encontrou corrupção que não pode reparar. Use as opções de recuperação nas Configurações do Windows para reparar a instalação."
+    },
+    "disk": {
+      "clean": "O CHKDSK não encontrou erros no sistema de arquivos nesta verificação.",
+      "fixed": "O CHKDSK encontrou e corrigiu erros no sistema de arquivos."
+    },
+    "followUp": {
+      "dismScan": "Use o reparo se o resultado acima indicar um problema corrigível.",
+      "sfcVerify": "Se o SFC indicar falhas de integridade, repare primeiro a imagem com o DISM. Depois, use Reparar arquivos."
+    }
+  },
+  "paths": {
+    "title": "Entradas inválidas no PATH",
+    "description": "O Windows usa o PATH para encontrar programas pelo nome no terminal.",
+    "check": {
+      "title": "PATH do usuário e do sistema",
+      "description": "Inclui apenas unidades internas e outros discos locais fixos.",
+      "button": "Verificar PATH",
+      "running": "Verificando o PATH…"
+    },
+    "failed": "Não foi possível verificar o PATH",
+    "empty": "Nenhum caminho inválido entre os que foi possível verificar.",
+    "found_one": "{{total}} entrada inválida no PATH",
+    "found_other": "{{total}} entradas inválidas no PATH",
+    "scope": {
+      "user": "PATH do usuário",
+      "system": "PATH do sistema"
+    },
+    "issue": {
+      "missing": "Pasta inexistente",
+      "notDirectory": "Aponta para um arquivo"
+    },
+    "expanded": "Caminho expandido: {{path}}",
+    "manual": {
+      "title": "Corrigir uma entrada no Windows",
+      "openSettings": "Abrir Propriedades do Sistema",
+      "openFailed": "Não foi possível abrir as Propriedades do Sistema do Windows",
+      "open": "Em Propriedades do Sistema, selecione a aba Avançado e clique em Variáveis de Ambiente. Você também pode pesquisar por variáveis de ambiente no menu Iniciar.",
+      "select": "Selecione Path em Variáveis de usuário ou Variáveis do sistema, conforme o resultado acima, e clique em Editar. Alterar variáveis do sistema exige permissão de administrador.",
+      "edit": "Copie a entrada original antes de editar. Aponte para a pasta atual do programa ou remova a entrada se ela não for mais necessária. Abra um novo terminal para usar o PATH atualizado."
+    }
+  }
+}

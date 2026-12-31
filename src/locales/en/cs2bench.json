@@ -1,0 +1,347 @@
+{
+  "full": {
+    "button": "Full benchmark",
+    "confirm": "Start",
+    "intro": "Allow about {{minutes}} min and avoid using the PC or switching windows. CS2 opens and closes several times. Resolution and graphics settings are restored afterward.",
+    "introUnknown": "Avoid using the PC or switching windows until the test finishes. CS2 opens and closes several times. Resolution and graphics settings are restored afterward.",
+    "levelLabel": "Benchmark level",
+    "level": {
+      "quick": {
+        "title": "Quick",
+        "description": "Normal, Light and Heavy · {{rounds}} rounds · ~{{minutes}} min",
+        "short": "Normal, Light and Heavy"
+      },
+      "detailed": {
+        "title": "Detailed",
+        "description": "Separates resolution and graphics · {{rounds}} rounds · ~{{minutes}} min",
+        "short": "Separates resolution and graphics"
+      },
+      "maximum": {
+        "title": "Maximum",
+        "description": "Tests each graphics setting · {{rounds}} rounds · ~{{minutes}} min",
+        "short": "Tests each graphics setting"
+      }
+    },
+    "stage": {
+      "normal": "Normal",
+      "light": "Light",
+      "heavy": "Heavy",
+      "nativeLow": "Native · low graphics",
+      "lowHigh": "Low resolution · max graphics",
+      "mediumLow": "Medium resolution · low graphics",
+      "mediumHigh": "Medium resolution · max graphics",
+      "heavyNoMsaa": "Heavy without MSAA",
+      "heavyLowShadows": "Heavy with low shadows",
+      "heavyLowShaders": "Heavy with low shaders",
+      "heavyLowTextures": "Heavy with low models/textures",
+      "heavyLowParticles": "Heavy with low particles",
+      "heavyLowAo": "Heavy with low ambient occlusion"
+    },
+    "setting": {
+      "heavyNoMsaa": "MSAA",
+      "heavyLowShadows": "Shadows",
+      "heavyLowShaders": "Shaders",
+      "heavyLowTextures": "Models / textures",
+      "heavyLowParticles": "Particles",
+      "heavyLowAo": "Ambient occlusion"
+    },
+    "phase": {
+      "preparing": "Preparing",
+      "launching": "Opening CS2 and loading the map",
+      "benchmarking": "Measuring on the map",
+      "closing": "Closing CS2",
+      "closeManually": "Close CS2 to continue",
+      "finishing": "Restoring settings"
+    },
+    "round": "{{stage}} · Round {{round}} of {{total}}",
+    "remaining": "About {{time}} left",
+    "overtime": "Taking longer than estimated",
+    "cancelled": "Full benchmark cancelled. Settings restored.",
+    "closeBody": "CS2 will be closed if the benchmark opened it, and your settings will be restored.",
+    "closing": "Cancelling the full benchmark and restoring your settings.",
+    "restorePending": "Settings from a full benchmark still need to be restored. Close CS2 and try again.",
+    "restore": "Restore settings",
+    "restored": "Full benchmark settings restored.",
+    "result": "Full benchmark result",
+    "partial": "Partial result: {{completed}} of {{planned}} configurations completed.",
+    "summaryWithHz": "Normal: {{avg}} FPS average · {{p1}} 1% low · {{hz}} monitor",
+    "summary": "Normal: {{avg}} FPS average · {{p1}} 1% low",
+    "monitor": {
+      "headroom": "Well tuned for your monitor",
+      "dips": "Average FPS is enough for {{hz}}, but drops below it in heavy moments",
+      "tight": "FPS is enough for {{hz}}, with little headroom",
+      "below": "FPS stays below your monitor's {{hz}}",
+      "keep": "Keep your current settings.",
+      "recommended": "Highest tested quality within the target range of {{targetAvg}} average FPS and {{targetP1}} 1% low: {{stage}} ({{avg}} and {{p1}}).",
+      "noneMet": "No tested configuration was within range of the {{targetAvg}} average FPS and {{targetP1}} 1% low targets."
+    },
+    "verdict": {
+      "gpu": {
+        "title": "The graphics card limits FPS",
+        "action": "Lower the resolution or graphics quality to gain FPS."
+      },
+      "cpu": {
+        "title": "The processor likely limits FPS",
+        "action": "Close CPU-heavy apps. Lowering graphics quality produced little gain."
+      },
+      "balanced": {
+        "title": "Graphics card and processor are near the same limit",
+        "action": "Lowering graphics quality gave a small gain."
+      },
+      "fpsCap": {
+        "title": "An FPS limit may be active",
+        "action": "Check fps_max, V-Sync and the driver's FPS limit before testing again."
+      },
+      "gpuUnderLoad": {
+        "title": "The graphics card hits its limit on Heavy",
+        "action": "Keep the lighter settings for more FPS."
+      },
+      "missingTelemetry": {
+        "title": "Couldn't identify the limit",
+        "action": "There weren't enough usable map, GPU, CPU or memory readings."
+      },
+      "inconsistent": {
+        "title": "Couldn't identify the limit",
+        "action": "The rounds of at least one stage varied too much.",
+        "stages": "Varied too much: {{stages}}."
+      },
+      "noContrast": {
+        "title": "Couldn't identify the limit",
+        "action": "The FPS and GPU load changes didn't point to a clear limit."
+      }
+    },
+    "same": "Normal used the same settings as Light. The comparison used Heavy.",
+    "headroom": "The graphics card still had headroom on Heavy.",
+    "lowRam": "Windows used the drive when RAM ran low. Close memory-heavy apps before playing.",
+    "vramFull": "Video memory was nearly full and 1% low dropped. Lower texture quality or resolution.",
+    "hotGpu": "The graphics card was hot and slowed down under load. Check airflow and cooling.",
+    "missingExtras": "Some sensors didn't report enough data to assess memory or GPU temperature.",
+    "crossover": {
+      "title": "Resolution vs. graphics",
+      "resolution": "Lowering only resolution",
+      "graphics": "Lowering only graphics"
+    },
+    "impacts": {
+      "title": "Impact of each setting",
+      "setting": "Setting"
+    },
+    "noClearDiff": "No clear difference",
+    "roundsTitle": "Round details",
+    "applyTitle": "Apply this CS2 configuration?",
+    "inUse": "In use",
+    "samplingInfo": "About measurement sampling",
+    "samplingMissing": "About one sample per second. FPS impact hasn’t been measured.",
+    "filters": {
+      "resolution": "Resolution",
+      "aspect": "Aspect ratio",
+      "all": "All",
+      "empty": "No rounds match these filters."
+    },
+    "discarded": "Not used in average",
+    "roundName": "Round {{round}} · {{stage}}",
+    "config": "CS2 settings",
+    "readings": "Results",
+    "columns": {
+      "round": "Round",
+      "average": "Average",
+      "max": "Max",
+      "min": "Min"
+    },
+    "unavailable": "No data",
+    "numbers": {
+      "gpu": "GPU usage (%)",
+      "temperature": "GPU temperature (°C)",
+      "hotspot": "GPU hotspot (°C)",
+      "clock": "GPU clock (MHz)",
+      "power": "GPU power (W)",
+      "vram": "Video memory used / total",
+      "cpu": "CPU usage (%)",
+      "threads": "CPU usage by logical core (%)",
+      "ram": "Lowest free RAM",
+      "committed": "Committed memory",
+      "pages": "Disk page reads/s",
+      "samples": "Map samples"
+    }
+  },
+  "play": {
+    "button": "Open CS2",
+    "opened": "Opening CS2 through Steam…",
+    "failed": "Could not open CS2"
+  },
+  "section": {
+    "info": "About the benchmark",
+    "title": "CS2 video profiles",
+    "description_one": "Measures average FPS and 1% low over {{count}} round before and {{count}} after applying settings.",
+    "description_other": "Measures average FPS and 1% low over {{count}} rounds before and {{count}} after applying settings."
+  },
+  "profile": {
+    "provisional": "Provisional",
+    "choose": "Choose a video profile",
+    "photoAlt": "Example of CS2 with the {{profile}} profile",
+    "photoCaption": "Example image",
+    "settings": "Settings",
+    "skinsDetails": "Profile quality: Very high.",
+    "graphics": "Graphics",
+    "antiAliasing": "Anti-aliasing",
+    "start": "Test and apply",
+    "savedTo": "Your current settings are backed up before applying.",
+    "nvidiaOnly": "Available on NVIDIA GPUs",
+    "keepCurrent": "Keep current",
+    "currentValue": "Current value: {{value}}",
+    "reset": "Reset to preset",
+    "applyFirst": "Apply the menu FPS limit change before testing.",
+    "testKeepsScreen": "The test keeps your display settings. Use Apply to change them.",
+    "changeCount_zero": "No changes to apply",
+    "changeCount_one": "{{total}} setting will change",
+    "changeCount_other": "{{total}} settings will change"
+  },
+  "screen": {
+    "title": "Screen",
+    "info": "About screen settings",
+    "displayMode": "Display mode",
+    "mode": {
+      "windowed": "Windowed",
+      "fullscreen": "Fullscreen",
+      "fullscreenWindowed": "Fullscreen windowed"
+    },
+    "aspectRatio": "Aspect ratio",
+    "aspect": {
+      "0": "Normal 4:3",
+      "1": "Widescreen 16:9",
+      "2": "Widescreen 16:10"
+    },
+    "resolution": "Resolution",
+    "refreshRate": "Refresh rate",
+    "refreshByWindows": "Windows sets the refresh rate in this mode.",
+    "systemRate": "set by Windows",
+    "hint": "If the profile’s resolution is unavailable, Apply keeps your current one. Use the graphics control panel to stretch 4:3.",
+    "noModes": "Couldn't read available resolutions. Check your display settings in Windows.",
+    "crosshairWarning": "Changing the resolution can alter your crosshair size in CS2. Revert doesn’t undo this."
+  },
+  "convars": {
+    "title": "FPS limits",
+    "unavailable": "CS2 hasn't saved this option on this account yet. Change it once in the game to edit it here.",
+    "hint": "The menu FPS cap changes only if you choose a different value."
+  },
+  "blockers": {
+    "title": "Before you start",
+    "recheck": "Check again",
+    "openMap": "Open map in Steam Workshop",
+    "openMapFailed": "Couldn't open the Steam Workshop"
+  },
+  "running": {
+    "progress": "Benchmark progress",
+    "stage": {
+      "before": "Before",
+      "applying": "Applying",
+      "after": "After",
+      "awaitingRestart": "Restart"
+    },
+    "step": "{{stage}} · round {{round}} of {{total}}",
+    "starting": "Starting…",
+    "cancelling": "Cancelling…",
+    "hint": "Leave the mouse, keyboard and CS2 alone until the test finishes.",
+    "needsFocus": "Click CS2 on the taskbar."
+  },
+  "pending": {
+    "interrupted": "The <name>{{profile}}</name> profile benchmark was interrupted. Cancel it to start over.",
+    "interruptedApplying": "The <name>{{profile}}</name> profile benchmark was interrupted while applying the profile. Cancel it to start over.",
+    "waiting": "The <name>{{profile}}</name> profile benchmark is waiting to continue.",
+    "waitingRestart": "Restart your PC to finish the <name>{{profile}}</name> benchmark. Shutting down or signing out won’t count.",
+    "restartNow": "Restart now",
+    "cancelBench": "Cancel benchmark"
+  },
+  "fps": {
+    "pendingNote": "FPS cap restoration is pending. Close CS2 before reopening FreeBoost to check. Any new cap you chose will be kept.",
+    "problemTitle": "CS2's fps_max couldn't be restored",
+    "reason": "Reason: {{reason}}",
+    "originalValue": "Enter fps_max {{value}} in the CS2 console to restore the limit. Or close the game and replace cs2_machine_convars.vcfg with the backup.",
+    "noLine": "The file used the game’s default limit. Set the limit in CS2 or close the game and replace cs2_machine_convars.vcfg with the backup.",
+    "backup": "Backup: {{path}}",
+    "discard": "Dismiss"
+  },
+  "revert": {
+    "title": "Original video settings",
+    "pendingFirst": "Continue or cancel the pending benchmark before reverting.",
+    "backupFrom": "Backup from {{date}}. Windows optimizations are reverted in Restore.",
+    "button": "Revert CS2 video"
+  },
+  "start": {
+    "confirm": "Start the test",
+    "summary_one": "<name>{{profile}}</name> profile: CS2 video settings (with a backup) and {{count}} Windows optimization ({{windowsProfile}} profile).",
+    "summary_other": "<name>{{profile}}</name> profile: CS2 video settings (with a backup) and {{count}} Windows optimizations ({{windowsProfile}} profile).",
+    "summaryNone": "The test applies and backs up video settings for <name>{{profile}}</name>. The profile’s Windows tweaks are already on.",
+    "restorePoint": "Create a restore point before applying",
+    "resumeConfirm": "Continue the test",
+    "withoutPoint": "Test without a restore point"
+  },
+  "warning": {
+    "title": "Don't use the PC during the test",
+    "body_one": "Allow {{min}}–{{max}} min. CS2 opens and closes {{count}} time.",
+    "body_other": "Allow {{min}}–{{max}} min. CS2 opens and closes {{count}} times.",
+    "localOnly": "FreeBoost only opens CS2 on a local benchmark map: it doesn't join any match or server. Keep FACEIT and Gamers Club closed until the end.",
+    "mayRestart": "Some Windows tweaks may require a restart before the second measurement."
+  },
+  "restart": {
+    "title": "Restart to continue the test",
+    "applied": "Profile applied. FPS still needs to be measured with the Windows changes.",
+    "autoResume": "After the restart, FreeBoost opens on its own and asks whether it can continue.",
+    "manualResume": "After the restart, open FreeBoost to continue.",
+    "steamHint": "Open Steam after restarting. Keep FACEIT and Gamers Club closed.",
+    "later": "Later"
+  },
+  "close": {
+    "title": "Close FreeBoost in the middle of the test?",
+    "closing": "Cancelling the test, closing CS2 and checking fps_max. FreeBoost closes right after.",
+    "body": "FreeBoost cancels the test and closes CS2 if it opened the game. If the map’s FPS limit is still in place, FreeBoost tries to restore it.",
+    "keepTesting": "Continue the test",
+    "confirm": "Cancel and close"
+  },
+  "resume": {
+    "notRestartedTitle": "Restart your PC to continue",
+    "notRestartedBody": "Benchmark for {{profile}}. Shutting down or signing out won’t count.",
+    "warmup": "Before the rounds, FreeBoost waits for Steam to open and Windows to finish loading (about 1 min).",
+    "interruptedTitle": "CS2 benchmark interrupted",
+    "askTitle": "Continue the {{profile}} profile benchmark?",
+    "applyingBody": "FreeBoost closed while applying the profile. It restores fps_max if the map's change is still there. To undo any profile changes, use Revert CS2 video (Counter-Strike 2 screen) and Restore (Windows).",
+    "interruptedBody": "FreeBoost closed before applying the profile. It restores fps_max if the map's change is still there.",
+    "appliedBody": "The profile is applied. The test still needs to measure FPS with it active.",
+    "gotIt": "Got it"
+  },
+  "result": {
+    "before": "Before",
+    "after": "After",
+    "fps": "{{value}} FPS",
+    "profile": "{{profile}} profile",
+    "avgFps": "Average FPS",
+    "p1": "1% low",
+    "mapChanged": "The map changed between measurements. Run the test again to confirm the result.",
+    "windowsFailed": "Some Windows optimizations failed:",
+    "details": "Details",
+    "rounds": "Rounds before: {{before}} — after: {{after}} (average FPS/1% low).",
+    "windowsLine": "Windows: {{items}}.",
+    "tweaks_one": "{{count}} tweak enabled",
+    "tweaks_other": "{{count}} tweaks enabled",
+    "tools_one": "{{count}} tool",
+    "tools_other": "{{count}} tools",
+    "withRestart": "with a PC restart",
+    "videoUnchanged": "CS2's video settings already matched the profile."
+  },
+  "completion": {
+    "title": "Benchmark complete",
+    "partialTitle": "Benchmark stopped with a partial result"
+  },
+  "toast": {
+    "applyFailed": "Couldn't apply the video settings",
+    "revertFailed": "Couldn't revert",
+    "restarting": "Restarting in 5 seconds…",
+    "restartFailed": "Couldn't restart",
+    "discardFailed": "Couldn't cancel the benchmark",
+    "discardFpsFailed": "Couldn't dismiss",
+    "cancelFailed": "Couldn't cancel",
+    "cancelled": "Benchmark cancelled",
+    "cancelledDescription": "To undo applied changes, use Revert CS2 video and Restore for Windows.",
+    "stillPending": "The benchmark is still pending",
+    "stopped": "The CS2 benchmark stopped"
+  }
+}

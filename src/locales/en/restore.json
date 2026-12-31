@@ -1,0 +1,105 @@
+{
+  "title": "Restore",
+  "revert": {
+    "sectionTitle": "Undo optimizations",
+    "title": "Revert all optimizations",
+    "description": "Includes AMD driver tweaks.",
+    "button": "Revert all",
+    "reverting": "Reverting…",
+    "revertingLabel": "Reverting",
+    "dialog": {
+      "title": "Revert FreeBoost's optimizations?",
+      "description": "Restores previous Windows and AMD driver settings while keeping your later changes. Some tweaks may require a restart."
+    },
+    "toast": {
+      "failedAll": "Couldn't revert everything",
+      "pendingStep": "Action needed to finish",
+      "nothing": "Nothing to revert",
+      "done": "Optimizations reverted",
+      "failed": "Couldn't revert"
+    }
+  },
+  "points": {
+    "title": "Windows restore points",
+    "openUiFailed": "Couldn't open System Restore",
+    "relaunchFailed": "Couldn't restart as administrator",
+    "needsAdmin": {
+      "title": "Administrator access needed",
+      "description": "Only administrators can view restore points.",
+      "relaunch": "Restart as administrator"
+    },
+    "empty": {
+      "title": "No restore points yet",
+      "description": "Create one before making changes to Windows."
+    },
+    "goBack": {
+      "title": "Go back to a point",
+      "button": "Open System Restore"
+    }
+  },
+  "create": {
+    "trigger": "Create point",
+    "title": "Create restore point",
+    "description": "Windows may take a few minutes to save the system state.",
+    "label": "Description",
+    "defaultDescription": "Manual point",
+    "created": "Restore point created",
+    "failed": "Couldn't create the point",
+    "creatingLabel": "Creating",
+    "creating": "Creating…",
+    "submit": "Create",
+    "tryAgainHint": "Once protection is on, try again."
+  },
+  "protection": {
+    "open": "Open System Protection",
+    "openFailed": "Couldn't open System Protection",
+    "offTitle": "Couldn't create a restore point",
+    "offHint": "Without a restore point, use Restore › Revert all to undo the tweaks."
+  },
+  "backups": {
+    "openFolder": "Open folder",
+    "openFolderFailed": "Couldn't open the folder",
+    "restore": "Restore",
+    "restoreFile": "Restore {{name}}",
+    "restoringLabel": "Restoring",
+    "restored": "Backup restored",
+    "restoreFailed": "Couldn't restore",
+    "registry": {
+      "title": "Registry backups",
+      "description": "Copies from Deep Scan and complete uninstall."
+    },
+    "empty": {
+      "title": "No backups yet"
+    },
+    "confirm": {
+      "title": "Restore this backup?",
+      "description": "The registry values saved in <file>{{name}}</file> will be applied again. Some changes only take effect after restarting the PC."
+    },
+    "delete": {
+      "label": "Delete {{name}}",
+      "tooltip": "Delete",
+      "all": "Delete all",
+      "action": "Delete",
+      "oneTitle": "Delete this backup?",
+      "oneDescription": "<file>{{name}}</file>This file goes to the Recycle Bin. After that FreeBoost can't restore this copy.",
+      "allTitle_one": "Delete {{count, number}} backup?",
+      "allTitle_other": "Delete {{count, number}} backups?",
+      "allDescription": "{{size}} will go to the Recycle Bin. After that FreeBoost can't restore these copies.",
+      "done_one": "{{count, number}} backup moved to the Recycle Bin",
+      "done_other": "{{count, number}} backups moved to the Recycle Bin",
+      "failed": "Couldn't delete"
+    },
+    "game": {
+      "pending": "Needed by a pending operation",
+      "unknown": "FreeBoost couldn't read which CS2 copies are in use, so they can't be deleted.",
+      "title": "CS2 file backups",
+      "description": "To restore video settings, go to Counter-Strike 2 › Video › Revert CS2 video.",
+      "usedByRevert": "Original for “Revert video”",
+      "kind": {
+        "cs2Video": "CS2 video",
+        "cs2FpsMax": "CS2 fps_max",
+        "cs2Autoexec": "CS2 autoexec.cfg"
+      }
+    }
+  }
+}

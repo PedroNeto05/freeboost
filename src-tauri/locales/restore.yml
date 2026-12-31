@@ -1,0 +1,75 @@
+# Backend texts of src-tauri/src/restore.rs and tweaks/backup.rs (restore points and backups). Format and rules: docs/i18n.md.
+# Every key in this file starts with "restore.".
+_version: 2
+
+restore.openProtectionFailed:
+  en: "Couldn't open System Protection (code %{code}). Open it manually: Control Panel > System > System Protection."
+  pt-BR: "Não foi possível abrir a Proteção do Sistema (código %{code}). Abra manualmente: Painel de Controle > Sistema > Proteção do Sistema."
+restore.openSystemRestoreFailed:
+  en: "Couldn't open System Restore (code %{code})."
+  pt-BR: "Não foi possível abrir a Restauração do Sistema (código %{code})."
+restore.openFolderFailed:
+  en: "Couldn't open the folder (code %{code}). It's at %{path}."
+  pt-BR: "Não foi possível abrir a pasta (código %{code}). Ela fica em %{path}."
+
+# Restore points
+restore.defaultPointDescription:
+  en: Restore point
+  pt-BR: Ponto de restauração
+restore.protectionOff:
+  en: "System Protection is off on the Windows drive. To create restore points, go to System Properties › System Protection › Configure. Turning it on reserves disk space."
+  pt-BR: "A Proteção do Sistema está desligada na unidade do Windows. Para criar pontos, abra Propriedades do Sistema › Proteção do Sistema › Configurar. Ativar a proteção reserva espaço em disco."
+restore.disabledByPolicy:
+  en: System Restore is turned off by a group policy on this PC (DisableSR). Talk to whoever manages this PC or continue without a restore point.
+  pt-BR: A Restauração do Sistema está desativada por uma política de grupo neste PC (DisableSR). Fale com quem administra o PC ou continue sem ponto.
+restore.frequencyNotRestored:
+  en: " (warning: couldn't restore %{value}: %{error})"
+  pt-BR: " (aviso: não foi possível restaurar %{value}: %{error})"
+restore.unexpectedPowershell:
+  en: "Unexpected response from PowerShell: %{error}"
+  pt-BR: "Resposta inesperada do PowerShell: %{error}"
+restore.pointNotCreated:
+  en: Windows didn't create the restore point. Check that System Protection is on for the system drive.
+  pt-BR: O Windows não criou o ponto de restauração. Verifique se a Proteção do Sistema está ligada na unidade do sistema.
+restore.pointFailed:
+  en: "Couldn't create the restore point: %{error}"
+  pt-BR: "Não foi possível criar o ponto de restauração: %{error}"
+
+# .reg backups
+restore.invalidBackupName:
+  en: "Invalid backup name: %{name}"
+  pt-BR: "Nome de backup inválido: %{name}"
+restore.notARegBackup:
+  en: "%{name} doesn't look like a valid registry backup."
+  pt-BR: "O arquivo %{name} não parece ser um backup de registro válido."
+restore.backupRestored:
+  en: "%{name}. Some changes only take effect after restarting your PC."
+  pt-BR: "%{name}. Algumas mudanças só valem após reiniciar o PC."
+restore.importAccessDenied:
+  en: Access denied while importing %{name}. Open FreeBoost as administrator.
+  pt-BR: Acesso negado ao importar %{name}. Abra o FreeBoost como administrador.
+restore.importFailed:
+  en: "Couldn't import %{name}: %{error}"
+  pt-BR: "Falha ao importar %{name}: %{error}"
+
+# tweaks/backup.rs
+restore.tweakBackupFailed:
+  en: "Couldn't create the backup: %{error}"
+  pt-BR: "Falha ao gerar backup: %{error}"
+
+# Deleting FreeBoost's own backups
+restore.backupInUseRevert:
+  en: '%{name} is kept: "Revert CS2 video" uses it.'
+  pt-BR: '%{name} foi mantido: o "Reverter vídeo do CS2" usa essa cópia.'
+restore.backupInUsePending:
+  en: "%{name} is kept: a pending CS2 operation may need it."
+  pt-BR: "%{name} foi mantido: uma operação pendente do CS2 pode precisar dele."
+restore.backupInUseUnknown:
+  en: "%{name} is kept: FreeBoost couldn't check which CS2 backups are in use."
+  pt-BR: "%{name} foi mantido: não foi possível conferir quais backups do CS2 estão em uso."
+restore.backupNotOurs:
+  en: "%{name} is not a FreeBoost backup."
+  pt-BR: "%{name} não é um backup do FreeBoost."
+restore.deleteBackupFailed:
+  en: "Couldn't move %{name} to the Recycle Bin: %{error}"
+  pt-BR: "Não foi possível mover %{name} para a Lixeira: %{error}"

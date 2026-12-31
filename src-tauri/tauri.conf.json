@@ -1,0 +1,77 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FreeBoost",
+  "version": "../package.json",
+  "identifier": "com.freeboost.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build && npm run notices:check",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "FreeBoost",
+        "width": 1280,
+        "height": 760,
+        "minWidth": 640,
+        "minHeight": 640,
+        "center": true,
+        "dragDropEnabled": false,
+        "decorations": false,
+        "visible": false,
+        "backgroundColor": "#121212"
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "font-src": "'self' data:",
+        "img-src": "'self' data: blob:",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'"
+      },
+      "dangerousDisableAssetCspModification": ["style-src"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": {
+      "../LICENSE": "LICENSE",
+      "../THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt"
+    },
+    "createUpdaterArtifacts": true,
+    "shortDescription": "Anti-cheat-safe PC optimizer for Windows",
+    "category": "Utility",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "installerHooks": "windows/installer-hooks.nsh",
+        "languages": ["English", "PortugueseBR"],
+        "customLanguageFiles": {
+          "English": "windows/languages/English.nsh",
+          "PortugueseBR": "windows/languages/PortugueseBR.nsh"
+        },
+        "displayLanguageSelector": false
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEJCODJDRDA2QTM2QzIwNzkKUldSNUlHeWpCczJDdXpqQS9aMGtKWkI3S3BlZUNCazh0c01seDZiYTZzMy85Kzl3cXdzQ2g5cWkK",
+      "endpoints": ["https://github.com/PedroNeto05/freeboost/releases/latest/download/latest.json"],
+      "requireSignedVersion": true,
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

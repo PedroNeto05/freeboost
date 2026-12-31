@@ -1,0 +1,564 @@
+# Backend texts of src-tauri/src/cs2bench/ (CS2 benchmark). Format and rules: docs/i18n.md.
+# Every key in this file starts with "cs2bench.".
+# Nothing here is saved to disk translated: state.json and results keep codes/raw values and are translated when read.
+_version: 2
+
+# --- Profiles (names follow the glossary: Balanced / Performance / Competitive) ---
+cs2bench.profile.balanced.name:
+  en: Balanced
+  pt-BR: Equilibrado
+cs2bench.profile.balanced.description:
+  en: "Balances image quality and FPS."
+  pt-BR: "Equilibra qualidade de imagem e FPS."
+cs2bench.profile.performance.name:
+  en: Performance
+  pt-BR: Desempenho
+cs2bench.profile.performance.description:
+  en: "Lower graphics, higher FPS priority."
+  pt-BR: "Gráficos mais leves, foco em FPS."
+cs2bench.profile.competitive.name:
+  en: Competitive
+  pt-BR: Competitivo
+cs2bench.profile.competitive.description:
+  en: "Prioritizes FPS and visibility during play."
+  pt-BR: "Prioriza FPS e visibilidade na partida."
+cs2bench.profile.skins.name:
+  en: Skins
+  pt-BR: Skins
+cs2bench.profile.skins.description:
+  en: "More detailed skins, lower FPS."
+  pt-BR: "Skins mais detalhadas, FPS menor."
+
+cs2bench.videoApply.noVideo:
+  en: "Open CS2 once on this Steam account to create its video settings file, then close the game."
+  pt-BR: "Abra o CS2 uma vez nesta conta Steam para criar o arquivo de vídeo e depois feche o jogo."
+cs2bench.videoApply.invalidVideo:
+  en: "FreeBoost could not read the CS2 video settings file. Check the file and try again."
+  pt-BR: "O FreeBoost não conseguiu ler o arquivo de vídeo do CS2. Verifique o arquivo e tente de novo."
+cs2bench.videoApply.accountChanged:
+  en: "The active Steam account or its configuration changed. Check the video settings and try again."
+  pt-BR: "A conta Steam ativa ou a configuração dela mudou. Confira os ajustes de vídeo e tente de novo."
+cs2bench.videoApply.invalidSettings:
+  en: "Some video settings are invalid for this profile or computer. Review the options and try again."
+  pt-BR: "Alguns ajustes de vídeo são inválidos para este perfil ou computador. Revise as opções e tente de novo."
+cs2bench.videoApply.unsupportedScreen:
+  en: "The monitor doesn’t support that combination of display mode, resolution and refresh rate. Nothing was changed. Check again and pick options from the list."
+  pt-BR: "O monitor não aceita essa combinação de modo, resolução e taxa de atualização. Nada foi alterado. Verifique de novo e escolha opções da lista."
+cs2bench.videoApply.invalidConvars:
+  en: "FreeBoost can't change one of the contrast or FPS limit options on this account. Nothing was changed. Check again, or change it in the game."
+  pt-BR: "O FreeBoost não consegue mudar uma das opções de contraste ou limite de FPS nesta conta. Nada foi alterado. Verifique de novo ou mude no jogo."
+cs2bench.videoApply.convarsOnly:
+  en: "%{error} Some contrast or FPS limit settings may still be changed. Use Revert CS2 video to restore them from the backup."
+  pt-BR: "%{error} Algumas opções de contraste ou limite de FPS podem continuar alteradas. Use Reverter vídeo do CS2 para restaurá-las do backup."
+cs2bench.videoApply.backupListDamaged:
+  en: "The list of CS2 video backups is damaged (%{path}), so FreeBoost changed nothing. The backup files are still in %{folder}. To continue, rename the list and try again: the current settings will then count as the original ones."
+  pt-BR: "A lista de backups de vídeo do CS2 está danificada (%{path}), então o FreeBoost não alterou nada. Os arquivos de backup continuam em %{folder}. Para continuar, renomeie a lista e tente de novo: as configurações atuais passam a valer como as originais."
+cs2bench.videoApply.unchanged:
+  en: "The selected video settings are already in effect."
+  pt-BR: "Os ajustes de vídeo selecionados já estão em uso."
+cs2bench.videoApply.done:
+  en: "CS2 video settings applied. To undo, use Revert CS2 video."
+  pt-BR: "Ajustes de vídeo do CS2 aplicados. Para desfazer, use Reverter vídeo do CS2."
+
+# --- Video settings (names as the game shows them) ---
+cs2bench.video.setting.vsync:
+  en: Wait for Vertical Sync (V-Sync)
+  pt-BR: Sincronização vertical (V-Sync)
+cs2bench.video.setting.reflex:
+  en: NVIDIA Reflex
+  pt-BR: NVIDIA Reflex
+cs2bench.video.setting.msaa:
+  en: Anti-Aliasing Mode (MSAA)
+  pt-BR: Antisserrilhado de múltiplas amostras
+cs2bench.video.setting.shadowQuality:
+  en: Global Shadow Quality
+  pt-BR: Qualidade global das sombras
+cs2bench.video.setting.dynamicShadows:
+  en: Dynamic Shadows
+  pt-BR: Sombras dinâmicas
+cs2bench.video.setting.textureDetail:
+  en: Model / Texture Detail
+  pt-BR: Detalhe dos modelos e texturas
+cs2bench.video.setting.textureFiltering:
+  en: Texture Filtering Mode
+  pt-BR: Modo de filtragem das texturas
+cs2bench.video.setting.shaderDetail:
+  en: Shader Detail
+  pt-BR: Detalhe dos sombreadores
+cs2bench.video.setting.particleDetail:
+  en: Particle Detail
+  pt-BR: Detalhe das partículas
+cs2bench.video.setting.ambientOcclusion:
+  en: Ambient Occlusion
+  pt-BR: Oclusão de ambiente
+cs2bench.video.setting.hdr:
+  en: High Dynamic Range (HDR)
+  pt-BR: High Dynamic Range (HDR)
+cs2bench.video.setting.parallax:
+  en: Parallax Occlusion
+  pt-BR: Mapeamento de oclusão de paralaxe
+cs2bench.video.setting.unknown:
+  en: Video setting
+  pt-BR: Configuração de vídeo
+
+# --- Options in cs2_machine_convars.vcfg (names as the game shows them) ---
+cs2bench.convar.contrast:
+  en: Boost Player Contrast
+  pt-BR: Aumentar contraste dos jogadores
+cs2bench.convar.fpsMax:
+  en: Max FPS In Game
+  pt-BR: Máximo de QPS no jogo
+cs2bench.convar.fpsMaxUi:
+  en: Max FPS In Menus
+  pt-BR: Máximo de QPS nos menus
+cs2bench.convar.noLimit:
+  en: No limit
+  pt-BR: Sem limite
+
+# --- Video values ("F" = feminine form in Portuguese) ---
+cs2bench.video.value.off:
+  en: Disabled
+  pt-BR: Desativado
+cs2bench.video.value.fsrOff:
+  en: Disabled (Highest Quality)
+  pt-BR: Desativado (maior qualidade)
+cs2bench.video.value.on:
+  en: Enabled
+  pt-BR: Ativado
+cs2bench.video.value.onBoost:
+  en: Enabled + Boost
+  pt-BR: Ativado + Boost
+cs2bench.video.value.none:
+  en: None
+  pt-BR: Nenhum
+cs2bench.video.value.msaa:
+  en: "%{level}x MSAA"
+  pt-BR: "MSAA %{level}x"
+cs2bench.video.value.low:
+  en: Low
+  pt-BR: Baixo
+cs2bench.video.value.medium:
+  en: Medium
+  pt-BR: Médio
+cs2bench.video.value.high:
+  en: High
+  pt-BR: Alto
+cs2bench.video.value.veryHigh:
+  en: Very High
+  pt-BR: Muito alto
+cs2bench.video.value.lowF:
+  en: Low
+  pt-BR: Baixa
+cs2bench.video.value.mediumF:
+  en: Medium
+  pt-BR: Média
+cs2bench.video.value.highF:
+  en: High
+  pt-BR: Alta
+cs2bench.video.value.veryHighF:
+  en: Very High
+  pt-BR: Muito alta
+cs2bench.video.value.sunOnly:
+  en: Sun Only
+  pt-BR: Só do sol
+cs2bench.video.value.all:
+  en: All
+  pt-BR: Todas
+cs2bench.video.value.anisotropic:
+  en: "Anisotropic %{level}x"
+  pt-BR: "Anisotrópica %{level}x"
+cs2bench.video.value.hdrRecommended:
+  en: Quality (recommended by the game)
+  pt-BR: Qualidade (recomendado pelo jogo)
+cs2bench.video.value.hdrPerformance:
+  en: Performance
+  pt-BR: Desempenho
+
+# --- What keeps the benchmark from starting (status blockers) ---
+cs2bench.blocker.notInstalled:
+  en: CS2 wasn't found on this Steam account.
+  pt-BR: O CS2 não foi encontrado nesta conta da Steam.
+cs2bench.blocker.notAdmin:
+  en: Run FreeBoost as administrator to change CS2's video settings or test a profile.
+  pt-BR: Abra o FreeBoost como administrador para mudar as configurações de vídeo do CS2 ou testar um perfil.
+cs2bench.blocker.steamClosed:
+  en: "Open Steam and sign in."
+  pt-BR: "Abra a Steam e faça login."
+cs2bench.blocker.steamLoggedOut:
+  en: Sign in to Steam.
+  pt-BR: Faça login na Steam.
+cs2bench.blocker.noConfig:
+  en: Couldn't find this account's CS2 video settings. Open CS2 once and close it.
+  pt-BR: As configurações de vídeo do CS2 desta conta não foram encontradas. Abra o CS2 uma vez e feche.
+cs2bench.blocker.configLinked:
+  en: "The CS2 settings folder uses a link, junction or virtual drive. Use a Steam installation with its userdata folder at a direct local path."
+  pt-BR: "A pasta de ajustes do CS2 passa por um link, junção ou unidade virtual. Use uma instalação da Steam com a pasta userdata em um caminho local direto."
+cs2bench.blocker.configReadOnly.video:
+  en: 'cs2_video.txt is marked as read-only. Uncheck "Read-only" in the file''s Properties (CS2 settings folder) and check again: FreeBoost doesn''t change this attribute on its own.'
+  pt-BR: 'O arquivo cs2_video.txt está marcado como somente leitura. Desmarque "Somente leitura" nas Propriedades do arquivo (pasta de configurações do CS2) e verifique de novo: o FreeBoost não muda esse atributo sozinho.'
+cs2bench.blocker.configReadOnly.convars:
+  en: 'cs2_machine_convars.vcfg is marked as read-only. Uncheck "Read-only" in the file''s Properties (CS2 settings folder) and check again: FreeBoost doesn''t change this attribute on its own.'
+  pt-BR: 'O arquivo cs2_machine_convars.vcfg está marcado como somente leitura. Desmarque "Somente leitura" nas Propriedades do arquivo (pasta de configurações do CS2) e verifique de novo: o FreeBoost não muda esse atributo sozinho.'
+cs2bench.blocker.configReadOnly.both:
+  en: 'cs2_video.txt and cs2_machine_convars.vcfg are marked as read-only. Uncheck "Read-only" in each file''s Properties (CS2 settings folder) and check again: FreeBoost doesn''t change this attribute on its own.'
+  pt-BR: 'Os arquivos cs2_video.txt e cs2_machine_convars.vcfg estão marcados como somente leitura. Desmarque "Somente leitura" nas Propriedades de cada arquivo (pasta de configurações do CS2) e verifique de novo: o FreeBoost não muda esse atributo sozinho.'
+cs2bench.blocker.cs2Update:
+  en: CS2 needs an update. Let Steam finish updating and check again.
+  pt-BR: O CS2 precisa ser atualizado. Deixe a Steam terminar a atualização e verifique de novo.
+cs2bench.blocker.cs2Open:
+  en: Close CS2 before starting.
+  pt-BR: Feche o CS2 antes de começar.
+cs2bench.blocker.faceitOpen:
+  en: "Close FACEIT (client and anti-cheat) and use the standard CS2, through Steam: the anti-cheat may mistake FreeBoost for something suspicious."
+  pt-BR: "Feche a FACEIT (cliente e anti-cheat) e use o CS2 padrão, pela Steam: o anti-cheat pode confundir o FreeBoost com algo suspeito."
+cs2bench.blocker.gamersClubOpen:
+  en: "Close Gamers Club (client and anti-cheat) and use the standard CS2, through Steam: the anti-cheat may mistake FreeBoost for something suspicious."
+  pt-BR: "Feche a Gamers Club (cliente e anti-cheat) e use o CS2 padrão, pela Steam: o anti-cheat pode confundir o FreeBoost com algo suspeito."
+cs2bench.blocker.mapMissing:
+  en: "Subscribe to the “CS2 FPS BENCHMARK DUST2” map in the Steam Workshop and wait for the download."
+  pt-BR: "Inscreva-se no mapa “CS2 FPS BENCHMARK DUST2” na Oficina Steam e aguarde o download."
+
+# --- Progress (sent live to the screen) ---
+cs2bench.progress.checking:
+  en: Checking Steam, CS2 and the anti-cheats…
+  pt-BR: Conferindo a Steam, o CS2 e os anti-cheats…
+cs2bench.progress.preparing:
+  en: Saving your CS2 settings…
+  pt-BR: Guardando as suas configurações do CS2…
+cs2bench.progress.waitingSteam:
+  en: Waiting for Steam to open and sign in…
+  pt-BR: Esperando a Steam abrir e fazer login…
+cs2bench.progress.settling:
+  en: Waiting for Windows to finish loading…
+  pt-BR: Esperando o Windows terminar de carregar…
+cs2bench.progress.restorePoint:
+  en: Creating a restore point…
+  pt-BR: Criando ponto de restauração…
+cs2bench.progress.applyingVideo:
+  en: Applying the CS2 video settings…
+  pt-BR: Aplicando as configurações de vídeo do CS2…
+cs2bench.progress.applyingWindows:
+  en: Applying the Windows optimizations…
+  pt-BR: Aplicando as otimizações do Windows…
+cs2bench.progress.finishing:
+  en: "Comparing results…"
+  pt-BR: "Comparando resultados…"
+cs2bench.progress.launching:
+  en: Opening CS2 on the benchmark map…
+  pt-BR: Abrindo o CS2 no mapa de benchmark…
+cs2bench.progress.benchmarking:
+  en: "Measuring FPS…"
+  pt-BR: "Medindo FPS…"
+cs2bench.progress.closing:
+  en: Closing CS2…
+  pt-BR: Fechando o CS2…
+cs2bench.progress.closeManually:
+  en: "Close CS2 with Alt+F4 to continue. If the game is frozen, end cs2.exe in Task Manager. This round's result is kept."
+  pt-BR: "Feche o CS2 com Alt+F4 para continuar. Se o jogo travar, encerre cs2.exe no Gerenciador de Tarefas. O resultado desta rodada fica guardado."
+cs2bench.progress.closeManuallyDiscarded:
+  en: "Close CS2 with Alt+F4 to continue. If it is frozen, end cs2.exe in Task Manager."
+  pt-BR: "Feche o CS2 com Alt+F4 para continuar. Se travar, encerre cs2.exe no Gerenciador de Tarefas."
+cs2bench.progress.waitingLaunch:
+  en: Waiting for CS2 to finish opening so it can be closed…
+  pt-BR: Esperando o CS2 terminar de abrir para fechá-lo…
+
+# --- Rounds (launch.rs) ---
+cs2bench.round.closedEarly:
+  en: CS2 closed before the test finished. Leave the game open until FreeBoost closes it.
+  pt-BR: O CS2 fechou antes do fim do teste. Deixe o jogo aberto até o FreeBoost fechar sozinho.
+cs2bench.round.didNotOpen:
+  en: CS2 didn't open. Check whether Steam showed a window asking to confirm launching the game, and try again.
+  pt-BR: O CS2 não abriu. Confira se a Steam mostrou uma janela pedindo para confirmar a abertura do jogo e tente de novo.
+cs2bench.round.timedOut:
+  en: 'The test ran out of time without a result. Check that the "CS2 FPS BENCHMARK DUST2" map is subscribed and up to date in the Steam Workshop.'
+  pt-BR: 'O teste passou do tempo sem resultado. Confira se o mapa "CS2 FPS BENCHMARK DUST2" está inscrito e atualizado na Oficina Steam.'
+cs2bench.round.missingVProf:
+  en: "The round ended without a VProf result. Run the test again and keep CS2 in the foreground."
+  pt-BR: "A rodada terminou sem resultado do VProf. Repita o teste e mantenha o CS2 em primeiro plano."
+cs2bench.round.lostFocus:
+  en: "CS2 was out of focus during measurement. Run the test again without switching windows."
+  pt-BR: "O CS2 ficou fora de foco durante a medição. Repita o teste sem trocar de janela."
+cs2bench.round.antiCheat:
+  en: "The benchmark stopped because an anti-cheat is active or its status couldn't be checked."
+  pt-BR: "O benchmark parou porque há um anti-cheat ativo ou não deu para verificar o estado dele."
+cs2bench.round.gameChanged:
+  en: "CS2 or an anti-cheat changed during the benchmark. Collection stopped."
+  pt-BR: "O CS2 ou um anti-cheat mudou durante o benchmark. A coleta foi interrompida."
+cs2bench.round.steamClosed:
+  en: "Steam isn't open. Open it without administrator privileges and try again."
+  pt-BR: "A Steam não está aberta. Abra sem permissão de administrador e tente de novo."
+cs2bench.round.faceitOpened:
+  en: "FACEIT was opened. Close FACEIT (client and anti-cheat) and try again with the standard CS2, through Steam: the anti-cheat may mistake FreeBoost for something suspicious."
+  pt-BR: "A FACEIT foi aberta. Feche a FACEIT (cliente e anti-cheat) e tente de novo com o CS2 padrão, pela Steam: o anti-cheat pode confundir o FreeBoost com algo suspeito."
+cs2bench.round.gamersClubOpened:
+  en: "Gamers Club was opened. Close Gamers Club (client and anti-cheat) and try again with the standard CS2, through Steam: the anti-cheat may mistake FreeBoost for something suspicious."
+  pt-BR: "A Gamers Club foi aberta. Feche a Gamers Club (cliente e anti-cheat) e tente de novo com o CS2 padrão, pela Steam: o anti-cheat pode confundir o FreeBoost com algo suspeito."
+cs2bench.round.cs2AlreadyOpen:
+  en: CS2 is already open. Close the game and try again.
+  pt-BR: O CS2 já está aberto. Feche o jogo e tente de novo.
+cs2bench.round.launchFailed:
+  en: "Couldn't ask Steam to open CS2: %{error}"
+  pt-BR: "Não foi possível pedir para a Steam abrir o CS2: %{error}"
+cs2bench.round.stillOpen:
+  en: CS2 is still open. Close the game and try again.
+  pt-BR: O CS2 continua aberto. Feche o jogo e tente de novo.
+
+# --- Errors of the flow (mod.rs) ---
+cs2bench.alreadyRunning:
+  en: The CS2 benchmark is already running.
+  pt-BR: O benchmark do CS2 já está rodando.
+cs2bench.applyOnlyInBenchmark:
+  en: Use Apply for screen and menu FPS limit changes. The benchmark keeps the current screen for both measurements, and both run without an FPS limit.
+  pt-BR: Use Aplicar para mudar a tela e o limite de FPS nos menus. O benchmark mantém a tela atual nas duas medições, e as duas rodam sem limite de FPS.
+cs2bench.stillPending:
+  en: "%{error} The benchmark is still pending: fix this and click Continue on the Counter-Strike 2 screen (or cancel the benchmark)."
+  pt-BR: "%{error} O benchmark continua pendente: resolva isso e clique em Continuar na tela Counter-Strike 2 (ou cancele o benchmark)."
+cs2bench.accountChanged:
+  en: The Steam account or the CS2 folder changed since the benchmark started. Sign in to the same Steam account or cancel the benchmark.
+  pt-BR: A conta da Steam ou a pasta do CS2 mudou desde o começo do benchmark. Entre na mesma conta da Steam ou cancele o benchmark.
+cs2bench.configNotAllowed:
+  en: "%{file} (not an allowed CS2 config file)"
+  pt-BR: "%{file} (não é uma configuração do CS2 liberada)"
+cs2bench.configChangedWhileWriting:
+  en: The CS2 config changed while FreeBoost was writing it. Close CS2 and try again.
+  pt-BR: A configuração do CS2 mudou enquanto o FreeBoost gravava. Feche o CS2 e tente de novo.
+cs2bench.alreadyPending:
+  en: A CS2 benchmark is already waiting to continue. Continue or cancel that one first.
+  pt-BR: Já existe um benchmark do CS2 esperando para continuar. Continue ou cancele aquele primeiro.
+cs2bench.cs2NotFound:
+  en: CS2 wasn't found.
+  pt-BR: O CS2 não foi encontrado.
+cs2bench.configNotFound:
+  en: The CS2 settings weren't found.
+  pt-BR: As configurações do CS2 não foram encontradas.
+cs2bench.previousFpsPending:
+  en: The fps_max from a previous test hasn't been restored yet. Close CS2 and try again (if the Counter-Strike 2 screen shows a problem, fix it or dismiss it).
+  pt-BR: O fps_max de um teste anterior ainda não foi restaurado. Feche o CS2 e tente de novo (se a tela Counter-Strike 2 mostrar um problema, resolva ou descarte o pendente).
+cs2bench.nothingToResume:
+  en: There's no CS2 benchmark to continue.
+  pt-BR: Não há benchmark do CS2 para continuar.
+cs2bench.interruptedBefore:
+  en: The benchmark was interrupted before applying the profile. Cancel it and start over.
+  pt-BR: O benchmark foi interrompido antes de aplicar o perfil. Cancele e comece de novo.
+cs2bench.interruptedApplying:
+  en: The benchmark was interrupted while applying the profile. Cancel it and start over.
+  pt-BR: O benchmark foi interrompido enquanto aplicava o perfil. Cancele e comece de novo.
+cs2bench.notRestartedYet:
+  en: "The PC hasn't restarted yet. Use Restart now to finish the second measurement: shutting down doesn't count."
+  pt-BR: "O PC ainda não foi reiniciado. Use Reiniciar agora para concluir a segunda medição: desligar não conta."
+cs2bench.resumePaused:
+  en: "The benchmark is paused. Continue or cancel it on the Counter-Strike 2 screen."
+  pt-BR: "O benchmark está pausado. Na tela Counter-Strike 2, continue ou cancele o teste."
+cs2bench.steamDidNotOpen:
+  en: Steam didn't open. Open Steam, sign in and click Continue. The benchmark is still pending.
+  pt-BR: A Steam não abriu. Abra a Steam, faça login e clique em Continuar. O benchmark continua pendente.
+cs2bench.fpsNotRestored:
+  en: "FPS cap restoration is pending. Close CS2 before reopening FreeBoost to check. Any new cap you chose will be kept."
+  pt-BR: "Limite de FPS pendente. Na próxima abertura do FreeBoost, feche o CS2 para verificar. Se você mudou o limite, sua escolha será mantida."
+cs2bench.restorePointName:
+  en: "Before the CS2 benchmark (%{profile} profile)"
+  pt-BR: "Antes do benchmark do CS2 (perfil %{profile})"
+cs2bench.restorePointFailed:
+  en: "Couldn't create the restore point (%{error}). Nothing was changed."
+  pt-BR: "Não foi possível criar o ponto de restauração (%{error}). Nada foi alterado."
+cs2bench.missingRounds:
+  en: Not enough rounds to compare.
+  pt-BR: Faltaram rodadas para comparar.
+
+# --- Why a pending fps_max can't be restored on its own (saved as a code, translated when shown) ---
+cs2bench.fpsProblem.protected:
+  en: FreeBoost's safety check refused to write to cs2_machine_convars.vcfg (it isn't in the expected CS2 settings folder).
+  pt-BR: A proteção do FreeBoost recusou gravar no cs2_machine_convars.vcfg (ele não está na pasta de configurações do CS2 esperada).
+cs2bench.fpsProblem.accessDenied:
+  en: Windows denied access to cs2_machine_convars.vcfg (read-only or locked by another program).
+  pt-BR: O Windows negou acesso ao cs2_machine_convars.vcfg (somente leitura ou bloqueado por outro programa).
+cs2bench.fpsProblem.missing:
+  en: cs2_machine_convars.vcfg wasn't found (the CS2 settings folder was moved or deleted).
+  pt-BR: O cs2_machine_convars.vcfg não foi encontrado (a pasta de configurações do CS2 foi movida ou apagada).
+cs2bench.fpsProblem.invalidFormat:
+  en: cs2_machine_convars.vcfg is in an unexpected format.
+  pt-BR: O cs2_machine_convars.vcfg está num formato inesperado.
+
+# --- Command results ---
+cs2bench.fpsDiscarded:
+  en: "Reminder dismissed. CS2's fps_max stays as it is, and the backup is available in Restore."
+  pt-BR: "Pendência descartada. O fps_max do CS2 fica como está, e o backup está em Restauração."
+cs2bench.noFpsProblem:
+  en: "No pending fps_max restore reminder to dismiss."
+  pt-BR: "Nenhuma pendência de fps_max para descartar."
+cs2bench.discard.noPending:
+  en: There was no pending benchmark.
+  pt-BR: Não havia benchmark pendente.
+cs2bench.discard.nothingApplied:
+  en: Nothing from the profile had been applied.
+  pt-BR: Nada do perfil tinha sido aplicado.
+cs2bench.discard.appliedKept:
+  en: The applied settings stay; use Revert to go back.
+  pt-BR: As configurações aplicadas continuam; use Reverter para voltar ao que era.
+cs2bench.discard.done:
+  en: "Benchmark cancelled. %{applied}"
+  pt-BR: "Benchmark cancelado. %{applied}"
+cs2bench.discard.doneFpsPending:
+  en: "Benchmark cancelled. %{applied} FreeBoost checks fps_max the next time it opens with CS2 closed and keeps any new limit you chose."
+  pt-BR: "Benchmark cancelado. %{applied} O FreeBoost verifica o fps_max na próxima abertura com o CS2 fechado e mantém o novo limite que você escolheu."
+cs2bench.revert.pendingBench:
+  en: There's a pending CS2 benchmark. Continue or cancel it before reverting.
+  pt-BR: Há um benchmark do CS2 pendente. Continue ou cancele o benchmark antes de reverter.
+cs2bench.revert.noBackup:
+  en: There's no backup of the CS2 video settings.
+  pt-BR: Não há backup das configurações de vídeo do CS2.
+cs2bench.revert.missingLine:
+  en: "Couldn't restore the %{key} setting. The backup is still available."
+  pt-BR: "Não foi possível restaurar a opção %{key}. O backup continua disponível."
+cs2bench.revert.otherAccount:
+  en: This backup belongs to another Steam account's settings. Sign in to the account the profile was applied to in order to revert.
+  pt-BR: O backup é das configurações de outra conta da Steam. Entre na conta em que o perfil foi aplicado para reverter.
+cs2bench.revert.closeCs2:
+  en: Close CS2 before reverting.
+  pt-BR: Feche o CS2 antes de reverter.
+cs2bench.revert.done:
+  en: CS2 video settings reverted.
+  pt-BR: Configurações de vídeo do CS2 revertidas.
+cs2bench.openMap.steamClosed:
+  en: Open Steam (normally, not as administrator) and try again.
+  pt-BR: Abra a Steam (normalmente, não como administrador) e tente de novo.
+cs2bench.openMap.failed:
+  en: Couldn't open the Steam Workshop. Open Steam and try again.
+  pt-BR: Não foi possível abrir a Oficina Steam. Abra a Steam e tente de novo.
+cs2bench.restart.noPending:
+  en: There's no benchmark waiting for a restart.
+  pt-BR: Não há benchmark esperando reinício.
+cs2bench.restart.comment:
+  en: "FreeBoost: restarting to continue the CS2 benchmark."
+  pt-BR: "FreeBoost: reiniciando para continuar o benchmark do CS2."
+
+# --- Writing the game files (fsio.rs, kv.rs) ---
+cs2bench.write.invalidPath:
+  en: Invalid path to write the CS2 config.
+  pt-BR: Caminho inválido para gravar a configuração do CS2.
+cs2bench.write.failed:
+  en: "Couldn't write %{file}: %{error}"
+  pt-BR: "Não foi possível gravar %{file}: %{error}"
+cs2bench.invalidFormat:
+  en: "CS2 config file in an unexpected format: %{error}"
+  pt-BR: "Arquivo de configuração do CS2 em formato inesperado: %{error}"
+
+# --- Resume task in the Task Scheduler (resume.rs) ---
+cs2bench.task.description:
+  en: "FreeBoost: continues the CS2 benchmark after a restart. Temporary: deleted when the benchmark continues, finishes or is cancelled."
+  pt-BR: "FreeBoost: continua o benchmark do CS2 depois de reiniciar. Temporária: é apagada ao continuar, concluir ou cancelar."
+cs2bench.task.unavailable:
+  en: "Task Scheduler unavailable: %{error}"
+  pt-BR: "Agendador de Tarefas indisponível: %{error}"
+cs2bench.task.connectFailed:
+  en: "Couldn't connect to the Task Scheduler: %{error}"
+  pt-BR: "Não foi possível conectar ao Agendador de Tarefas: %{error}"
+cs2bench.task.rootFailed:
+  en: "Task Scheduler: %{error}"
+  pt-BR: "Agendador de Tarefas: %{error}"
+cs2bench.task.createFolderFailed:
+  en: "Couldn't create the task folder: %{error}"
+  pt-BR: "Não foi possível criar a pasta da tarefa: %{error}"
+cs2bench.task.readFailed:
+  en: "Couldn't read the registered task: %{error}"
+  pt-BR: "Não foi possível ler a tarefa registrada: %{error}"
+cs2bench.task.registerFailed:
+  en: "Couldn't schedule the benchmark to resume: %{error}"
+  pt-BR: "Não foi possível agendar a retomada do benchmark: %{error}"
+cs2bench.task.unknownUser:
+  en: Couldn't identify the user.
+  pt-BR: Não foi possível identificar o usuário.
+cs2bench.task.folderNotFound:
+  en: Task folder not found.
+  pt-BR: Pasta da tarefa não encontrada.
+cs2bench.task.unexpected:
+  en: "scheduled task %{task} (content differs from what was expected)"
+  pt-BR: "tarefa agendada %{task} (conteúdo diferente do esperado)"
+
+# --- "Open CS2" button (CS2 screen) ---
+cs2bench.play.busy:
+  en: "FreeBoost is running the benchmark or changing the CS2 settings. Wait for it to finish and try again."
+  pt-BR: "O FreeBoost está rodando o benchmark ou mudando os ajustes do CS2. Espere terminar e tente de novo."
+cs2bench.play.notInstalled:
+  en: "CS2 was not found on this PC."
+  pt-BR: "O CS2 não foi encontrado neste PC."
+cs2bench.play.steamClosed:
+  en: "Open Steam first, then try again."
+  pt-BR: "Abra a Steam primeiro e tente de novo."
+cs2bench.play.alreadyOpen:
+  en: "CS2 is already open."
+  pt-BR: "O CS2 já está aberto."
+cs2bench.play.failed:
+  en: "Could not ask Steam to open CS2: %{error}"
+  pt-BR: "Não foi possível pedir para a Steam abrir o CS2: %{error}"
+
+# --- autoexec.cfg (autoexec.rs) and the closed-game check of every CS2 write ---
+cs2bench.game.open:
+  en: Close CS2 to continue.
+  pt-BR: Feche o CS2 para continuar.
+cs2bench.game.unknown:
+  en: "Couldn't check whether CS2 is closed. Try again."
+  pt-BR: Não foi possível conferir se o CS2 está fechado. Tente de novo.
+cs2bench.autoexec.notInstalled:
+  en: "CS2's cfg folder wasn't found on this PC."
+  pt-BR: A pasta cfg do CS2 não foi encontrada neste PC.
+cs2bench.autoexec.busy:
+  en: Wait for the CS2 test or settings change to finish.
+  pt-BR: Espere o teste ou a mudança de ajustes do CS2 terminar.
+cs2bench.autoexec.invalidName:
+  en: Use only letters, numbers, _ and -, with .cfg if you like.
+  pt-BR: Use só letras, números, _ e -, com .cfg se quiser.
+cs2bench.autoexec.selfName:
+  en: autoexec can't run itself. Enter the name of your own CFG.
+  pt-BR: O autoexec não pode executar a si mesmo. Digite o nome da sua CFG.
+cs2bench.autoexec.cfgMissing:
+  en: "%{name}.cfg isn't in CS2's cfg folder."
+  pt-BR: "%{name}.cfg não está na pasta cfg do CS2."
+cs2bench.autoexec.loop:
+  en: "%{name}.cfg runs autoexec, so the two would call each other forever. Remove that line from your CFG."
+  pt-BR: "%{name}.cfg executa o autoexec, e os dois ficariam se chamando sem parar. Tire essa linha da sua CFG."
+cs2bench.autoexec.readOnly:
+  en: "autoexec.cfg is read-only, so it was left as it is. Turn that off in the file's Properties to continue."
+  pt-BR: O autoexec.cfg está como somente leitura e não foi mudado. Desmarque isso nas Propriedades do arquivo para continuar.
+cs2bench.autoexec.damaged:
+  en: "The FreeBoost block in autoexec.cfg was edited by hand, so nothing was changed. Fix or delete it in a text editor."
+  pt-BR: O bloco do FreeBoost no autoexec.cfg foi editado à mão, e nada foi mudado. Corrija ou apague o bloco num editor de texto.
+cs2bench.autoexec.unsupported:
+  en: "autoexec.cfg is too big or saved as UTF-16, so nothing was changed. Save it as UTF-8 in a text editor."
+  pt-BR: O autoexec.cfg é grande demais ou está salvo em UTF-16, e nada foi mudado. Salve como UTF-8 num editor de texto.
+cs2bench.autoexec.resultTooLarge:
+  en: "Saving would make autoexec.cfg too large for FreeBoost to read and undo. Nothing was changed."
+  pt-BR: "Ao salvar, o autoexec.cfg ficaria grande demais para o FreeBoost ler e desfazer a alteração. Nada foi mudado."
+cs2bench.autoexec.changed:
+  en: autoexec.cfg changed in the meantime, so nothing was changed. Try again.
+  pt-BR: O autoexec.cfg mudou durante a operação, e nada foi mudado. Tente de novo.
+cs2bench.autoexec.nothingToUndo:
+  en: "There's no FreeBoost block in autoexec.cfg."
+  pt-BR: Não há bloco do FreeBoost no autoexec.cfg.
+cs2bench.autoexec.failed:
+  en: "Couldn't change autoexec.cfg: %{error}"
+  pt-BR: "Não foi possível mudar o autoexec.cfg: %{error}"
+cs2bench.full.invalidBackup:
+  en: "The full benchmark backup couldn't be read safely."
+  pt-BR: "Não foi possível ler com segurança o backup do benchmark completo."
+cs2bench.full.waitForLaunch:
+  en: "Steam may still be opening CS2. Wait a moment and try restoring again."
+  pt-BR: "A Steam ainda pode estar abrindo o CS2. Espere um pouco e tente restaurar de novo."
+cs2bench.full.restorePending:
+  en: "The full benchmark settings still need to be restored. Close CS2 and retry in the Video tab."
+  pt-BR: "As configurações do benchmark completo ainda precisam ser restauradas. Feche o CS2 e tente de novo na aba Vídeo."
+cs2bench.full.displayUnavailable:
+  en: "Couldn't find supported low and native resolutions for the CS2 display."
+  pt-BR: "Não foi possível encontrar resoluções baixa e nativa compatíveis com a tela do CS2."
+cs2bench.full.ambiguousConfig:
+  en: "Some CS2 settings are repeated in the file. The full benchmark can't restore them safely."
+  pt-BR: "Algumas configurações do CS2 se repetem no arquivo. O benchmark completo não pode restaurá-las com segurança."
+cs2bench.full.mapChanged:
+  en: "The workshop map changed during the benchmark. Try again when the download is complete."
+  pt-BR: "O mapa da Oficina mudou durante o benchmark. Tente de novo quando o download terminar."
+cs2bench.full.configChanged:
+  en: "CS2 settings changed between rounds. The benchmark stopped to keep your changes."
+  pt-BR: "As configurações do CS2 mudaram entre as rodadas. O benchmark parou para preservar suas mudanças."
+cs2bench.full.interrupted:
+  en: "The full benchmark was interrupted."
+  pt-BR: "O benchmark completo foi interrompido."

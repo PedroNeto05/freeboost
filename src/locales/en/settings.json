@@ -1,0 +1,39 @@
+{
+  "title": "Settings",
+  "general": {
+    "title": "General"
+  },
+  "language": {
+    "title": "Language · Idioma"
+  },
+  "theme": {
+    "title": "Theme",
+    "options": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark",
+      "darkGreen": "Dark green"
+    }
+  },
+  "safety": {
+    "title": "Safety",
+    "autoRestorePoint": {
+      "title": "Create a restore point before dangerous tweaks",
+      "description": "If something goes wrong, you can roll Windows back to how it was."
+    },
+    "confirmDangerous": {
+      "title": "Ask for confirmation before dangerous tweaks"
+    },
+    "showDangerous": {
+      "title": "Show dangerous tweaks",
+      "description": "Dangerous tweaks that are already on stay visible in Optimizations."
+    }
+  },
+  "about": {
+    "title": "About",
+    "version": "Version",
+    "updateAvailable": "Version {{version}} is available.",
+    "anticheatTitle": "Anti-cheat",
+    "anticheatDescription": "FreeBoost doesn't touch the running game or anti-cheats (FACEIT, Gamers Club, Vanguard and EAC). In CS2, it only changes config files, with a backup."
+  }
+}

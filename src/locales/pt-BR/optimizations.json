@@ -1,0 +1,123 @@
+{
+  "title": "Otimizações",
+  "subtitle": {
+    "withCount": "{{active}} de {{total}} ajustes ativos."
+  },
+  "search": {
+    "placeholder": "Buscar",
+    "label": "Buscar otimização"
+  },
+  "tabs": {
+    "toggle": "Ajustes",
+    "action": "Ferramentas"
+  },
+  "empty": {
+    "loadFailed": "Não foi possível carregar as otimizações",
+    "noMatch": "Nenhum resultado para “{{query}}”.",
+    "noneInTab": "Nenhuma otimização nesta aba.",
+    "clearSearch": "Limpar busca",
+    "noDisabled": "Nenhum ajuste desativado"
+  },
+  "sections": {
+    "dualboot": {
+      "label": "Dual boot"
+    },
+    "gaming": {
+      "label": "Jogos"
+    },
+    "performance": {
+      "label": "Desempenho"
+    },
+    "network": {
+      "label": "Rede"
+    },
+    "privacy": {
+      "label": "Privacidade"
+    },
+    "appearance": {
+      "label": "Aparência"
+    },
+    "general": {
+      "label": "Sistema"
+    }
+  },
+  "dualBoot": {
+    "found": "{{name}} encontrado.",
+    "foundIn": "{{name}} encontrado em {{locations}}.",
+    "list": "{{items}} e {{last}}"
+  },
+  "hvci": {
+    "pendingRestart": {
+      "faceit": "A Integridade de Memória (HVCI) já foi ligada, mas só vale depois de reiniciar. O FACEIT AC exige essa proteção: reinicie o PC antes de jogar.",
+      "vanguard": "A Integridade de Memória (HVCI) já foi ligada, mas só vale depois de reiniciar. O Riot Vanguard pode exigir essa proteção: reinicie o PC antes de jogar.",
+      "both": "A Integridade de Memória (HVCI) já foi ligada, mas só vale depois de reiniciar. O FACEIT AC exige essa proteção, e o Riot Vanguard pode exigir: reinicie o PC antes de jogar."
+    },
+    "off": {
+      "faceit": "A Integridade de Memória (HVCI) está desligada, e o FACEIT AC exige essa proteção. Ative em Segurança do Windows › Segurança do dispositivo › Isolamento do Núcleo e reinicie o PC.",
+      "vanguard": "A Integridade de Memória (HVCI) está desligada, e o Riot Vanguard pode exigir essa proteção. Ative em Segurança do Windows › Segurança do dispositivo › Isolamento do Núcleo e reinicie o PC.",
+      "both": "A Integridade de Memória (HVCI) está desligada. O FACEIT AC exige essa proteção, e o Riot Vanguard pode exigir. Ative em Segurança do Windows › Segurança do dispositivo › Isolamento do Núcleo e reinicie o PC."
+    },
+    "openCoreIsolation": "Abrir Isolamento do Núcleo",
+    "openFailed": "Não foi possível abrir a Segurança do Windows",
+    "toastTitle": "Ligue a Integridade de Memória na Segurança do Windows",
+    "toastDescription": "Reinicie o PC depois de ativar. Depois, clique em Verificar.",
+    "check": "Verificar"
+  },
+  "restorePoint": {
+    "creating": "Criando ponto de restauração…",
+    "created": "Ponto de restauração criado",
+    "description": "Antes de {{name}}",
+    "failed": "Não foi possível criar o ponto de restauração ({{error}}). Nada foi alterado — você pode desativar essa proteção em Configurações."
+  },
+  "toast": {
+    "failed": "Falha em “{{name}}”",
+    "turnedOn": "“{{name}}” ativado",
+    "turnedOff": "“{{name}}” desativado",
+    "restartToApply": "Reinicie o PC para aplicar a mudança."
+  },
+  "confirm": {
+    "hvciTitle": "Reativar a Integridade de Memória",
+    "enableTitle": "Ativar “{{name}}”?",
+    "runTitle": "Executar “{{name}}”?",
+    "systemRepairDuration": "Costuma levar de 10 a 30 minutos, mas pode demorar mais.",
+    "conflictsTitle": "Isso pode afetar programas que você usa",
+    "hvciBody": "Ative a Integridade de Memória na Segurança do Windows. O Windows verifica se há drivers incompatíveis. Depois, reinicie o PC.",
+    "dangerousFallback": "Este ajuste pode deixar o sistema instável.",
+    "restorePointNote": "Um ponto de restauração será criado antes de aplicar.",
+    "cautionLabel": "Use com cuidado.",
+    "conflictsHeading": "Isso pode afetar programas que você usa:",
+    "whenEnabling": "Ao aplicar “{{name}}”:",
+    "whenDisabling": "Ao desativar “{{name}}”:",
+    "openWindowsSecurity": "Abrir Segurança do Windows",
+    "proceedAnyway": "Continuar mesmo assim",
+    "understandEnable": "Entendo, ativar",
+    "understandRun": "Entendo, executar",
+    "enableWithoutPoint": "Ativar sem ponto",
+    "runWithoutPoint": "Executar sem ponto"
+  },
+  "row": {
+    "recommended": "Recomendado",
+    "whatItDoes": "O que “{{name}}” faz",
+    "needsRestart": "Reinicie o PC para aplicar a mudança.",
+    "lockedOnThisPc": "Bloqueado neste PC: {{reason}}",
+    "mayAffectHere": "Pode afetar neste PC",
+    "restartRequired": "Requer reinício",
+    "statusDone": "Já feito",
+    "statusLocked": "Bloqueado",
+    "alreadyDone": "Já feito",
+    "run": "Executar",
+    "running": "Executando"
+  },
+  "risk": {
+    "dangerous": "Perigoso",
+    "caution": "Use com cuidado"
+  },
+  "conflicts": {
+    "onEnable": "ao ativar",
+    "onDisable": "ao desativar",
+    "mayAffect": "Pode afetar: {{names}}"
+  },
+  "filter": {
+    "disabledOnly": "Só os desativados"
+  }
+}

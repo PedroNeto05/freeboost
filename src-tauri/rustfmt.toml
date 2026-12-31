@@ -1,0 +1,2 @@
+# Mesma largura do oxfmt no front; o código Rust já usa linhas além das 100 colunas padrão.
+max_width = 120

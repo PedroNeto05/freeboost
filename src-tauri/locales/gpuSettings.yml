@@ -1,0 +1,73 @@
+# Backend texts of src-tauri/src/gpu_settings (apply and revert of the AMD driver settings). Format and rules: docs/i18n.md.
+# Every key in this file starts with "gpuSettings.".
+_version: 2
+
+gpuSettings.applied:
+  en: "Settings applied."
+  pt-BR: "Ajustes aplicados."
+gpuSettings.game:
+  en: "Close CS2 first. Nothing was changed."
+  pt-BR: "Feche o CS2 antes. Nada foi alterado."
+gpuSettings.backup:
+  en: "Couldn't read or save the backup of the driver settings, so nothing was changed."
+  pt-BR: "Não deu para ler ou salvar o backup dos ajustes do driver, então nada foi alterado."
+gpuSettings.changed:
+  en: "The settings changed since you checked. Read them again before applying."
+  pt-BR: "Os ajustes mudaram desde a leitura. Leia de novo antes de aplicar."
+gpuSettings.driver:
+  en: "Couldn't read the AMD driver settings."
+  pt-BR: "Não deu para ler os ajustes do driver AMD."
+gpuSettings.ambiguous:
+  en: "Two graphics cards have the same identification, so FreeBoost won't change their settings."
+  pt-BR: "Duas placas de vídeo têm a mesma identificação, então o FreeBoost não altera os ajustes delas."
+gpuSettings.rejected:
+  en: "It didn't work: the driver didn't accept the change. Everything is as it was before."
+  pt-BR: "Não funcionou: o driver não aceitou a mudança. Tudo está como antes."
+gpuSettings.stuck:
+  en: "It didn't work and FreeBoost couldn't put everything back. In Adrenalin, under Gaming → Graphics, set: %{items}. You can also try Revert."
+  pt-BR: "Não funcionou e o FreeBoost não conseguiu desfazer tudo. No Adrenalin, em Jogos → Gráficos, ajuste: %{items}. Você também pode tentar Reverter."
+gpuSettings.noBackup:
+  en: "There's nothing to revert."
+  pt-BR: "Não há nada para reverter."
+gpuSettings.reverted:
+  en: "Driver settings restored."
+  pt-BR: "Ajustes do driver restaurados."
+gpuSettings.alreadyReverted:
+  en: "The driver settings were already as before."
+  pt-BR: "Os ajustes do driver já estavam como antes."
+gpuSettings.kept:
+  en: "Kept what you changed afterwards: %{items}."
+  pt-BR: "Mantido o que você mudou depois: %{items}."
+gpuSettings.missing:
+  en: "%{gpu} wasn't found, so its backup was kept."
+  pt-BR: "A placa %{gpu} não foi encontrada, então o backup dela foi guardado."
+gpuSettings.revertRejected:
+  en: "%{gpu}: the driver didn't allow reverting without changing other settings, so nothing changed on this card. Adjust it in Adrenalin, under Gaming → Graphics."
+  pt-BR: "%{gpu}: o driver não deixou reverter sem mudar outros ajustes, então nada mudou nesta placa. Ajuste no Adrenalin, em Jogos → Gráficos."
+gpuSettings.revertIncompatible:
+  en: "%{gpu}: %{setting} could not be restored because Radeon Anti-Lag and Radeon Chill cannot be on at the same time."
+  pt-BR: "%{gpu}: não foi possível restaurar %{setting} porque Radeon Anti-Lag e Radeon Chill não podem ficar ligados ao mesmo tempo."
+gpuSettings.backupAfterRevert:
+  en: "The backup file couldn't be updated."
+  pt-BR: "Não deu para atualizar o arquivo de backup."
+gpuSettings.on:
+  en: "On"
+  pt-BR: "Ligado"
+gpuSettings.off:
+  en: "Off"
+  pt-BR: "Desligado"
+gpuSettings.setting.enhancedSync:
+  en: "Enhanced Sync"
+  pt-BR: "Sincronização aprimorada"
+gpuSettings.setting.frameRateTarget:
+  en: "Frame Rate Target Control"
+  pt-BR: "Controle de taxa de quadros alvo"
+gpuSettings.setting.frameRateTargetFps:
+  en: "Frame Rate Target Control (FPS)"
+  pt-BR: "Controle de taxa de quadros alvo (FPS)"
+gpuSettings.setting.sharpness:
+  en: "Radeon Image Sharpening (sharpness)"
+  pt-BR: "Radeon Image Sharpening (nitidez)"
+gpuSettings.setting.waitForRefresh:
+  en: "Wait for Vertical Refresh"
+  pt-BR: "Aguardar atualização vertical"

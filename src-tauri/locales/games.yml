@@ -1,0 +1,24 @@
+# Backend texts of src-tauri/src/games.rs (Games: installed games and recommended profiles). Format and rules: docs/i18n.md.
+# Every key in this file starts with "games.".
+_version: 2
+
+games.detectFailed:
+  en: "Couldn't look for games: %{error}"
+  pt-BR: "Não foi possível procurar jogos: %{error}"
+
+# Saving the .cfg exported by the CS2 configurator (src-tauri/src/cs2cfg.rs).
+games.cfgExport.invalidName:
+  en: "Choose a file name ending in .cfg, in a folder on this PC."
+  pt-BR: "Escolha um nome de arquivo terminado em .cfg, numa pasta deste PC."
+games.cfgExport.protectedFolder:
+  en: "Save the CFG outside the Steam and CS2 folders. Then close the game and copy the file into the CS2 cfg folder."
+  pt-BR: "Salve a CFG fora das pastas da Steam e do CS2. Depois, feche o jogo e copie o arquivo para a pasta cfg do CS2."
+games.cfgExport.sameAsOriginal:
+  en: "That's the file you imported. Save with another name so you keep the original."
+  pt-BR: "Esse é o arquivo que você importou. Salve com outro nome para manter o original."
+games.cfgExport.tooLarge:
+  en: "CFG files can be up to 1 MB. Remove unneeded lines and try again."
+  pt-BR: "A CFG pode ter até 1 MB. Remova linhas desnecessárias e tente de novo."
+games.cfgExport.writeFailed:
+  en: "Couldn't save the file: %{error}. Try another folder."
+  pt-BR: "Não foi possível salvar o arquivo: %{error}. Tente outra pasta."

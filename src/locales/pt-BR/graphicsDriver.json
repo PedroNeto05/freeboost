@@ -1,0 +1,217 @@
+{
+  "title": "Ajustes do driver de vídeo",
+  "info": "Sobre os ajustes do driver de vídeo",
+  "pathInfo": "Onde encontrar {{group}}",
+  "recommendationInfo": "Sobre a recomendação de {{setting}}",
+  "description": "AMD permite aplicar e reverter alguns ajustes globais. NVIDIA: só leitura.",
+  "read": "Ler ajustes do driver",
+  "reread": "Ler de novo",
+  "reading": "Lendo ajustes…",
+  "noCard": "Nenhuma placa AMD ou NVIDIA compatível encontrada.",
+  "hybrid": "Há GPUs de fabricantes diferentes. Confira nos ajustes de gráficos do Windows qual delas o CS2 usa.",
+  "amdScope": "O Adrenalin pode substituir os ajustes globais por jogo. Confira Jogos → Jogos → Counter-Strike 2 para ver os do CS2.",
+  "amdVrr": "Para evitar cortes, use o V-Sync do jogo e mantenha o FPS na faixa do FreeSync.",
+  "profileUnsupported": "O perfil do CS2 não foi encontrado. Os valores globais são exibidos.",
+  "profileError": "Não foi possível ler o perfil do CS2. Confira no painel da placa de vídeo.",
+  "namedGroup": "{{scope}} · {{name}}",
+  "apply": {
+    "button": "Aplicar recomendações",
+    "applying": "Aplicando…",
+    "title": "Aplicar estas mudanças?",
+    "description": "Só os ajustes globais da AMD mudam, com backup para reverter. Um perfil do CS2 no Adrenalin pode ter prioridade sobre eles.",
+    "change": "{{setting}}: {{from}} → {{to}}",
+    "confirm": "Aplicar",
+    "nothing": "Os ajustes que o FreeBoost pode aplicar já seguem as recomendações.",
+    "failed": "Não foi possível aplicar os ajustes",
+    "revert": "Reverter",
+    "reverting": "Revertendo…",
+    "revertFailed": "Não foi possível reverter os ajustes",
+    "readFailed": "Não foi possível ler o backup do driver de vídeo",
+    "backups": "Painel da placa de vídeo (AMD)"
+  },
+  "vendor": {
+    "amd": "AMD Software: Adrenalin",
+    "nvidia": "Painel de controle da NVIDIA"
+  },
+  "scope": {
+    "global": "Ajustes globais",
+    "cs2": "Perfil do CS2",
+    "display": "Ajustes da tela"
+  },
+  "state": {
+    "missingLibrary": "A biblioteca de ajustes do driver está ausente.",
+    "oldDriver": "Esta versão do driver não permite a leitura. Atualize o driver ou confira no painel da placa de vídeo.",
+    "unsupported": "Este driver não permite ler os ajustes aqui. Confira no painel da placa.",
+    "apiError": "Não foi possível ler os ajustes. Confira no painel da placa de vídeo."
+  },
+  "status": {
+    "matches": "Conforme recomendado",
+    "improve": "Pode melhorar",
+    "preference": "Preferência",
+    "manual": "Confira no painel"
+  },
+  "evidence": {
+    "documented": "Recomendação documentada",
+    "preference": "Depende da sua preferência"
+  },
+  "columns": {
+    "setting": "Ajuste",
+    "current": "Atual",
+    "recommended": "Recomendado",
+    "status": "Situação"
+  },
+  "path": {
+    "amdGlobal": "Jogos → Gráficos → Avançado, se necessário",
+    "amdDisplay": "Configurações → Tela",
+    "nvidiaGlobal": "Gerenciar as configurações em 3D → Configurações globais",
+    "nvidiaCs2": "Gerenciar as configurações em 3D → Configurações de programa → Counter-Strike 2",
+    "nvidiaGsync": "Tela → Configurar G-SYNC",
+    "nvidiaScaling": "Tela → Ajustar o tamanho e a posição da área de trabalho"
+  },
+  "value": {
+    "off": "Desligado",
+    "on": "Ligado",
+    "app": "Controlado pelo jogo",
+    "amdOptimized": "Otimizado pela AMD",
+    "enhance": "Aprimorar ajustes do jogo",
+    "override": "Substituir ajustes do jogo",
+    "alwaysOff": "Sempre desligado",
+    "alwaysOn": "Sempre ligado",
+    "offUnlessApp": "Desligado, a menos que o jogo solicite",
+    "onUnlessApp": "Ligado, a menos que o jogo solicite",
+    "aspect": "Preservar proporção",
+    "full": "Tela inteira",
+    "center": "Centralizar",
+    "normal": "Normal / Energia ideal",
+    "adaptive": "Adaptável",
+    "maxPower": "Preferir desempenho máximo",
+    "driverControlled": "Controlado pelo driver",
+    "consistent": "Preferir desempenho consistente",
+    "minPower": "Preferir energia mínima",
+    "auto": "Automático",
+    "fast": "Rápido",
+    "halfRefresh": "Metade da taxa de atualização",
+    "thirdRefresh": "Um terço da taxa de atualização",
+    "fullscreenOnly": "Só tela cheia",
+    "fullscreenAndWindowed": "Janela e tela cheia",
+    "quarterRefresh": "Um quarto da taxa de atualização",
+    "quality": "Qualidade",
+    "highQuality": "Alta qualidade",
+    "performance": "Desempenho",
+    "highPerformance": "Alto desempenho",
+    "default": "Padrão do driver",
+    "fps": "{{number}} FPS",
+    "mb": "{{number}} MB",
+    "yourChoice": "Você escolhe",
+    "syncChoice": "Ligado para VRR sem cortes · Desligado para latência",
+    "vrrOn": "Ligado se a tela tiver suporte",
+    "aspectOrStretch": "Proporção ou 4:3 esticado",
+    "unknown": "Desconhecido",
+    "unsupported": "Indisponível",
+    "apiError": "Falha na leitura",
+    "dependsOnCard": "Depende da placa",
+    "onOrUltra": "Ligado ou Ultra"
+  },
+  "setting": {
+    "antiLag": {
+      "title": "Radeon Anti-Lag",
+      "reason": "Esta placa tem Anti-Lag 2: use-o no CS2 e deixe o ajuste do driver desligado.",
+      "reasonOlder": "Esta placa não tem Anti-Lag 2. O Anti-Lag do driver funciona no CS2 e não é o Anti-Lag+ que causou banimentos, mas o aviso da Valve em 2023 citou os dois.",
+      "reasonUnknown": "Na RX 5000 ou mais nova, use o Anti-Lag 2 no CS2 e deixe este desligado. Nas antigas, você decide: o aviso da Valve em 2023 também citou o Anti-Lag."
+    },
+    "boost": {
+      "title": "Radeon Boost",
+      "reason": "Mantenha a resolução estável em movimentos rápidos."
+    },
+    "chill": {
+      "title": "Radeon Chill",
+      "reason": "Use um só limite de FPS, pois o Chill varia a taxa com o movimento."
+    },
+    "sharpening": {
+      "title": "Radeon Image Sharpening",
+      "reason": "Ajuste a nitidez ao seu gosto na resolução em que você joga."
+    },
+    "enhancedSync": {
+      "title": "Sincronização aprimorada",
+      "reason": "Comece com a sincronização aprimorada desligada e escolha como lidar com cortes na imagem conforme sua tela."
+    },
+    "waitForRefresh": {
+      "title": "Aguardar atualização vertical",
+      "reason": "Controle o V-Sync no CS2, pois o ajuste do driver AMD só vale para OpenGL."
+    },
+    "frameRateTarget": {
+      "title": "Controle de taxa de quadros alvo",
+      "reason": "Se precisar de um limite, use o do CS2 para evitar dois limitadores."
+    },
+    "antiAliasing": {
+      "title": "Suavização de serrilhado",
+      "reason": "O CS2 tem uma opção de MSAA para equilibrar nitidez e FPS."
+    },
+    "anisotropic": {
+      "title": "Filtragem anisotrópica",
+      "reason": "Use a filtragem de texturas do CS2 para ajustar a nitidez das superfícies inclinadas."
+    },
+    "tessellation": {
+      "title": "Modo de tesselação",
+      "reason": "Deixe o jogo controlar a geometria onde houver tesselação."
+    },
+    "freeSync": {
+      "title": "AMD FreeSync",
+      "reason": "Se o seu monitor tiver FreeSync, ele reduz cortes enquanto o FPS fica na faixa dele."
+    },
+    "gpuScaling": {
+      "title": "Dimensionamento de GPU",
+      "reason": "Use o dimensionamento de GPU se quiser que a placa cuide de uma resolução menor ou esticada."
+    },
+    "integerScaling": {
+      "title": "Dimensionamento inteiro",
+      "reason": "Deixe desligado, a menos que queira ampliar os pixels em múltiplos inteiros numa resolução menor."
+    },
+    "scalingMode": {
+      "title": "Modo de dimensionamento",
+      "reason": "Preserve a proporção para manter o formato original ou use Tela inteira para esticar o 4:3."
+    },
+    "lowLatency": {
+      "title": "Modo de latência baixa",
+      "reason": "Ative o Reflex no CS2 e deixe este desligado; o Reflex tem prioridade de qualquer forma.",
+      "reasonOlder": "Esta placa não tem Reflex. A NVIDIA recomenda este modo quando não há Reflex.",
+      "reasonUnknown": "Na GTX 900 ou mais nova, use o Reflex no CS2 e deixe este desligado. Sem Reflex, ligue."
+    },
+    "powerMode": {
+      "title": "Modo de gerenciamento de energia",
+      "reason": "Normal é um ponto de partida que deixa a GPU reduzir o consumo quando estiver ociosa."
+    },
+    "vsync": {
+      "title": "Sincronização vertical",
+      "reason": "Com G-SYNC, use o V-Sync (e o Reflex, se houver) para não ter cortes, ou desligue para menos latência aceitando cortes."
+    },
+    "maxFrameRate": {
+      "title": "Taxa máxima de quadros",
+      "reason": "Use um só limitador, como o do CS2 ou o limite automático do G-SYNC com V-Sync e Reflex."
+    },
+    "textureQuality": {
+      "title": "Filtragem da textura – Qualidade",
+      "reason": "Qualidade é um ponto de partida para texturas mais nítidas, sem garantia de ganhar FPS no CS2."
+    },
+    "threaded": {
+      "title": "Otimização segmentada",
+      "reason": "Deixe essa opção de OpenGL no Automático para o CS2."
+    },
+    "shaderCache": {
+      "title": "Tamanho do cache de sombreadores",
+      "reason": "O padrão mantém o cache disponível para evitar compilar os mesmos sombreadores de novo."
+    },
+    "gSync": {
+      "title": "G-SYNC",
+      "reason": "Se o seu monitor tiver suporte, o G-SYNC reduz cortes enquanto o FPS fica na faixa dele."
+    },
+    "gSyncMode": {
+      "title": "Modo do G-SYNC",
+      "reason": "Escolha tela cheia ou inclua jogos em janela se quiser usar VRR neles também."
+    },
+    "nvidiaScaling": {
+      "title": "Dimensionamento",
+      "reason": "Use Proporção para manter o formato original ou Tela inteira para esticar o 4:3."
+    }
+  }
+}

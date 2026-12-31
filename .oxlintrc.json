@@ -1,0 +1,50 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  // As regras de hooks (rules-of-hooks / exhaustive-deps) ficam no plugin "react" do oxlint.
+  "plugins": ["typescript", "react", "jsx-a11y", "unicorn", "oxc"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "env": {
+    "builtin": true,
+    "browser": true,
+    "es2024": true
+  },
+  "settings": {
+    "react": {
+      "version": "19.1"
+    }
+  },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "warn",
+    // Novo JSX transform (React 17+): não precisa importar React em cada arquivo.
+    "react/react-in-jsx-scope": "off",
+    // Só vale para o React Compiler, que o projeto não usa (ex.: useVirtualizer do TanStack Virtual).
+    "react/incompatible-library": "off",
+    // Listas virtualizadas (TanStack Virtual) precisam de <div role="list|listitem">, e role="status" em <div> é ARIA válido.
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // autoFocus em componentes (ex.: <Input> dentro de um Dialog) é intencional; só acusa em elementos DOM crus.
+    "jsx-a11y/no-autofocus": ["error", { "ignoreNonDOM": true }],
+    // <label> envolvendo o <Checkbox> do shadcn (Radix) é um controle associado válido.
+    "jsx-a11y/label-has-associated-control": ["error", { "controlComponents": ["Checkbox", "Switch"] }],
+    // tsconfig usa lib ES2020: sem Array#toSorted nem `new Error(msg, { cause })`; o código já ordena cópias ([...x].sort).
+    "unicorn/no-array-sort": "off",
+    "preserve-caught-error": "off"
+  },
+  // Testes do front (docs/testing.md): mesmas regras do código de produção + as do plugin vitest
+  // (it.only/describe.only esquecido some com os outros testes no CI; título repetido esconde qual falhou).
+  "overrides": [
+    {
+      "files": ["**/*.test.ts", "**/*.test.tsx", "src/test/**"],
+      "plugins": ["vitest"],
+      "rules": {
+        "vitest/no-focused-tests": "error",
+        "vitest/no-identical-title": "error"
+      }
+    }
+  ],
+  // src/components/ui e src/hooks/use-mobile.ts são gerados pelo shadcn CLI: não mexer.
+  "ignorePatterns": ["dist/**", "src-tauri/**", "src/components/ui/**", "src/hooks/use-mobile.ts"]
+}

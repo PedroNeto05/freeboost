@@ -1,0 +1,70 @@
+{
+  "title": "Perfis",
+  "groups": {
+    "general": {
+      "title": "Perfis gerais"
+    },
+    "game": {
+      "title": "Perfis para jogos"
+    }
+  },
+  "card": {
+    "complete": "Completo",
+    "remaining_one": "Falta {{missing}} de {{total}}",
+    "remaining_other": "Faltam {{missing}} de {{total}}",
+    "tools_one": "{{count}} ferramenta",
+    "tools_other": "{{count}} ferramentas"
+  },
+  "preview": {
+    "restorePointDescription": "Antes do perfil {{name}}",
+    "restorePointFailed": "Não foi possível criar o ponto de restauração ({{error}}). Nada foi alterado. Para aplicar sem ponto, desmarque essa opção.",
+    "applyFailed": "Não foi possível aplicar o perfil",
+    "loadFailed": "Não foi possível carregar as otimizações deste perfil",
+    "nothingToDo": "Nenhuma mudança disponível para este perfil.",
+    "pending": {
+      "title": "Ajustes que serão ativados",
+      "unchecked": "Não será ativado"
+    },
+    "actions": {
+      "title": "Ferramentas que serão executadas",
+      "unchecked": "Não será executado"
+    },
+    "alreadyActive": {
+      "title": "Já ativos"
+    },
+    "locked": {
+      "title": "Indisponíveis neste PC"
+    },
+    "doneActions": {
+      "title": "Ferramentas já feitas"
+    },
+    "createRestorePoint": "Criar ponto de restauração antes",
+    "creatingRestorePoint": "Criando ponto de restauração…",
+    "applying": "Aplicando…",
+    "nothingSelected": "Nada selecionado",
+    "apply_one": "Aplicar perfil ({{count}} mudança)",
+    "apply_other": "Aplicar perfil ({{count}} mudanças)",
+    "confirm": {
+      "title": "Isso pode afetar programas que você usa",
+      "proceed": "Aplicar mesmo assim"
+    },
+    "applyWithoutPoint": "Aplicar sem ponto",
+    "row": {
+      "requiresRestart": "Requer reinício",
+      "mayAffect": "Pode afetar: {{program}} — {{message}}",
+      "uncheckedByDefault": "Desmarcado por esse risco."
+    },
+    "result": {
+      "title": "Perfil aplicado",
+      "titlePartial": "Perfil aplicado em parte",
+      "tweaks_zero": "Nenhum ajuste ativado",
+      "tweaks_one": "{{count}} ajuste ativado",
+      "tweaks_other": "{{count}} ajustes ativados",
+      "tools_one": "{{count}} ferramenta executada",
+      "tools_other": "{{count}} ferramentas executadas",
+      "summary": "{{tweaks}}.",
+      "summaryWithTools": "{{tweaks}} e {{tools}}.",
+      "restartRequired": "Reinicie o PC para concluir."
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "page": {
+    "title": "Apps"
+  },
+  "tabs": {
+    "programs": "Programs",
+    "bloatware": "Store apps",
+    "startup": "Startup"
+  },
+  "usage": {
+    "today": "Used today",
+    "yesterday": "Used yesterday",
+    "daysAgo_one": "Used {{days}} day ago",
+    "daysAgo_other": "Used {{days}} days ago",
+    "notUsedFor_one": "Not used in {{days}} day",
+    "notUsedFor_other": "Not used in {{days}} days",
+    "installedAgo_zero": "Installed today",
+    "installedAgo_one": "Installed {{days}} day ago",
+    "installedAgo_other": "Installed {{days}} days ago",
+    "protected": "Protected (game or anti-cheat)",
+    "runtime": "Used by other programs",
+    "driver": "Driver or hardware",
+    "noRecord": "No recorded use"
+  },
+  "search": {
+    "placeholder": "Search by name or publisher",
+    "noMatch": "Nothing matches “{{query}}”."
+  },
+  "unknownPublisher": "Unknown publisher",
+  "programs": {
+    "listLabel": "Installed programs",
+    "searchLabel": "Search programs",
+    "sortLabel": "Sort programs",
+    "sort": {
+      "usage": "Least used",
+      "size": "Largest",
+      "name": "Name"
+    },
+    "noneFound": "No programs found",
+    "summary": {
+      "candidates_one": "<num>{{count}}</num> program with no recorded use in the past {{days}} days.",
+      "candidates_other": "<num>{{count}}</num> programs with no recorded use in the past {{days}} days.",
+      "allRecent": "No programs suggested for removal."
+    },
+    "info": {
+      "label": "How last use is measured",
+      "source": "Last use recorded by Windows, including launches from shortcuts and launchers.",
+      "trackingOff": "Windows app usage tracking is off (Settings › Privacy › General). Dates may be outdated.",
+      "needsAdmin": "Restart as administrator to include launches from other programs."
+    },
+    "protected": "Protected",
+    "notRemovable": "Can't remove",
+    "notRemovableHint": "The program itself blocks removal from Control Panel.",
+    "uninstall": "Uninstall",
+    "confirm": {
+      "title": "Uninstall {{name}}?",
+      "runtimeWarning": "Other programs use this library. Removing it may stop games and apps from opening.",
+      "driverWarning": "Removing this driver or software may affect video, audio or networking.",
+      "open": "Open uninstaller",
+      "modeLabel": "Type of uninstall",
+      "normal": "Normal",
+      "normalHint": "Opens the program's uninstaller.",
+      "complete": "Complete",
+      "completeHint": "You choose which leftovers to delete.",
+      "automatic": "Automatic",
+      "blocked": {
+        "runtime": "Not available: other programs use it.",
+        "driver": "Not available for drivers and hardware software.",
+        "windows": "Not available for Microsoft programs.",
+        "security": "Not available for security software.",
+        "game": "Not available for games, launchers and anti-cheats.",
+        "freeBoost": "Not available for FreeBoost itself.",
+        "unsupported": "Not available for this program."
+      }
+    },
+    "automatic": {
+      "removeLeftovers": {
+        "label": "Remove program leftovers",
+        "hint": "Folders, shortcuts and registry entries."
+      },
+      "removeData": {
+        "label": "Also remove settings and data",
+        "hint": "Preferences, profiles and files saved by the program."
+      },
+      "continueInUninstaller": "Continue in the {{name}} uninstaller",
+      "blocked": "Leftovers won't be cleaned up for: {{names}}.",
+      "closeApps": "Close the programs first. An open program may close without saving.",
+      "recovery": "Files go to the Recycle Bin and registry entries are backed up.",
+      "progress": "{{position}} of {{total}}: uninstalling {{name}}.",
+      "results": "Uninstall results",
+      "kept": "Leftovers kept",
+      "review": "Review leftovers for {{name}}",
+      "restart": "Restart to finish",
+      "cleanup": {
+        "blocked": "Cleanup unavailable",
+        "unverified": "Cleanup skipped because Windows couldn't confirm the uninstall completed",
+        "failed": "Couldn't finish cleanup"
+      }
+    },
+    "batch": {
+      "select": "Select {{name}}",
+      "selected_one": "<num>{{selected}}</num> selected",
+      "selected_other": "<num>{{selected}}</num> selected",
+      "clear": "Clear selection",
+      "busy": "Wait for the open uninstaller to finish.",
+      "confirm": {
+        "title_one": "Uninstall {{count}} program?",
+        "title_other": "Uninstall {{count}} programs?",
+        "description": "Uninstallers open one at a time.",
+        "listLabel": "Selected programs",
+        "allBlocked": "Not available for the selected programs.",
+        "normalFallback": "Normal mode for {{names}}."
+      },
+      "progress": "{{position}} of {{total}}: waiting for the {{name}} uninstaller",
+      "paused": "{{position}} of {{total}}: {{name}} is still installed",
+      "resume": "Continue with the next",
+      "finish": "Finish",
+      "stop": "Stop",
+      "done_one": "{{removed}} of {{total}} program uninstalled.",
+      "done_other": "{{removed}} of {{total}} programs uninstalled.",
+      "keptLabel": "Programs that stayed",
+      "reason": {
+        "removed": "uninstalled",
+        "restartPending": "Finishes when you restart your PC",
+        "kept": "still installed",
+        "untracked": "couldn't confirm that the uninstaller closed",
+        "openFailed": "the uninstaller didn't open",
+        "stillOpen": "uninstaller still open",
+        "notStarted": "the batch stopped first"
+      }
+    },
+    "toast": {
+      "openFailed": "Couldn't open the uninstaller",
+      "openedHint": "Follow the uninstaller's instructions.",
+      "uninstalled": "{{name}} was uninstalled"
+    }
+  },
+  "leftovers": {
+    "title": "Left behind by {{name}}",
+    "listLabel": "Items left behind",
+    "select": "Select {{path}}",
+    "kind": {
+      "folder": "Folder",
+      "shortcut": "Shortcut",
+      "registry": "Registry"
+    },
+    "personal": "May contain your files",
+    "needsAdmin": "Needs administrator",
+    "total": "Selected: {{size}}",
+    "keepAll": "Keep everything",
+    "remove_zero": "Remove",
+    "remove_one": "Remove {{items}} item",
+    "remove_other": "Remove {{items}} items",
+    "removing": "Removing…",
+    "done": {
+      "removed_one": "{{items}} item removed.",
+      "removed_other": "{{items}} items removed.",
+      "recycled": "{{size}} moved to the Recycle Bin.",
+      "backup": "The registry backup is in Restore.",
+      "removedTitle": "Removed",
+      "keptTitle": "Kept"
+    },
+    "reason": {
+      "reinstalled": "The program is installed again.",
+      "inUse": "In use by another program.",
+      "changed": "Changed since the review.",
+      "needsAdmin": "Needs FreeBoost open as administrator.",
+      "recycleFailed": "Couldn't be moved to the Recycle Bin.",
+      "failed": "Couldn't be backed up or removed.",
+      "cancelled": "Cancelled.",
+      "uncertainOwner": "Couldn't confirm it belongs to this program.",
+      "settingsAndData": "Settings and data were kept.",
+      "cleanupDisabled": "Leftover cleanup was turned off."
+    },
+    "toast": {
+      "scanning": "Looking for what {{name}} left behind…",
+      "none": "No leftovers from {{name}} were found",
+      "scanFailed": "Couldn't look for what {{name}} left behind",
+      "removeFailed": "Couldn't remove the items"
+    }
+  },
+  "bloatware": {
+    "listLabel": "Microsoft Store apps",
+    "searchLabel": "Search apps",
+    "noneFound": "No apps found",
+    "empty": {
+      "title": "No apps to remove"
+    },
+    "selectRecommended": "Select recommended",
+    "clearAll": "Deselect all",
+    "suggested": "Suggested for removal",
+    "selected_one": "<num>{{selected}}</num> of {{count}} app selected",
+    "selected_other": "<num>{{selected}}</num> of {{count}} apps selected",
+    "removing": "Removing…",
+    "removeCount_one": "Remove {{count}} app",
+    "removeCount_other": "Remove {{count}} apps",
+    "confirm": {
+      "title_one": "Remove {{count}} app?",
+      "title_other": "Remove {{count}} apps?",
+      "description": "To get a removed app back, reinstall it from the Microsoft Store.",
+      "remove": "Remove"
+    },
+    "toast": {
+      "removed": "Apps removed",
+      "partial": "Some apps weren't removed",
+      "failed": "Couldn't remove the apps"
+    }
+  },
+  "startup": {
+    "summary": "<num>{{active}}</num> of <total>{{total}}</total> start with Windows.",
+    "empty": {
+      "title": "No startup programs"
+    },
+    "lock": {
+      "protected": "Protected: anti-cheats and Steam can't be disabled here.",
+      "protectedLabel": "protected",
+      "policy": "Only your work or school administrator can change this item.",
+      "policyLabel": "set by policy",
+      "ariaLabel": "{{name}} ({{reason}})"
+    },
+    "toast": {
+      "toggleFailed": "Couldn't change startup",
+      "enabled": "{{name}} will start with Windows",
+      "disabled": "{{name}} won't start with Windows anymore"
+    }
+  }
+}

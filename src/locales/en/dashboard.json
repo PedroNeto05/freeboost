@@ -1,0 +1,78 @@
+{
+  "page": {
+    "title": "Dashboard"
+  },
+  "quick": {
+    "checking": "Checking optimizations…",
+    "loadFailed": "Couldn't check the optimizations.",
+    "allDone": "The available recommended tweaks are already on.",
+    "pending_one": "{{count}} recommended tweak is off.",
+    "pending_other": "{{count}} recommended tweaks are off.",
+    "viewTweaks": "See tweaks",
+    "applying": "Applying…",
+    "optimizeNow": "Optimize now",
+    "active": "Active tweaks",
+    "activeCount": "<strong>{{active}}</strong> of {{total}}",
+    "confirm": {
+      "title_one": "Apply {{count}} recommended tweak?",
+      "title_other": "Apply {{count}} recommended tweaks?",
+      "skipped_one": "{{count}} tweak may affect installed programs. Review it in Optimizations.",
+      "skipped_other": "{{count}} tweaks may affect installed programs. Review them in Optimizations.",
+      "description": "Undo these changes in Optimizations or Restore."
+    },
+    "toast": {
+      "success_one": "{{count}} tweak applied.",
+      "success_other": "{{count}} tweaks applied.",
+      "applied_one": "{{count}} tweak applied",
+      "applied_other": "{{count}} tweaks applied",
+      "partial": "{{applied}}, {{failed}} failed.",
+      "restart": "Restart your PC to finish.",
+      "more": "…and {{count}} more.",
+      "failed": "Couldn't apply the tweaks"
+    },
+    "review": "Some recommended tweaks need review.",
+    "antiCheatNote": "FreeBoost doesn't touch anti-cheats.",
+    "previewMore": "+{{remaining}}"
+  },
+  "shortcuts": {
+    "title": "Shortcuts",
+    "profiles": "Preset groups of tweaks.",
+    "cleanup": "Temporary files and caches.",
+    "deepscan": "Find old files and leftovers from uninstalled programs.",
+    "hardware": "Memory, graphics card, and display.",
+    "improvements_one": "{{count}} possible improvement",
+    "improvements_other": "{{count}} possible improvements",
+    "allGood": "All good",
+    "reclaimable": "{{size}} to free"
+  },
+  "usage": {
+    "title": "PC usage",
+    "cpu": "Processor",
+    "cpuHint": "{{cores}} cores · {{threads}} threads",
+    "memory": "Memory",
+    "memoryHint": "{{used}} of {{total}}",
+    "uptime": "Uptime",
+    "processes_one": "{{count}} open process",
+    "processes_other": "{{count}} open processes"
+  },
+  "pc": {
+    "title": "Your PC",
+    "os": "System",
+    "cpu": "Processor",
+    "gpu_one": "Graphics card",
+    "gpu_other": "Graphics cards",
+    "ram": "RAM",
+    "hostname": "Computer name",
+    "dualboot": "Other installed operating systems",
+    "none": "None"
+  },
+  "storage": {
+    "title": "Storage",
+    "free": "{{free}} free of {{total}}",
+    "empty": "No drives found",
+    "kind": {
+      "ssd": "SSD",
+      "hdd": "HDD"
+    }
+  }
+}

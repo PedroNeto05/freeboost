@@ -1,0 +1,8 @@
+# LF no repositório e no checkout (inclusive no runner Windows do CI), para o oxfmt/rustfmt não acusarem CRLF.
+* text=auto eol=lf
+
+*.ico binary
+*.icns binary
+*.png binary
+*.jpg binary
+*.woff2 binary

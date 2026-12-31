@@ -1,0 +1,217 @@
+{
+  "title": "Graphics driver settings",
+  "info": "About graphics driver settings",
+  "pathInfo": "Where to find {{group}}",
+  "recommendationInfo": "About the {{setting}} recommendation",
+  "description": "AMD supports applying and reverting some global settings. NVIDIA is read-only.",
+  "read": "Read driver settings",
+  "reread": "Read again",
+  "reading": "Reading settings…",
+  "noCard": "No supported AMD or NVIDIA card found.",
+  "hybrid": "Multiple GPU vendors detected. Check which GPU CS2 uses in Windows graphics settings.",
+  "amdScope": "Adrenalin can override global values per game. Check Gaming → Games → Counter-Strike 2 for CS2 overrides.",
+  "amdVrr": "To avoid tearing, use in-game V-Sync and keep FPS within the FreeSync range.",
+  "profileUnsupported": "No CS2 profile was found. Global values are shown.",
+  "profileError": "Couldn't read the CS2 profile. Check the graphics control panel.",
+  "namedGroup": "{{scope}} · {{name}}",
+  "apply": {
+    "button": "Apply recommendations",
+    "applying": "Applying…",
+    "title": "Apply these changes?",
+    "description": "Only global AMD settings change, with a backup so you can revert. A CS2 profile in Adrenalin may override them.",
+    "change": "{{setting}}: {{from}} → {{to}}",
+    "confirm": "Apply",
+    "nothing": "The settings FreeBoost can apply already match the recommendations.",
+    "failed": "Couldn't apply the settings",
+    "revert": "Revert",
+    "reverting": "Reverting…",
+    "revertFailed": "Couldn't revert the settings",
+    "readFailed": "Couldn't read the graphics driver backup",
+    "backups": "Graphics driver (AMD)"
+  },
+  "vendor": {
+    "amd": "AMD Software: Adrenalin",
+    "nvidia": "NVIDIA Control Panel"
+  },
+  "scope": {
+    "global": "Global settings",
+    "cs2": "CS2 profile",
+    "display": "Display settings"
+  },
+  "state": {
+    "missingLibrary": "The driver’s settings library is missing.",
+    "oldDriver": "This driver version doesn’t support reading settings. Update it or check the graphics control panel.",
+    "unsupported": "This driver doesn’t support reading settings here. Check its control panel.",
+    "apiError": "Couldn't read the settings. Check the graphics control panel."
+  },
+  "status": {
+    "matches": "Matches recommendation",
+    "improve": "Can improve",
+    "preference": "Preference",
+    "manual": "Check in the panel"
+  },
+  "evidence": {
+    "documented": "Documented recommendation",
+    "preference": "Personal preference"
+  },
+  "columns": {
+    "setting": "Setting",
+    "current": "Current",
+    "recommended": "Recommended",
+    "status": "Status"
+  },
+  "path": {
+    "amdGlobal": "Gaming → Graphics → Advanced, if needed",
+    "amdDisplay": "Settings → Display",
+    "nvidiaGlobal": "Manage 3D settings → Global Settings",
+    "nvidiaCs2": "Manage 3D settings → Program Settings → Counter-Strike 2",
+    "nvidiaGsync": "Display → Set up G-SYNC",
+    "nvidiaScaling": "Display → Adjust desktop size and position"
+  },
+  "value": {
+    "off": "Off",
+    "on": "On",
+    "app": "Application controlled",
+    "amdOptimized": "AMD optimized",
+    "enhance": "Enhance application settings",
+    "override": "Override application settings",
+    "alwaysOff": "Always off",
+    "alwaysOn": "Always on",
+    "offUnlessApp": "Off unless the app specifies",
+    "onUnlessApp": "On unless the app specifies",
+    "aspect": "Preserve aspect ratio",
+    "full": "Full panel",
+    "center": "Center",
+    "normal": "Normal / Optimal power",
+    "adaptive": "Adaptive",
+    "maxPower": "Prefer maximum performance",
+    "driverControlled": "Driver controlled",
+    "consistent": "Prefer consistent performance",
+    "minPower": "Prefer minimum power",
+    "auto": "Auto",
+    "fast": "Fast",
+    "halfRefresh": "Half refresh rate",
+    "thirdRefresh": "One third of refresh rate",
+    "fullscreenOnly": "Full screen only",
+    "fullscreenAndWindowed": "Windowed and full screen",
+    "quarterRefresh": "One quarter of refresh rate",
+    "quality": "Quality",
+    "highQuality": "High quality",
+    "performance": "Performance",
+    "highPerformance": "High performance",
+    "default": "Driver default",
+    "fps": "{{number}} FPS",
+    "mb": "{{number}} MB",
+    "yourChoice": "Your choice",
+    "syncChoice": "On for tear-free VRR · Off for latency",
+    "vrrOn": "On if the screen supports it",
+    "aspectOrStretch": "Aspect ratio or stretched 4:3",
+    "unknown": "Unknown",
+    "unsupported": "Unavailable",
+    "apiError": "Read failed",
+    "dependsOnCard": "Depends on the card",
+    "onOrUltra": "On or Ultra"
+  },
+  "setting": {
+    "antiLag": {
+      "title": "Radeon Anti-Lag",
+      "reason": "This card supports Anti-Lag 2: use it in CS2 and leave the driver switch off.",
+      "reasonOlder": "This card has no Anti-Lag 2. The driver Anti-Lag works with CS2 and isn’t the banned Anti-Lag+, but Valve’s 2023 warning named both.",
+      "reasonUnknown": "With RX 5000 or newer, use Anti-Lag 2 in CS2 and leave this off. On older cards it’s your call: Valve’s 2023 warning also named Anti-Lag."
+    },
+    "boost": {
+      "title": "Radeon Boost",
+      "reason": "Keep resolution steady during fast movement."
+    },
+    "chill": {
+      "title": "Radeon Chill",
+      "reason": "Use one FPS target because Chill varies FPS with movement."
+    },
+    "sharpening": {
+      "title": "Radeon Image Sharpening",
+      "reason": "Adjust sharpening to taste for the resolution you play at."
+    },
+    "enhancedSync": {
+      "title": "Enhanced Sync",
+      "reason": "Leave Enhanced Sync off as a starting point and choose how to handle tearing with your display setup."
+    },
+    "waitForRefresh": {
+      "title": "Wait for Vertical Refresh",
+      "reason": "AMD’s driver override applies to OpenGL, so use the CS2 video setting for V-Sync."
+    },
+    "frameRateTarget": {
+      "title": "Frame Rate Target Control",
+      "reason": "Set a cap in CS2 if needed to avoid overlapping limiters."
+    },
+    "antiAliasing": {
+      "title": "Anti-aliasing",
+      "reason": "CS2 has its own MSAA setting for balancing image clarity and FPS."
+    },
+    "anisotropic": {
+      "title": "Anisotropic filtering",
+      "reason": "Use CS2’s texture filtering setting to choose how sharp angled surfaces look."
+    },
+    "tessellation": {
+      "title": "Tessellation mode",
+      "reason": "Let the game control geometry where it uses tessellation."
+    },
+    "freeSync": {
+      "title": "AMD FreeSync",
+      "reason": "If your monitor supports FreeSync, it reduces tearing while FPS stays in its range."
+    },
+    "gpuScaling": {
+      "title": "GPU scaling",
+      "reason": "Use GPU scaling if you want the card to handle a lower or stretched resolution."
+    },
+    "integerScaling": {
+      "title": "Integer scaling",
+      "reason": "Leave it off unless you want sharp, whole-number pixel scaling at a lower resolution."
+    },
+    "scalingMode": {
+      "title": "Scaling mode",
+      "reason": "Preserve aspect ratio for normal proportions or choose Full panel for stretched 4:3."
+    },
+    "lowLatency": {
+      "title": "Low Latency Mode",
+      "reason": "Turn on Reflex in CS2 and leave this off; Reflex takes priority anyway.",
+      "reasonOlder": "This card has no Reflex. NVIDIA recommends this mode when Reflex isn’t available.",
+      "reasonUnknown": "With GTX 900 or newer, use Reflex in CS2 and leave this off. Without Reflex, turn it on."
+    },
+    "powerMode": {
+      "title": "Power management mode",
+      "reason": "Normal is a starting point that lets the GPU lower power when it’s idle."
+    },
+    "vsync": {
+      "title": "Vertical sync",
+      "reason": "With G-SYNC, keep V-Sync on (plus Reflex if available) to avoid tearing, or turn it off for less latency and accept tearing."
+    },
+    "maxFrameRate": {
+      "title": "Max Frame Rate",
+      "reason": "Use one limiter, such as CS2’s cap or the automatic cap from G-SYNC, V-Sync and Reflex."
+    },
+    "textureQuality": {
+      "title": "Texture filtering – Quality",
+      "reason": "Quality is a starting point for clearer textures without assuming the driver setting improves CS2 FPS."
+    },
+    "threaded": {
+      "title": "Threaded optimization",
+      "reason": "Leave this OpenGL option on Auto for CS2."
+    },
+    "shaderCache": {
+      "title": "Shader Cache Size",
+      "reason": "The default keeps caching available to reduce repeat shader compilation."
+    },
+    "gSync": {
+      "title": "G-SYNC",
+      "reason": "If your monitor supports it, G-SYNC reduces tearing while FPS stays in its range."
+    },
+    "gSyncMode": {
+      "title": "G-SYNC mode",
+      "reason": "Choose full screen or include windowed games if you also want VRR there."
+    },
+    "nvidiaScaling": {
+      "title": "Scaling",
+      "reason": "Use Aspect ratio for normal proportions or Full-screen for stretched 4:3."
+    }
+  }
+}

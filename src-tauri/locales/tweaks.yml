@@ -1,0 +1,274 @@
+# Backend texts of src-tauri/src/tweaks/ (catalog, apply/revert, conflicts, GPU, custom tweaks). Format and rules: docs/i18n.md.
+# Every key in this file starts with "tweaks.".
+_version: 2
+
+# ---------------------------------------------------------------- Engine (mod.rs)
+tweaks.notAnAction:
+  en: "'%{name}' isn't an action."
+  pt-BR: "'%{name}' não é uma ação."
+tweaks.notAToggle:
+  en: "'%{name}' is an action, not an on/off switch."
+  pt-BR: "'%{name}' é uma ação, não um botão liga/desliga."
+
+# ---------------------------------------------------------------- Revert all (mod.rs)
+tweaks.revertAll.alreadyUndone:
+  en: "Nothing was applied anymore: FreeBoost's optimizations had already been undone."
+  pt-BR: "Nada estava mais aplicado: as otimizações do FreeBoost já tinham sido desfeitas."
+tweaks.revertAll.reverted_one:
+  en: "%{count} optimization reverted."
+  pt-BR: "%{count} otimização revertida."
+tweaks.revertAll.reverted_other:
+  en: "%{count} optimizations reverted."
+  pt-BR: "%{count} otimizações revertidas."
+tweaks.revertAll.restart:
+  en: Restart your PC to finish.
+  pt-BR: Reinicie o PC para concluir.
+tweaks.revertAll.needsAdmin:
+  en: "%{name} (requires administrator)"
+  pt-BR: "%{name} (requer administrador)"
+tweaks.revertAll.invalidBackup:
+  en: This backup doesn't match the optimization. FreeBoost kept it without applying it.
+  pt-BR: Este backup não corresponde à otimização. O FreeBoost manteve o backup sem aplicá-lo.
+tweaks.revertAll.failed:
+  en: "Couldn't revert: %{items}."
+  pt-BR: "Não foi possível reverter: %{items}."
+
+# ---------------------------------------------------------------- Already done (satisfied.rs)
+tweaks.done.oneDriveMissing:
+  en: OneDrive isn't installed on this PC.
+  pt-BR: O OneDrive não está instalado neste PC.
+tweaks.done.taskbarLeftWin10:
+  en: On Windows 10 the taskbar is already left-aligned.
+  pt-BR: No Windows 10 a barra de tarefas já fica alinhada à esquerda.
+tweaks.done.contextMenuWin10:
+  en: Windows 10 already uses the full context menu.
+  pt-BR: O Windows 10 já usa o menu de contexto completo.
+tweaks.done.galleryHomeWin10:
+  en: Windows 10's File Explorer has no Gallery or Home.
+  pt-BR: O Explorer do Windows 10 não tem Galeria nem Início.
+tweaks.done.startRecommendationsWin10:
+  en: Windows 10's Start menu doesn't show recommendations.
+  pt-BR: O menu Iniciar do Windows 10 não mostra recomendações.
+tweaks.done.copilotMissing:
+  en: Copilot isn't installed on this PC.
+  pt-BR: O Copilot não está instalado neste PC.
+tweaks.done.fastStartupNoHibernation:
+  en: Hibernation is turned off, and Fast Startup doesn't work without it.
+  pt-BR: A hibernação está desativada, e sem ela a Inicialização Rápida não funciona.
+tweaks.done.wifiSenseRemoved:
+  en: Wi-Fi Sense no longer exists in this version of Windows (removed in Windows 10 1803).
+  pt-BR: O WiFi Sense não existe mais nesta versão do Windows (removido no Windows 10 1803).
+
+# ---------------------------------------------------------------- Unavailable on this PC (satisfied.rs, gpu.rs)
+tweaks.unavailable.endTask:
+  en: "Needs an up-to-date Windows 11 22H2 (build 22621.2361) or newer: this option doesn't exist in your version."
+  pt-BR: "Precisa do Windows 11 22H2 atualizado (build 22621.2361) ou mais novo: nesta versão a opção não existe."
+tweaks.unavailable.hags:
+  en: This PC's graphics card (or driver) doesn't support HAGS. Update the driver or use a compatible GPU (NVIDIA GTX 10+ / AMD RX 5000+).
+  pt-BR: A placa de vídeo (ou o driver) deste PC não suporta o HAGS. Atualize o driver ou use uma GPU compatível (NVIDIA GTX 10+ / AMD RX 5000+).
+
+# ---------------------------------------------------------------- Custom toggles (custom.rs)
+tweaks.power.ultimateUnavailable:
+  en: The Ultimate Performance plan isn't available on this PC (common on laptops with Modern Standby).
+  pt-BR: O plano Desempenho Máximo não está disponível neste PC (comum em notebooks com Modern Standby).
+tweaks.power.createFailed:
+  en: Couldn't create the Ultimate Performance plan.
+  pt-BR: Não foi possível criar o plano Desempenho Máximo.
+tweaks.services.changeFailed:
+  en: "Couldn't change: %{items}"
+  pt-BR: "Não foi possível alterar: %{items}"
+tweaks.services.restoreFailed:
+  en: "Couldn't restore: %{items}"
+  pt-BR: "Não foi possível restaurar: %{items}"
+tweaks.defender.tamper:
+  en: Windows Tamper Protection is on and blocks this change. Turn it off in Windows Security > Virus & threat protection > Manage settings and try again.
+  pt-BR: A Proteção contra Adulterações (Tamper Protection) do Windows está ativa e bloqueia esta mudança. Desative-a em Segurança do Windows > Proteção contra vírus e ameaças > Gerenciar configurações e tente de novo.
+tweaks.defender.changeFailed:
+  en: "Couldn't change Microsoft Defender (another antivirus may be active). Details: %{error}"
+  pt-BR: "Não foi possível alterar o Microsoft Defender (outro antivírus pode estar ativo). Detalhes: %{error}"
+tweaks.defender.blocked:
+  en: "Windows blocked the change. %{tamper} It may also be a company group policy."
+  pt-BR: "O Windows bloqueou a mudança. %{tamper} Também pode ser uma política de grupo da empresa."
+tweaks.defender.notConfirmed:
+  en: Windows didn't confirm that real-time protection is back on. Check it in Windows Security.
+  pt-BR: O Windows não confirmou a reativação da proteção em tempo real. Verifique em Segurança do Windows.
+tweaks.hvci.reenableOpened:
+  en: 'To turn Memory Integrity back on, we opened Windows Security > Core isolation: turn on "Memory integrity" there (Windows first checks for incompatible drivers) and restart your PC.'
+  pt-BR: 'Para religar a Integridade de Memória, abrimos Segurança do Windows > Isolamento do núcleo: ligue "Integridade da memória" lá (o Windows verifica antes se há drivers incompatíveis) e reinicie o PC.'
+tweaks.hvci.reenableManual:
+  en: 'To turn Memory Integrity back on, open Windows Security > Device security > Core isolation, turn on "Memory integrity" and restart your PC.'
+  pt-BR: 'Para religar a Integridade de Memória, abra Segurança do Windows > Segurança do dispositivo > Isolamento do núcleo, ligue "Integridade da memória" e reinicie o PC.'
+
+# ---------------------------------------------------------------- Tools (actions.rs)
+tweaks.action.dnsFlushed:
+  en: DNS cache cleared.
+  pt-BR: Cache DNS limpo.
+tweaks.action.diskCleanupOpened:
+  en: Windows Disk Cleanup opened.
+  pt-BR: Limpeza de Disco do Windows aberta.
+tweaks.action.unknownError:
+  en: unknown error
+  pt-BR: erro desconhecido
+tweaks.action.timeSynced:
+  en: Clock synced with the Windows time server.
+  pt-BR: Relógio sincronizado com o servidor de horário do Windows.
+tweaks.action.timeSyncFailed:
+  en: "Couldn't sync (%{detail}). Check your internet connection and make sure the Windows Time service isn't disabled."
+  pt-BR: "Não foi possível sincronizar (%{detail}). Confira a internet e se o serviço Horário do Windows não está desativado."
+tweaks.action.tokenFailed:
+  en: "Couldn't open the process token: %{error}"
+  pt-BR: "Falha ao abrir o token do processo: %{error}"
+tweaks.action.privilegeFailed:
+  en: "Couldn't enable the privilege: %{error}"
+  pt-BR: "Falha ao habilitar privilégio: %{error}"
+tweaks.action.standbyPurged:
+  en: Standby memory freed.
+  pt-BR: Memória em espera liberada.
+tweaks.action.standbyRefused:
+  en: "Windows refused to free the standby memory (NTSTATUS %{status})."
+  pt-BR: "O Windows recusou liberar a memória em espera (NTSTATUS %{status})."
+tweaks.action.trimDone:
+  en: "TRIM ran on drive %{drive}."
+  pt-BR: "TRIM executado no disco %{drive}."
+tweaks.action.trimFailed:
+  en: "Couldn't run TRIM on %{drive} (the drive may not be an SSD, or the optimization service is disabled)."
+  pt-BR: "Não foi possível executar o TRIM em %{drive} (o disco pode não ser SSD ou o serviço de otimização está desativado)."
+tweaks.action.networkReset:
+  en: Network reset (Winsock and TCP/IP). Restart your PC to finish.
+  pt-BR: Rede redefinida (Winsock e TCP/IP). Reinicie o PC para concluir.
+tweaks.action.networkResetPartial:
+  en: Winsock reset; the TCP/IP reset was partial. Restart your PC to finish.
+  pt-BR: Winsock redefinido; a redefinição do TCP/IP foi parcial. Reinicie o PC para concluir.
+tweaks.action.oneDriveNotInstalled:
+  en: OneDrive isn't installed.
+  pt-BR: O OneDrive não está instalado.
+tweaks.action.oneDriveSetupMissing:
+  en: Couldn't find a safe installer. Uninstall OneDrive in Windows Settings > Apps.
+  pt-BR: Não foi possível encontrar um instalador seguro. Desinstale o OneDrive em Configurações do Windows > Aplicativos.
+tweaks.action.oneDriveRemoved:
+  en: OneDrive removed. The files in your OneDrive folder stay on your PC.
+  pt-BR: OneDrive removido. Seus arquivos da pasta OneDrive continuam no PC.
+tweaks.action.oneDriveRemoveFailed:
+  en: Couldn't remove OneDrive automatically. Try as administrator or from Settings > Apps.
+  pt-BR: Não foi possível remover o OneDrive automaticamente. Tente como administrador ou pelo menu Configurações > Aplicativos.
+
+# ---------------------------------------------------------------- Conflicts (conflicts.rs): messages
+tweaks.conflict.whatsapp:
+  en: WhatsApp from the Microsoft Store stops receiving messages and notifications when its window is closed.
+  pt-BR: O WhatsApp da Microsoft Store deixa de receber mensagens e notificações com a janela fechada.
+tweaks.conflict.phoneLink:
+  en: Phone Link stops syncing notifications, messages and calls from your phone in the background.
+  pt-BR: O Vincular ao Celular para de sincronizar notificações, mensagens e chamadas do celular em segundo plano.
+tweaks.conflict.teams:
+  en: Microsoft Teams may stop showing message and call notifications when it's closed.
+  pt-BR: O Microsoft Teams pode deixar de mostrar notificações de mensagens e chamadas quando estiver fechado.
+tweaks.conflict.telegram:
+  en: Telegram from the Microsoft Store stops receiving notifications when its window is closed.
+  pt-BR: O Telegram da Microsoft Store deixa de receber notificações com a janela fechada.
+tweaks.conflict.discord:
+  en: Discord from the Microsoft Store may stop receiving notifications when its window is closed.
+  pt-BR: O Discord da Microsoft Store pode deixar de receber notificações com a janela fechada.
+tweaks.conflict.spotify:
+  en: Spotify from the Microsoft Store may stop syncing and responding to media controls when minimized.
+  pt-BR: O Spotify da Microsoft Store pode parar de sincronizar e de responder aos controles de mídia quando minimizado.
+tweaks.conflict.vanguard:
+  en: "Riot Vanguard may require Memory Integrity (HVCI) on some PCs: if Valorant/LoL won't open (VAN error), turn it back on in Windows Security > Core isolation and restart your PC."
+  pt-BR: "O Riot Vanguard pode exigir a Integridade de Memória (HVCI) ligada em alguns PCs: se o Valorant/LoL não abrir (erro VAN), religue-a em Segurança do Windows > Isolamento do núcleo e reinicie o PC."
+tweaks.conflict.faceit:
+  en: FACEIT AC requires Memory Integrity on and refuses to start with it off, blocking your FACEIT matches.
+  pt-BR: O FACEIT AC exige a Integridade de Memória ligada e recusa iniciar com ela desligada, bloqueando suas partidas na FACEIT.
+tweaks.conflict.gamersClub:
+  en: The Gamers Club anti-cheat may require a secure Windows configuration and block your matches.
+  pt-BR: O anti-cheat da Gamers Club pode exigir configuração segura do Windows e bloquear suas partidas.
+tweaks.conflict.noAntivirus:
+  en: "No other antivirus was found: with real-time protection off, your PC has no defense against viruses."
+  pt-BR: "Nenhum outro antivírus foi detectado: com a proteção em tempo real desligada, o PC fica sem defesa contra vírus."
+tweaks.conflict.gameBar:
+  en: Recording clips and screenshots with the Xbox Game Bar (Win+G / Win+Alt+R) stops working.
+  pt-BR: A gravação de clipes e capturas pela Xbox Game Bar (Win+G / Win+Alt+R) deixa de funcionar.
+tweaks.conflict.xboxServices:
+  en: "The Xbox Live services switch to Manual: the Xbox/Game Pass app starts them when needed, but sign-in and cloud saves may take a few extra seconds."
+  pt-BR: "Os serviços Xbox Live passam para Manual: o app Xbox/Game Pass os inicia quando precisa, mas o login e o salvamento na nuvem podem demorar alguns segundos a mais."
+tweaks.conflict.fax:
+  en: The Fax service starts on demand; the first fax you send may take a bit longer.
+  pt-BR: O serviço Fax passa a iniciar sob demanda; o primeiro envio de fax pode demorar um pouco mais.
+tweaks.conflict.mapsOffline:
+  en: Offline maps in the Maps app will only update while the app is open.
+  pt-BR: Os mapas offline do app Mapas só serão atualizados quando o app estiver aberto.
+tweaks.conflict.mapsLocation:
+  en: The Maps app won't be able to show your location or plan routes from it.
+  pt-BR: O app Mapas não conseguirá mostrar sua localização nem calcular rotas a partir dela.
+tweaks.conflict.weatherLocation:
+  en: The Weather app stops detecting your city automatically; you'll need to pick it manually.
+  pt-BR: O app Clima deixa de detectar sua cidade automaticamente; será preciso escolher a cidade manualmente.
+tweaks.conflict.insider:
+  en: "You're enrolled in Windows Insider: with telemetry at the minimum, Windows stops receiving Insider builds."
+  pt-BR: "Você está inscrito no Windows Insider: com a telemetria no mínimo, o Windows deixa de receber as builds Insider."
+tweaks.conflict.hibernationBattery:
+  en: On this laptop, without hibernation, unsaved work is lost if the battery runs out while it's asleep.
+  pt-BR: Neste notebook, sem hibernação, se a bateria acabar durante a suspensão, o trabalho não salvo é perdido.
+tweaks.conflict.ultimatePowerBattery:
+  en: On battery, the Ultimate Performance plan cuts battery life a lot and makes the laptop hotter. Use it plugged in.
+  pt-BR: Na bateria, o plano Desempenho Máximo reduz bastante a autonomia e deixa o notebook mais quente. Use na tomada.
+tweaks.conflict.fastStartupBattery:
+  en: On this laptop, cold boots take a few seconds longer.
+  pt-BR: Neste notebook, ligar o PC desligado fica alguns segundos mais lento.
+tweaks.conflict.utcNoOtherOs:
+  en: "We didn't find Linux or macOS on your drives: with the motherboard clock in UTC, the Windows time stays wrong until the next sync."
+  pt-BR: "Não encontramos Linux nem macOS nos discos: com o relógio da placa-mãe em UTC, a hora do Windows fica errada até a próxima sincronização."
+tweaks.conflict.utcOtherOs:
+  en: "This system keeps the motherboard clock in UTC: if you turn this off, the Windows time goes wrong again every time you use the other system."
+  pt-BR: "Esse sistema guarda a hora da placa-mãe em UTC: desligando, a hora do Windows volta a ficar errada toda vez que você usar o outro sistema."
+tweaks.conflict.fastStartupDualBoot:
+  en: "With Fast Startup on, Windows leaves NTFS partitions locked when it shuts down: the other system may be unable to write to them or may even corrupt files."
+  pt-BR: "Com a Inicialização Rápida ligada, o Windows deixa as partições NTFS travadas ao desligar: o outro sistema pode não conseguir gravar nelas ou até corromper arquivos."
+tweaks.conflict.hibernationDualBoot:
+  en: If you hibernate Windows and open the other system, the NTFS partitions stay locked until you go back to Windows.
+  pt-BR: Se você hibernar o Windows e abrir o outro sistema, as partições NTFS ficam travadas até voltar ao Windows.
+tweaks.conflict.hagsFrameGen:
+  en: "DLSS Frame Generation on this card requires HAGS on; if you turn it off, Frame Generation becomes unavailable in games."
+  pt-BR: "O DLSS Frame Generation desta placa exige o HAGS ligado; ao desligar, a Geração de Quadros fica indisponível nos jogos."
+tweaks.conflict.hagsObs:
+  en: Old versions of OBS/Streamlabs had game capture issues with HAGS on; keep the program up to date.
+  pt-BR: Versões antigas de OBS/Streamlabs tinham falhas de captura de jogo com HAGS ligado; mantenha o programa atualizado.
+tweaks.conflict.networkResetVpn:
+  en: "The network reset may remove these VPNs' virtual adapters and settings; you may need to reinstall them."
+  pt-BR: "A redefinição de rede pode remover os adaptadores virtuais e configurações destas VPNs; talvez seja preciso reinstalá-las."
+tweaks.conflict.networkResetStaticIp:
+  en: "A network adapter has a static IP: the TCP/IP reset erases that setting and you'll need to set it up again."
+  pt-BR: "Há uma placa de rede com IP fixo: a redefinição do TCP/IP apaga essa configuração e você precisará configurá-la de novo."
+tweaks.conflict.oneDriveFiles:
+  en: "Your OneDrive folder has files: they stay on your PC but stop syncing, and files that are only in the cloud become unavailable offline."
+  pt-BR: "Sua pasta OneDrive tem arquivos: eles continuam no PC mas param de sincronizar, e arquivos que estão só na nuvem ficam inacessíveis offline."
+
+# ---------------------------------------------------------------- Conflicts (conflicts.rs): detected program/situation
+tweaks.conflict.program.phoneLink:
+  en: Phone Link
+  pt-BR: Vincular ao Celular (Phone Link)
+tweaks.conflict.program.noAntivirus:
+  en: No other antivirus found
+  pt-BR: Nenhum outro antivírus detectado
+tweaks.conflict.program.xboxApp:
+  en: Xbox / Game Pass app
+  pt-BR: App Xbox / Game Pass
+tweaks.conflict.program.fax:
+  en: Fax program
+  pt-BR: Programa de fax
+tweaks.conflict.program.maps:
+  en: Windows Maps
+  pt-BR: Mapas do Windows
+tweaks.conflict.program.weather:
+  en: Weather (MSN Weather)
+  pt-BR: Clima (MSN Weather)
+tweaks.conflict.program.laptop:
+  en: Laptop with battery
+  pt-BR: Notebook com bateria
+tweaks.conflict.program.noUtcOs:
+  en: No Linux or macOS on this PC
+  pt-BR: Nenhum Linux ou macOS neste PC
+tweaks.conflict.program.staticIp:
+  en: Static IP configured
+  pt-BR: IP fixo configurado
+tweaks.conflict.program.oneDriveFolder:
+  en: OneDrive folder
+  pt-BR: Pasta OneDrive

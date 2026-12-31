@@ -1,0 +1,64 @@
+# Backend texts of src-tauri/src/tweaks/profiles.rs (profile names and descriptions). Format and rules: docs/i18n.md.
+# Every key in this file starts with "profiles.".
+_version: 2
+
+profiles.balanced.name:
+  en: Balanced
+  pt-BR: Equilibrado
+profiles.balanced.description:
+  en: "Quicker menus, less diagnostic data, and fewer Windows tips and ads."
+  pt-BR: "Menus mais rápidos. Reduz dados de diagnóstico e remove dicas e anúncios do Windows."
+profiles.performance.name:
+  en: Performance
+  pt-BR: Desempenho
+profiles.performance.description:
+  en: "Adds game priority, network tweaks, HAGS and fewer background tasks to Balanced."
+  pt-BR: "Inclui o perfil Equilibrado, dá prioridade a jogos, ajusta a rede, ativa HAGS e reduz tarefas em segundo plano."
+profiles.maxPerformance.name:
+  en: Maximum Performance
+  pt-BR: Máximo Desempenho
+profiles.maxPerformance.description:
+  en: "Includes the Performance profile, uses a more aggressive power plan, and starts some services only when needed."
+  pt-BR: "Inclui o perfil Desempenho, usa um plano de energia mais agressivo e inicia alguns serviços só quando necessário."
+profiles.privacy.name:
+  en: Privacy
+  pt-BR: Privacidade
+profiles.privacy.description:
+  en: Turns off telemetry, location tracking, Copilot, Bing suggestions and background apps.
+  pt-BR: Desliga telemetria, rastreamento de localização, Copilot, sugestões do Bing e apps em segundo plano.
+profiles.laptop.name:
+  en: Laptop
+  pt-BR: Notebook
+profiles.laptop.description:
+  en: "Turns on Game Mode and reduces background apps and visual effects."
+  pt-BR: "Ativa o Modo de Jogo e reduz apps em segundo plano e efeitos visuais."
+profiles.cs2Competitive.name:
+  en: CS2 Competitive
+  pt-BR: CS2 Competitivo
+profiles.cs2Competitive.description:
+  en: "For CS2 on FACEIT or Gamers Club. Prioritizes the game and turns off Windows mouse acceleration."
+  pt-BR: "Para jogar CS2 na FACEIT ou na Gamers Club. Prioriza o jogo e desativa a aceleração do mouse no Windows."
+profiles.valorant.name:
+  en: Valorant
+  pt-BR: Valorant
+profiles.valorant.description:
+  en: "Prioritizes VALORANT and reduces background tasks."
+  pt-BR: "Dá prioridade ao VALORANT e reduz tarefas em segundo plano."
+profiles.battleRoyale.name:
+  en: Battle Royale
+  pt-BR: Battle Royale
+profiles.battleRoyale.description:
+  en: "For Fortnite, Warzone and Apex. Enables HAGS for Frame Generation and clears cached RAM."
+  pt-BR: "Para Fortnite, Warzone e Apex. Ativa HAGS para Frame Generation e limpa a RAM em cache."
+profiles.streaming.name:
+  en: "Streaming & recording"
+  pt-BR: "Streaming e gravação"
+profiles.streaming.description:
+  en: "Prioritizes the game and enables HAGS on supported graphics cards."
+  pt-BR: "Prioriza o jogo e ativa HAGS em placas compatíveis."
+profiles.lowEnd.name:
+  en: "Low-end PC"
+  pt-BR: "PC de entrada"
+profiles.lowEnd.description:
+  en: "Cuts visual effects, services and background apps to free up resources for the game."
+  pt-BR: "Reduz efeitos visuais, serviços e apps em segundo plano para liberar recursos para o jogo."

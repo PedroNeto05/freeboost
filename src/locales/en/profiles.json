@@ -1,0 +1,70 @@
+{
+  "title": "Profiles",
+  "groups": {
+    "general": {
+      "title": "General profiles"
+    },
+    "game": {
+      "title": "Gaming profiles"
+    }
+  },
+  "card": {
+    "complete": "Complete",
+    "remaining_one": "{{missing}} of {{total}} remaining",
+    "remaining_other": "{{missing}} of {{total}} remaining",
+    "tools_one": "{{count}} tool",
+    "tools_other": "{{count}} tools"
+  },
+  "preview": {
+    "restorePointDescription": "Before the {{name}} profile",
+    "restorePointFailed": "Couldn't create a restore point ({{error}}). Nothing was changed. To apply without one, clear the checkbox.",
+    "applyFailed": "Couldn't apply the profile",
+    "loadFailed": "Couldn't load this profile's optimizations",
+    "nothingToDo": "No changes available for this profile.",
+    "pending": {
+      "title": "Tweaks that will be turned on",
+      "unchecked": "Won't be turned on"
+    },
+    "actions": {
+      "title": "Tools that will run",
+      "unchecked": "Won't run"
+    },
+    "alreadyActive": {
+      "title": "Already on"
+    },
+    "locked": {
+      "title": "Unavailable on this PC"
+    },
+    "doneActions": {
+      "title": "Tools already done"
+    },
+    "createRestorePoint": "Create a restore point first",
+    "creatingRestorePoint": "Creating restore point…",
+    "applying": "Applying…",
+    "nothingSelected": "Nothing selected",
+    "apply_one": "Apply profile ({{count}} change)",
+    "apply_other": "Apply profile ({{count}} changes)",
+    "confirm": {
+      "title": "This may affect programs you use",
+      "proceed": "Apply anyway"
+    },
+    "applyWithoutPoint": "Apply without a restore point",
+    "row": {
+      "requiresRestart": "Requires a restart",
+      "mayAffect": "May affect: {{program}} — {{message}}",
+      "uncheckedByDefault": "Unchecked because of this risk."
+    },
+    "result": {
+      "title": "Profile applied",
+      "titlePartial": "Profile partly applied",
+      "tweaks_zero": "No tweaks turned on",
+      "tweaks_one": "{{count}} tweak turned on",
+      "tweaks_other": "{{count}} tweaks turned on",
+      "tools_one": "{{count}} tool run",
+      "tools_other": "{{count}} tools run",
+      "summary": "{{tweaks}}.",
+      "summaryWithTools": "{{tweaks}} and {{tools}}.",
+      "restartRequired": "Restart your PC to finish."
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "page": {
+    "title": "Apps"
+  },
+  "tabs": {
+    "programs": "Programas",
+    "bloatware": "Apps da Store",
+    "startup": "Inicialização"
+  },
+  "usage": {
+    "today": "Usado hoje",
+    "yesterday": "Usado ontem",
+    "daysAgo_one": "Usado há {{days}} dia",
+    "daysAgo_other": "Usado há {{days}} dias",
+    "notUsedFor_one": "Não usado há {{days}} dia",
+    "notUsedFor_other": "Não usado há {{days}} dias",
+    "installedAgo_zero": "Instalado hoje",
+    "installedAgo_one": "Instalado há {{days}} dia",
+    "installedAgo_other": "Instalado há {{days}} dias",
+    "protected": "Protegido (jogo ou anti-cheat)",
+    "runtime": "Usado por outros programas",
+    "driver": "Driver ou hardware",
+    "noRecord": "Sem uso registrado"
+  },
+  "search": {
+    "placeholder": "Buscar por nome ou editor",
+    "noMatch": "Nada corresponde a “{{query}}”."
+  },
+  "unknownPublisher": "Editor desconhecido",
+  "programs": {
+    "listLabel": "Programas instalados",
+    "searchLabel": "Buscar programas",
+    "sortLabel": "Ordenar programas",
+    "sort": {
+      "usage": "Menos usados",
+      "size": "Maiores",
+      "name": "Nome"
+    },
+    "noneFound": "Nenhum programa encontrado",
+    "summary": {
+      "candidates_one": "<num>{{count}}</num> programa sem uso registrado nos últimos {{days}} dias.",
+      "candidates_other": "<num>{{count}}</num> programas sem uso registrado nos últimos {{days}} dias.",
+      "allRecent": "Nenhum programa sugerido para remoção."
+    },
+    "info": {
+      "label": "Como o último uso é medido",
+      "source": "Último uso registrado pelo Windows, inclusive por atalhos e launchers.",
+      "trackingOff": "O registro de uso de apps está desligado no Windows (Configurações › Privacidade › Geral). As datas podem estar desatualizadas.",
+      "needsAdmin": "Para incluir aberturas por outros programas, reinicie como administrador."
+    },
+    "protected": "Protegido",
+    "notRemovable": "Não removível",
+    "notRemovableHint": "O próprio programa bloqueia a remoção pelo Painel de Controle.",
+    "uninstall": "Desinstalar",
+    "confirm": {
+      "title": "Desinstalar {{name}}?",
+      "runtimeWarning": "Outros programas usam esta biblioteca. Ao removê-la, jogos e apps podem parar de abrir.",
+      "driverWarning": "Remover este driver ou software pode afetar o vídeo, o áudio ou a rede.",
+      "open": "Abrir desinstalador",
+      "modeLabel": "Tipo de desinstalação",
+      "normal": "Normal",
+      "normalHint": "Abre o desinstalador do programa.",
+      "complete": "Completa",
+      "completeHint": "Você escolhe quais restos apagar.",
+      "automatic": "Automática",
+      "blocked": {
+        "runtime": "Indisponível: outros programas usam este item.",
+        "driver": "Indisponível para drivers e programas de hardware.",
+        "windows": "Indisponível para programas da Microsoft.",
+        "security": "Indisponível para programas de segurança.",
+        "game": "Indisponível para jogos, launchers e anti-cheats.",
+        "freeBoost": "Indisponível para o próprio FreeBoost.",
+        "unsupported": "Indisponível para este programa."
+      }
+    },
+    "automatic": {
+      "removeLeftovers": {
+        "label": "Apagar os restos do programa",
+        "hint": "Pastas, atalhos e registro."
+      },
+      "removeData": {
+        "label": "Apagar também configurações e dados",
+        "hint": "Preferências, perfis e arquivos salvos por ele."
+      },
+      "continueInUninstaller": "Continue no desinstalador de {{name}}",
+      "blocked": "Vão ficar sem limpeza: {{names}}.",
+      "closeApps": "Feche os programas antes. Um programa aberto pode ser fechado sem salvar.",
+      "recovery": "Os arquivos vão para a Lixeira e o registro ganha backup.",
+      "progress": "{{position}} de {{total}}: desinstalando {{name}}.",
+      "results": "Resultados da desinstalação",
+      "kept": "Não apagado",
+      "review": "Revisar restos de {{name}}",
+      "restart": "Reinicie para terminar",
+      "cleanup": {
+        "blocked": "Limpeza indisponível",
+        "unverified": "Limpeza pulada porque o Windows não confirmou que a desinstalação terminou",
+        "failed": "Não foi possível terminar a limpeza"
+      }
+    },
+    "batch": {
+      "select": "Selecionar {{name}}",
+      "selected_one": "<num>{{selected}}</num> selecionado",
+      "selected_other": "<num>{{selected}}</num> selecionados",
+      "clear": "Limpar seleção",
+      "busy": "Aguarde o desinstalador aberto terminar.",
+      "confirm": {
+        "title_one": "Desinstalar {{count}} programa?",
+        "title_other": "Desinstalar {{count}} programas?",
+        "description": "Os desinstaladores abrem um de cada vez.",
+        "listLabel": "Programas marcados",
+        "allBlocked": "Indisponível para os programas marcados.",
+        "normalFallback": "Modo normal para {{names}}."
+      },
+      "progress": "{{position}} de {{total}}: aguardando o desinstalador de {{name}}",
+      "paused": "{{position}} de {{total}}: {{name}} continua instalado",
+      "resume": "Continuar com o próximo",
+      "finish": "Concluir",
+      "stop": "Parar",
+      "done_one": "{{removed}} de {{total}} programa desinstalado.",
+      "done_other": "{{removed}} de {{total}} programas desinstalados.",
+      "keptLabel": "Programas que ficaram",
+      "reason": {
+        "removed": "desinstalado",
+        "restartPending": "Termina ao reiniciar o PC",
+        "kept": "continua instalado",
+        "untracked": "não deu para confirmar se o desinstalador fechou",
+        "openFailed": "o desinstalador não abriu",
+        "stillOpen": "desinstalador ainda aberto",
+        "notStarted": "o lote parou antes"
+      }
+    },
+    "toast": {
+      "openFailed": "Não foi possível abrir o desinstalador",
+      "openedHint": "Siga as instruções do desinstalador.",
+      "uninstalled": "{{name}} foi desinstalado"
+    }
+  },
+  "leftovers": {
+    "title": "O que sobrou do {{name}}",
+    "listLabel": "Itens que sobraram",
+    "select": "Selecionar {{path}}",
+    "kind": {
+      "folder": "Pasta",
+      "shortcut": "Atalho",
+      "registry": "Registro"
+    },
+    "personal": "Pode ter arquivos seus",
+    "needsAdmin": "Precisa de administrador",
+    "total": "Selecionado: {{size}}",
+    "keepAll": "Manter tudo",
+    "remove_zero": "Apagar",
+    "remove_one": "Apagar {{items}} item",
+    "remove_other": "Apagar {{items}} itens",
+    "removing": "Apagando…",
+    "done": {
+      "removed_one": "{{items}} item apagado.",
+      "removed_other": "{{items}} itens apagados.",
+      "recycled": "{{size}} foram para a Lixeira.",
+      "backup": "O backup do registro está em Restauração.",
+      "removedTitle": "Apagados",
+      "keptTitle": "Mantidos"
+    },
+    "reason": {
+      "reinstalled": "O programa foi instalado de novo.",
+      "inUse": "Em uso por outro programa.",
+      "changed": "Mudou depois da revisão.",
+      "needsAdmin": "Precisa do FreeBoost aberto como administrador.",
+      "recycleFailed": "Não foi possível mover para a Lixeira.",
+      "failed": "Não foi possível fazer o backup ou apagar.",
+      "cancelled": "Cancelado.",
+      "uncertainOwner": "Não deu para confirmar que pertence a este programa.",
+      "settingsAndData": "Configurações e dados foram preservados.",
+      "cleanupDisabled": "A limpeza de restos estava desativada."
+    },
+    "toast": {
+      "scanning": "Procurando o que sobrou do {{name}}…",
+      "none": "Nenhum resto do {{name}} foi encontrado",
+      "scanFailed": "Não foi possível procurar o que sobrou do {{name}}",
+      "removeFailed": "Não foi possível apagar os itens"
+    }
+  },
+  "bloatware": {
+    "listLabel": "Apps da Microsoft Store",
+    "searchLabel": "Buscar apps",
+    "noneFound": "Nenhum app encontrado",
+    "empty": {
+      "title": "Nenhum app para remover"
+    },
+    "selectRecommended": "Marcar recomendados",
+    "clearAll": "Desmarcar tudo",
+    "suggested": "Remoção sugerida",
+    "selected_one": "<num>{{selected}}</num> de {{count}} app selecionado",
+    "selected_other": "<num>{{selected}}</num> de {{count}} apps selecionados",
+    "removing": "Removendo…",
+    "removeCount_zero": "Remover {{count}} apps",
+    "removeCount_one": "Remover {{count}} app",
+    "removeCount_other": "Remover {{count}} apps",
+    "confirm": {
+      "title_one": "Remover {{count}} app?",
+      "title_other": "Remover {{count}} apps?",
+      "description": "Para recuperar um app removido, reinstale-o pela Microsoft Store.",
+      "remove": "Remover"
+    },
+    "toast": {
+      "removed": "Apps removidos",
+      "partial": "Alguns apps não foram removidos",
+      "failed": "Falha ao remover apps"
+    }
+  },
+  "startup": {
+    "summary": "<num>{{active}}</num> de <total>{{total}}</total> abrem com o Windows.",
+    "empty": {
+      "title": "Nenhum programa na inicialização"
+    },
+    "lock": {
+      "protected": "Protegido: anti-cheats e a Steam não podem ser desativados aqui.",
+      "protectedLabel": "protegido",
+      "policy": "Só o administrador da empresa ou escola pode alterar este item.",
+      "policyLabel": "definido por política",
+      "ariaLabel": "{{name}} ({{reason}})"
+    },
+    "toast": {
+      "toggleFailed": "Não foi possível alterar a inicialização",
+      "enabled": "{{name}} vai abrir com o Windows",
+      "disabled": "{{name}} não abre mais com o Windows"
+    }
+  }
+}

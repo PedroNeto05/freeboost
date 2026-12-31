@@ -1,0 +1,122 @@
+{
+  "title": "Hardware & BIOS",
+  "biosVersion": "BIOS {{version}}",
+  "rescan": "Rescan",
+  "rescanningLabel": "Analyzing",
+  "diagnostic": {
+    "title": "Diagnostics",
+    "closeGames": "Close your games before measuring.",
+    "measure": "Measure once",
+    "running": "Measuring…",
+    "findings": "Findings",
+    "noFindings": "No findings from the available readings.",
+    "disksAdmin": "Open FreeBoost as administrator to read disk temperature, wear, and errors.",
+    "gpu": "Graphics cards",
+    "noGpu": "No graphics card readings available.",
+    "noGpuSensors": "This adapter has no available sensor readings.",
+    "temperatureNote": "Temperatures measured outside gameplay.",
+    "temperature": "Temperature",
+    "hotspot": "Hotspot",
+    "power": "Power",
+    "usage": "GPU usage",
+    "clock": "Graphics clock",
+    "fan": "Fan speed",
+    "fanTarget": "Fan speed target",
+    "memory": "Video memory used",
+    "storage": "Physical disks",
+    "noDisks": "No disk readings available.",
+    "disk": "Disk {{number}}",
+    "diskType": "Type",
+    "health": "Health",
+    "wear": "Wear",
+    "readErrors": "Read errors",
+    "writeErrors": "Write errors",
+    "readUncorrected": "Uncorrected read errors",
+    "writeUncorrected": "Uncorrected write errors",
+    "latency": "Stutters · 15 s measurement",
+    "max": "Longest (µs)",
+    "total": "Total (µs)",
+    "unit": { "celsius": "{{value}} °C", "watts": "{{value}} W", "mhz": "{{value}} MHz", "rpm": "{{value}} RPM" },
+    "media": { "hdd": "HDD", "ssd": "SSD", "nvme": "NVMe SSD", "scm": "Storage-class memory" },
+    "diskHealth": { "healthy": "Healthy", "warning": "Warning", "unhealthy": "Unhealthy" },
+    "severity": { "advisory": "Check", "warning": "Warning", "critical": "Critical" },
+    "block": {
+      "gameOpen": "Close the game to measure.",
+      "processListUnavailable": "Couldn't check whether a game is running.",
+      "cancelled": "Measurement cancelled."
+    },
+    "trace": {
+      "adminRequired": "Run FreeBoost as administrator to measure stutters.",
+      "antiCheat": "Trace skipped while anti-cheat is active.",
+      "antiCheatUnknown": "Couldn't check whether anti-cheat is active.",
+      "unavailable": "Couldn't measure stutters.",
+      "incomplete": "The trace is incomplete. Times may be lower than the actual values.",
+      "empty": "No timed routines were matched to a driver."
+    },
+    "advice": {
+      "gpuTemperature": "The graphics card was warm during this reading. Check airflow and dust.",
+      "diskHealth": "Windows flagged this disk. Back up your files and check the drive with the manufacturer's tool.",
+      "diskWear": "The disk reports high wear. Keep a current backup and plan for replacement.",
+      "diskErrors": "The disk reports uncorrected errors. Back up your files and run the manufacturer's diagnostic.",
+      "diskTemperature": "The disk was warm during this reading. Check ventilation and the manufacturer's temperature range.",
+      "driverTime": "Long driver routines may contribute to stutters. Check for a driver update from the device manufacturer."
+    }
+  },
+  "refresh": {
+    "backups": "Refresh rate backups",
+    "use": "Use {{rate}} Hz",
+    "restore": "Restore {{rate}} Hz",
+    "confirm": "Keep this rate?",
+    "countdown": "Reverting in {{seconds}} s.",
+    "undo": "Undo",
+    "keep": "Keep",
+    "failed": "Couldn't change the refresh rate"
+  },
+  "scan": {
+    "failedTitle": "Couldn't analyze your hardware",
+    "rescanFailed": "Couldn't rescan ({{error}}). Showing previous results."
+  },
+  "improvementsTitle": "Room for improvement",
+  "filter": {
+    "ariaLabel": "Filter checks by status",
+    "all": "All",
+    "improve": "Can improve",
+    "unknown": "To check",
+    "ok": "All good",
+    "tip": "Tips",
+    "emptyTitle": "No checks with this status.",
+    "showAll": "Show all"
+  },
+  "status": {
+    "improve": "Can improve",
+    "unknown": "Check manually",
+    "ok": "All good",
+    "tip": "Tip"
+  },
+  "location": {
+    "bios": "In the BIOS",
+    "windows": "In Windows",
+    "hardware": "Hardware",
+    "driver": "Driver"
+  },
+  "category": {
+    "memory": "Memory",
+    "cpu": "Processor",
+    "gpu": "Graphics card",
+    "display": "Monitor",
+    "storage": "Storage",
+    "bios": "BIOS",
+    "security": "Security / anti-cheat"
+  },
+  "impact": {
+    "high": "High gain",
+    "medium": "Medium gain",
+    "low": "Low gain",
+    "none": "No effect on FPS",
+    "antiCheat": "Important for anti-cheat"
+  },
+  "check": {
+    "howTo": "How to",
+    "changesTo": "to"
+  }
+}

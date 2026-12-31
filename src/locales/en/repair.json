@@ -1,0 +1,104 @@
+{
+  "title": "Windows repairs",
+  "tools": {
+    "verify": "Verify",
+    "readOnly": "Read only",
+    "repair": "Repair",
+    "order": "If system files are damaged, run Repair image (DISM) before Repair files (SFC).",
+    "admin": "System scans and repairs require administrator access. The PATH check is still available."
+  },
+  "actions": {
+    "dismScan": {
+      "title": "Windows image (DISM)",
+      "description": "Checks for damaged Windows components.",
+      "button": "Scan image",
+      "confirmTitle": "Scan the Windows image?"
+    },
+    "sfcVerify": {
+      "title": "System files (SFC)",
+      "description": "Checks for damaged files without changing them.",
+      "button": "Verify files",
+      "confirmTitle": "Verify Windows system files?"
+    },
+    "dismRepair": {
+      "title": "Windows image repair (DISM)",
+      "description": "May download files from Windows Update.",
+      "button": "Repair image",
+      "confirmTitle": "Repair the Windows image?"
+    },
+    "sfcRepair": {
+      "title": "System file repair (SFC)",
+      "button": "Repair files",
+      "confirmTitle": "Repair Windows system files?"
+    },
+    "diskScan": {
+      "title": "System drive scan (CHKDSK)",
+      "description": "May fix errors during the scan.",
+      "button": "Check and fix drive",
+      "confirmTitle": "Scan the Windows drive?"
+    }
+  },
+  "confirm": {
+    "duration": "This may take several minutes.",
+    "scanAdvice": "The tool scans your whole PC, so it’s best not to play or use the PC while it runs, or it will take longer. You can keep browsing FreeBoost. Don’t turn off or restart the PC until it finishes."
+  },
+  "result": {
+    "title": "Windows tool result",
+    "running": "Running {{action}}…",
+    "closeBlocked": "Wait for the Windows tool to finish before closing FreeBoost.",
+    "restartBlocked": "Wait for the Windows repair tool to finish before restarting.",
+    "finished": "{{action}} finished",
+    "actionFailed": "{{action}} failed",
+    "failed": "Couldn't run the Windows tool",
+    "dismScanFailed": "The Windows image scan (DISM) failed",
+    "exitCode": "Exit code {{code}}",
+    "noExitCode": "Exit code unavailable",
+    "restart": "Windows reports that a restart is required. Save your work and restart when you're ready.",
+    "output": "Windows tool output",
+    "noOutput": "The tool returned no text.",
+    "imageHealth": {
+      "healthy": "DISM found no damaged components.",
+      "repairable": "DISM found damaged components that can be repaired.",
+      "nonRepairable": "DISM found corruption it can't repair. Use the recovery options in Windows Settings to repair the installation."
+    },
+    "disk": {
+      "clean": "CHKDSK found no file system errors in this scan.",
+      "fixed": "CHKDSK found and repaired file system errors."
+    },
+    "followUp": {
+      "dismScan": "Run the repair if the result above shows a repairable problem.",
+      "sfcVerify": "If SFC reports integrity violations, repair the image with DISM first, then use Repair files."
+    }
+  },
+  "paths": {
+    "title": "Broken PATH entries",
+    "description": "Windows uses PATH to find programs by name in the terminal.",
+    "check": {
+      "title": "User and system PATH",
+      "description": "Checks internal drives and other fixed local disks only.",
+      "button": "Check PATH",
+      "running": "Checking PATH…"
+    },
+    "failed": "Couldn't check PATH",
+    "empty": "No invalid paths among the entries that could be checked.",
+    "found_one": "{{total}} broken PATH entry",
+    "found_other": "{{total}} broken PATH entries",
+    "scope": {
+      "user": "User PATH",
+      "system": "System PATH"
+    },
+    "issue": {
+      "missing": "Folder missing",
+      "notDirectory": "Points to a file"
+    },
+    "expanded": "Resolves to {{path}}",
+    "manual": {
+      "title": "Fix an entry in Windows",
+      "openSettings": "Open system properties",
+      "openFailed": "Couldn't open Windows system properties",
+      "open": "In System Properties, select the Advanced tab and click Environment Variables. You can also search for environment variables in Start.",
+      "select": "Select Path in the User variables or System variables section that matches the result above, then click Edit. System changes require administrator permission.",
+      "edit": "Copy the original entry before editing it. Update it to the program's current folder or remove it if the program no longer needs it. Open a new terminal to use the updated PATH."
+    }
+  }
+}

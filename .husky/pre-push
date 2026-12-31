@@ -1,0 +1,8 @@
+# Tipos e testes do front + clippy e testes do backend antes de enviar (o CI repete tudo isso).
+. "$(dirname "$0")/cargo-env.sh"
+npx tsc --noEmit
+npm run test
+node --test scripts/release.test.mjs scripts/third-party-notices.test.mjs
+cd src-tauri
+cargo clippy --all-targets -- -D warnings
+cargo test --lib

@@ -1,0 +1,125 @@
+# Backend texts of src-tauri/src/cleanup/ (Cleanup). Format and rules: docs/i18n.md.
+# Every key in this file starts with "cleanup.".
+_version: 2
+
+# Cleanup targets (name and description of each category; src-tauri/src/cleanup/mod.rs).
+cleanup.targets.temp.name:
+  en: Temporary files
+  pt-BR: Arquivos temporários
+cleanup.targets.temp.description:
+  en: "Deletes user and Windows temporary files older than one day. Files in use are skipped."
+  pt-BR: "Apaga arquivos temporários do usuário e do Windows com mais de um dia. Arquivos em uso ficam de fora."
+cleanup.targets.prefetch.name:
+  en: Prefetch files
+  pt-BR: Arquivos Prefetch
+cleanup.targets.prefetch.description:
+  en: "Some programs may open more slowly at first. This also clears some of the usage history shown in Apps."
+  pt-BR: "Alguns programas podem abrir mais devagar no início. Também apaga parte do histórico de uso mostrado em Apps."
+cleanup.targets.recycle.name:
+  en: Empty the Recycle Bin
+  pt-BR: Esvaziar a Lixeira
+cleanup.targets.recycle.description:
+  en: "Permanently deletes Recycle Bin items from all drives."
+  pt-BR: "Apaga permanentemente os itens da Lixeira de todas as unidades."
+cleanup.targets.freeboostBackups.name:
+  en: FreeBoost backups
+  pt-BR: Backups do FreeBoost
+cleanup.targets.freeboostBackups.description:
+  en: "Copies FreeBoost made before changes. Copies still in use are kept. They go to the Recycle Bin."
+  pt-BR: "Cópias que o FreeBoost fez antes de mudar algo. As que estão em uso ficam. Vão para a Lixeira."
+cleanup.targets.wuCache.name:
+  en: Windows Update cache
+  pt-BR: Cache do Windows Update
+cleanup.targets.wuCache.description:
+  en: 'Deletes updates already downloaded to C:\Windows\SoftwareDistribution\Download. Files in use by Windows Update are skipped, and nothing is deleted while an update is waiting for a restart.'
+  pt-BR: 'Apaga atualizações já baixadas em C:\Windows\SoftwareDistribution\Download. Arquivos em uso pelo Windows Update são pulados; nada é apagado enquanto houver atualização esperando reinício.'
+cleanup.targets.thumbnails.name:
+  en: Thumbnail cache
+  pt-BR: Cache de miniaturas
+cleanup.targets.thumbnails.description:
+  en: "Windows recreates thumbnails and icons as needed."
+  pt-BR: "O Windows recria miniaturas e ícones conforme precisar."
+cleanup.targets.shaderCache.name:
+  en: DirectX, NVIDIA and AMD shader cache
+  pt-BR: Cache de shaders do DirectX, NVIDIA e AMD
+cleanup.targets.shaderCache.description:
+  en: "Games rebuild these caches, so the first match may stutter. Skipped while a game is open."
+  pt-BR: "Os jogos recriam esses caches, então a primeira partida pode ter travadas. A limpeza não é feita com um jogo aberto."
+cleanup.targets.crashDumps.name:
+  en: Memory dumps
+  pt-BR: Despejos de memória
+cleanup.targets.crashDumps.description:
+  en: "Files used to diagnose blue screens and crashes."
+  pt-BR: "Arquivos que ajudam a investigar telas azuis e travamentos."
+cleanup.targets.wer.name:
+  en: Windows error reports
+  pt-BR: Relatórios de erro do Windows
+cleanup.targets.wer.description:
+  en: "Includes saved reports and reports waiting to be sent."
+  pt-BR: "Inclui relatórios salvos e pendentes de envio."
+cleanup.targets.deliveryOptimization.name:
+  en: Delivery Optimization cache
+  pt-BR: Cache de Otimização de Entrega
+cleanup.targets.deliveryOptimization.description:
+  en: "Files from updates shared between PCs. Requires administrator access."
+  pt-BR: "Arquivos de atualizações compartilhadas entre PCs. Requer administrador."
+cleanup.targets.oldLogs.name:
+  en: Old Windows logs
+  pt-BR: Logs antigos do Windows
+cleanup.targets.oldLogs.description:
+  en: "Windows servicing logs older than 7 days."
+  pt-BR: "Registros de manutenção do Windows com mais de 7 dias."
+
+# Errors and report messages.
+cleanup.shaderGameOpen:
+  en: "Shader cache cleanup stopped because %{game} is open. Close the game and try again."
+  pt-BR: "A limpeza do cache de shaders parou porque %{game} está aberto. Feche o jogo e tente de novo."
+cleanup.shaderGameUnknown:
+  en: "Skipped the remaining shader cache cleanup because FreeBoost couldn't check whether a game is open."
+  pt-BR: "O restante da limpeza do cache de shaders foi pulado porque o FreeBoost não conseguiu verificar se há um jogo aberto."
+cleanup.unknownTarget:
+  en: "Unknown category: %{id}"
+  pt-BR: "Categoria desconhecida: %{id}"
+cleanup.scanFailed:
+  en: "Scan failed: %{error}"
+  pt-BR: "Falha na análise: %{error}"
+cleanup.runFailed:
+  en: "Cleanup failed: %{error}"
+  pt-BR: "Falha na limpeza: %{error}"
+cleanup.recycleBinFailed:
+  en: "Recycle Bin: %{error}"
+  pt-BR: "Lixeira: %{error}"
+
+# Reasons a file is refused at deletion time (src-tauri/src/cleanup/fsutil.rs).
+cleanup.file.protected:
+  en: protected path (anti-cheat)
+  pt-BR: caminho protegido (anti-cheat)
+cleanup.file.notRegular:
+  en: not a regular file
+  pt-BR: não é um arquivo comum
+cleanup.file.pathChanged:
+  en: the path changed since the scan (junction or link in a parent folder)
+  pt-BR: o caminho mudou desde a varredura (junção ou link numa pasta acima)
+
+# Cleanup > RAM (src-tauri/src/memory/).
+cleanup.memory.listFailed:
+  en: "Couldn't list the open apps."
+  pt-BR: "Não foi possível listar os apps abertos."
+cleanup.memory.usageFailed:
+  en: "Couldn't measure the memory."
+  pt-BR: "Não foi possível medir a memória."
+cleanup.memory.unknownApp:
+  en: "That app is no longer on the list. Check again."
+  pt-BR: "Esse app não está mais na lista. Verifique de novo."
+cleanup.memory.confirmRequired:
+  en: "Force closing needs your confirmation."
+  pt-BR: "Forçar o fechamento precisa da sua confirmação."
+cleanup.memory.noWindow:
+  en: "That app has no window: it can only be forced to close."
+  pt-BR: "Esse app não tem janela: só dá para forçar o fechamento."
+cleanup.memory.askFirst:
+  en: "Ask the app to close first."
+  pt-BR: "Primeiro peça para o app fechar."
+cleanup.memory.failed:
+  en: "Memory task failed: %{error}"
+  pt-BR: "Falha na tarefa de memória: %{error}"

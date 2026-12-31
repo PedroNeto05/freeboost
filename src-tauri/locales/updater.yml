@@ -1,0 +1,10 @@
+# Backend texts of updater-related backend messages (the update itself is done by tauri-plugin-updater in the frontend). Format and rules: docs/i18n.md.
+# Every key in this file starts with "updater.".
+#
+# rust-i18n refuses to compile a `_version: 2` file without keys, so this one starts with a placeholder:
+# delete `updater._placeholder` as soon as you add the first real key.
+_version: 2
+
+updater._placeholder:
+  en: Placeholder
+  pt-BR: Espaço reservado

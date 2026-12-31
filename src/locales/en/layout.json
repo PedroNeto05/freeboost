@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "groups": {
+      "overview": "Overview",
+      "optimize": "Optimize",
+      "system": "System"
+    },
+    "dashboard": "Dashboard",
+    "profiles": "Profiles",
+    "optimizations": "Optimizations",
+    "cleanup": "Cleanup",
+    "deepscan": "Deep Scan",
+    "games": "Games",
+    "cs2": "Counter-Strike 2",
+    "hardware": "Hardware & BIOS",
+    "apps": "Apps",
+    "repair": "Windows repairs",
+    "restore": "Restore",
+    "settings": "Settings"
+  },
+  "operationProgress": {
+    "title": "Running tools",
+    "openTool": "{{name}} ({{value}}). Open tool",
+    "indeterminate": "In progress"
+  },
+  "sidebar": {
+    "collapse": "Collapse menu",
+    "expand": "Expand menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "menuDescription": "Go to another screen of the app.",
+    "language": "Language"
+  },
+  "titleBar": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
+  },
+  "admin": {
+    "title": "Administrator access needed",
+    "detail": "Some tweaks require this permission.",
+    "relaunch": "Restart as administrator",
+    "relaunchFailed": "Couldn't restart as administrator"
+  },
+  "vanguard": {
+    "notice": "Riot Vanguard is open. It may block some Windows repairs.",
+    "dismiss": "Dismiss notice"
+  },
+  "antiCheatGate": {
+    "title": "Close {{names}} to use FreeBoost",
+    "bothNames": "{{first}} and {{second}}",
+    "description": "Close the app and its anti-cheat completely, including the icon near the clock.",
+    "checkAgain": "Check again",
+    "stillOpen": "Still open: {{names}}.",
+    "checkFailed": "Couldn't check right now. Try again."
+  },
+  "update": {
+    "menuItem": "Update",
+    "menuTooltip": "Update to version {{version}}",
+    "blockedByBench": "Finish the CS2 benchmark before updating",
+    "blockedByRepair": "Wait for the Windows repair tool to finish before updating",
+    "dialog": {
+      "title": "Update available",
+      "description": "Installed version {{current}} → <version>{{version}}</version>",
+      "whatsNew": "What's new",
+      "downloading": "Downloading…",
+      "downloadingProgress": "Downloading… {{progress}}%",
+      "installing": "Installing… FreeBoost will restart.",
+      "failed": "Couldn't update: {{error}}",
+      "adminHint": "Windows may ask for administrator permission to install.",
+      "updateNow": "Update now"
+    }
+  }
+}

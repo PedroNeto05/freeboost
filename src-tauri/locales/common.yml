@@ -1,0 +1,35 @@
+# Backend texts shared by every area (generic errors). Format and rules: docs/i18n.md.
+# rust-i18n "_version: 2": one key per entry, with the text in each language side by side.
+# Every key in this file starts with "common.".
+_version: 2
+
+common.errors.internal:
+  en: "Internal error: %{error}"
+  pt-BR: "Falha interna: %{error}"
+common.errors.io:
+  en: "I/O error: %{error}"
+  pt-BR: "Erro de E/S: %{error}"
+common.errors.needsAdmin:
+  en: This action requires administrator privileges
+  pt-BR: Esta ação requer privilégios de administrador
+common.errors.antiCheatProtected:
+  en: "Blocked by the anti-cheat protection: %{detail}"
+  pt-BR: "Bloqueado pela proteção anti-cheat: %{detail}"
+common.errors.notFound:
+  en: "Not found: %{what}"
+  pt-BR: "Não encontrado: %{what}"
+common.errors.cancelled:
+  en: Operation cancelled
+  pt-BR: Operação cancelada
+common.errors.unsupportedLocale:
+  en: "Unsupported language: %{locale}"
+  pt-BR: "Idioma não suportado: %{locale}"
+common.errors.commandFailed:
+  en: "%{program} failed: %{detail}"
+  pt-BR: "%{program} falhou: %{detail}"
+common.errors.invalidJson:
+  en: "Invalid JSON: %{error}"
+  pt-BR: "JSON inválido: %{error}"
+common.errors.unsupportedRegValue:
+  en: "The value %{path} uses a format FreeBoost can't save (%{kind}); nothing was changed."
+  pt-BR: "O valor %{path} existe num formato que o FreeBoost não sabe guardar (%{kind}); nada foi alterado."

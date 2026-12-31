@@ -1,0 +1,107 @@
+{
+  "title": "Restauração",
+  "revert": {
+    "sectionTitle": "Desfazer otimizações",
+    "title": "Reverter todas as otimizações",
+    "description": "Inclui os ajustes do driver AMD.",
+    "button": "Reverter tudo",
+    "reverting": "Revertendo…",
+    "revertingLabel": "Revertendo",
+    "dialog": {
+      "title": "Reverter as otimizações do FreeBoost?",
+      "description": "Restaura os valores anteriores do Windows e do driver AMD e preserva suas alterações posteriores. Alguns ajustes podem exigir reinício."
+    },
+    "toast": {
+      "failedAll": "Não foi possível reverter tudo",
+      "pendingStep": "Ação necessária para concluir",
+      "nothing": "Nada para reverter",
+      "done": "Otimizações revertidas",
+      "failed": "Não foi possível reverter"
+    }
+  },
+  "points": {
+    "title": "Pontos de restauração do Windows",
+    "openUiFailed": "Não foi possível abrir a Restauração do Sistema",
+    "relaunchFailed": "Não foi possível reiniciar como administrador",
+    "needsAdmin": {
+      "title": "Acesso de administrador necessário",
+      "description": "Só administradores podem ver os pontos de restauração.",
+      "relaunch": "Reiniciar como administrador"
+    },
+    "empty": {
+      "title": "Nenhum ponto de restauração ainda",
+      "description": "Crie um antes de fazer mudanças no Windows."
+    },
+    "goBack": {
+      "title": "Voltar para um ponto",
+      "button": "Abrir Restauração do Sistema"
+    }
+  },
+  "create": {
+    "trigger": "Criar ponto",
+    "title": "Criar ponto de restauração",
+    "description": "O Windows pode levar alguns minutos para salvar o estado do sistema.",
+    "label": "Descrição",
+    "defaultDescription": "Ponto manual",
+    "created": "Ponto de restauração criado",
+    "failed": "Não foi possível criar o ponto",
+    "creatingLabel": "Criando",
+    "creating": "Criando…",
+    "submit": "Criar",
+    "tryAgainHint": "Depois de ligar a proteção, tente de novo."
+  },
+  "protection": {
+    "open": "Abrir Proteção do Sistema",
+    "openFailed": "Não foi possível abrir a Proteção do Sistema",
+    "offTitle": "Não foi possível criar o ponto de restauração",
+    "offHint": "Sem ponto, use Restauração › Reverter tudo para desfazer os ajustes."
+  },
+  "backups": {
+    "openFolder": "Abrir pasta",
+    "openFolderFailed": "Não foi possível abrir a pasta",
+    "restore": "Restaurar",
+    "restoreFile": "Restaurar {{name}}",
+    "restoringLabel": "Restaurando",
+    "restored": "Backup restaurado",
+    "restoreFailed": "Não foi possível restaurar",
+    "registry": {
+      "title": "Backups do registro",
+      "description": "Cópias do Deep Scan e da desinstalação completa."
+    },
+    "empty": {
+      "title": "Nenhum backup ainda"
+    },
+    "confirm": {
+      "title": "Restaurar este backup?",
+      "description": "Os valores do registro salvos em <file>{{name}}</file> serão reaplicados. Algumas mudanças só valem depois de reiniciar o PC."
+    },
+    "delete": {
+      "label": "Apagar {{name}}",
+      "tooltip": "Apagar",
+      "all": "Apagar todos",
+      "action": "Apagar",
+      "oneTitle": "Apagar este backup?",
+      "oneDescription": "<file>{{name}}</file>Este arquivo vai para a Lixeira. Depois disso o FreeBoost não consegue restaurar essa cópia.",
+      "allTitle_one": "Apagar {{count, number}} backup?",
+      "allTitle_many": "Apagar {{count, number}} backups?",
+      "allTitle_other": "Apagar {{count, number}} backups?",
+      "allDescription": "{{size}} vão para a Lixeira. Depois disso o FreeBoost não consegue restaurar essas cópias.",
+      "done_one": "{{count, number}} backup foi para a Lixeira",
+      "done_many": "{{count, number}} backups foram para a Lixeira",
+      "done_other": "{{count, number}} backups foram para a Lixeira",
+      "failed": "Não foi possível apagar"
+    },
+    "game": {
+      "pending": "Em uso por uma operação pendente",
+      "unknown": "O FreeBoost não conseguiu ler quais cópias do CS2 estão em uso, então elas não podem ser apagadas.",
+      "title": "Backups dos arquivos do CS2",
+      "description": "Para restaurar o vídeo, use Counter-Strike 2 › Vídeo › Reverter vídeo do CS2.",
+      "usedByRevert": "Original do “Reverter vídeo”",
+      "kind": {
+        "cs2Video": "Vídeo do CS2",
+        "cs2FpsMax": "fps_max do CS2",
+        "cs2Autoexec": "autoexec.cfg do CS2"
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Cleanup",
+  "lastCleaned": "Last cleanup: {{date}}.",
+  "neverCleaned": "No cleanups yet.",
+  "rescan": "Rescan",
+  "tabs": {
+    "files": "Files",
+    "memory": "RAM"
+  },
+  "memory": {
+    "check": "Check",
+    "usage": {
+      "used": "Used",
+      "total": "Total",
+      "free": "Free"
+    },
+    "apps": {
+      "title": "Open apps",
+      "infoLabel": "About open apps",
+      "hint": "Closing apps can free up RAM when it's nearly full.",
+      "empty": "No apps to close",
+      "processes_one": "{{count, number}} process",
+      "processes_other": "{{count, number}} processes",
+      "noWindow": "No window: can only be forced",
+      "background": "Went to the background",
+      "stillOpen": "Still open",
+      "force": "Force close"
+    },
+    "footer": {
+      "none": "No apps selected",
+      "selected_one": "About <strong>{{size}}</strong> in {{count, number}} selected app",
+      "selected_other": "About <strong>{{size}}</strong> in {{count, number}} selected apps",
+      "close": "Close selected",
+      "closing": "Closing…"
+    },
+    "confirm": {
+      "title": "Force close {{name}}?",
+      "description": "Anything you haven't saved in it will be lost."
+    },
+    "report": {
+      "gained": "Free RAM went from {{before}} to {{after}} (+{{size}}).",
+      "noGain": "Free RAM didn't go up: {{before}} before, {{after}} now.",
+      "failed": "Couldn't close"
+    },
+    "cache": {
+      "title": "Cached memory",
+      "infoLabel": "About cached memory",
+      "description": "Windows frees this cache when it needs memory.",
+      "needsAdmin": "Requires administrator.",
+      "action": "Empty Windows cache",
+      "emptying": "Emptying",
+      "failed": "Couldn't empty the cache"
+    }
+  },
+  "empty": { "title": "Nothing to clean" },
+  "targets": {
+    "title": "What to clean"
+  },
+  "row": {
+    "noRestore": "No restore after",
+    "irreversible": "Can't be recovered",
+    "empty": "Empty",
+    "files_one": "{{count, number}} file",
+    "files_other": "{{count, number}} files"
+  },
+  "footer": {
+    "selected_one": "<strong>{{size}}</strong> in {{count, number}} selected item",
+    "selected_other": "<strong>{{size}}</strong> in {{count, number}} selected items",
+    "clean": "Clean selected",
+    "cleaning": "Cleaning…",
+    "cleaningLabel": "Cleaning"
+  },
+  "confirm": {
+    "backupsTitle": "Delete FreeBoost backups?",
+    "backups": "FreeBoost backups go to the Recycle Bin. After that FreeBoost can't restore these copies.",
+    "backupsAction": "Delete backups",
+    "title": "Delete items that can't be recovered?",
+    "description": "Selected: {{items}}. These will be permanently deleted.",
+    "action": "Delete anyway"
+  },
+  "report": {
+    "recycled": "{{size}} moved to the Recycle Bin",
+    "freed": "{{size}} freed",
+    "deleted_one": "{{count, number}} file removed",
+    "deleted_other": "{{count, number}} files removed",
+    "skipped_one": "{{count, number}} file skipped (in use or permission denied)",
+    "skipped_other": "{{count, number}} files skipped (in use or permission denied)",
+    "failed": "Cleanup failed"
+  },
+  "queryStates": {
+    "loadFailed": "Couldn't load"
+  }
+}

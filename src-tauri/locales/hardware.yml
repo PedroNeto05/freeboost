@@ -1,0 +1,1142 @@
+# Backend texts of src-tauri/src/hardware/ (Hardware & BIOS checks). Format and rules: docs/i18n.md.
+# Every key in this file starts with "hardware.".
+#
+# BIOS menu paths per board brand use 4 keys `<prefix>.asus/.msi/.gigabyte/.asrock` (see `tr_paths` in checks.rs).
+# Menu names stay in English in both languages (that's how the BIOS shows them).
+_version: 2
+
+hardware.diagnostic.busy:
+  en: "A diagnostic is already running or FreeBoost is closing."
+  pt-BR: "Já há um diagnóstico em andamento ou o FreeBoost está fechando."
+hardware.diagnostic.failed:
+  en: "Couldn't complete the diagnostic."
+  pt-BR: "Não foi possível concluir o diagnóstico."
+
+# Shared values
+hardware.value.enabled:
+  en: "Enabled"
+  pt-BR: "Ativado"
+hardware.value.enabledFem:
+  en: "Enabled"
+  pt-BR: "Ativada"
+hardware.value.disabled:
+  en: "Disabled"
+  pt-BR: "Desativado"
+hardware.value.disabledFem:
+  en: "Disabled"
+  pt-BR: "Desativada"
+hardware.value.legacyUnavailable:
+  en: "Unavailable (Legacy/CSM boot)"
+  pt-BR: "Indisponível (boot Legacy/CSM)"
+hardware.value.notApplicable:
+  en: "Not applicable"
+  pt-BR: "Não se aplica"
+hardware.cantReadState:
+  en: "%{why} We couldn't read the current state."
+  pt-BR: "%{why} Não conseguimos ler o estado atual."
+
+# Ages ("7 months ago")
+hardware.age.thisMonth:
+  en: "this month"
+  pt-BR: "este mês"
+hardware.age.ago:
+  en: "%{span} ago"
+  pt-BR: "há %{span}"
+hardware.age.months_one:
+  en: "%{count} month"
+  pt-BR: "%{count} mês"
+hardware.age.months_other:
+  en: "%{count} months"
+  pt-BR: "%{count} meses"
+hardware.age.years_one:
+  en: "%{count} year"
+  pt-BR: "%{count} ano"
+hardware.age.years_other:
+  en: "%{count} years"
+  pt-BR: "%{count} anos"
+hardware.age.yearsAndMonths:
+  en: "%{years} and %{months}"
+  pt-BR: "%{years} e %{months}"
+
+# Entering/leaving the BIOS
+hardware.bios.enter:
+  en: "Enter the BIOS: restart the PC and repeatedly press %{key} as soon as it powers on. Alternatively: Settings > System > Recovery > Advanced startup > Restart now > Troubleshoot > Advanced options > UEFI Firmware Settings."
+  pt-BR: "Entre na BIOS: reinicie o PC e aperte %{key} repetidamente logo ao ligar. Alternativa: Configurações > Sistema > Recuperação > Inicialização avançada > Reiniciar agora > Solução de problemas > Opções avançadas > Configurações de Firmware UEFI."
+hardware.bios.enterKeyLaptop:
+  en: "F2 (or F10/Esc/Del, depending on the brand)"
+  pt-BR: "F2 (ou F10/Esc/Del, conforme a marca)"
+hardware.bios.enterKeyDesktop:
+  en: "Del (or F2)"
+  pt-BR: "Del (ou F2)"
+hardware.bios.enterAdvanced:
+  en: "If it opens in simplified mode (%{mode}), press %{key} for advanced mode."
+  pt-BR: "Se abrir no modo simplificado (%{mode}), aperte %{key} para o modo avançado."
+hardware.bios.saveExit:
+  en: "Save and exit (F10 > Save & Exit) and confirm. The PC restarts with the new settings."
+  pt-BR: "Salve e saia (F10 > Save & Exit / Salvar e sair) e confirme. O PC reinicia com a nova configuração."
+hardware.bios.yourBoard:
+  en: "On your board (%{vendor}): %{path}"
+  pt-BR: "Na sua placa (%{vendor}): %{path}"
+
+# Memory: XMP/EXPO
+hardware.xmp.title:
+  en: "XMP/EXPO memory profile"
+  pt-BR: "Perfil XMP/EXPO da memória RAM"
+hardware.xmp.paths.asus:
+  en: "Ai Tweaker > Ai Overclock Tuner > XMP I (or D.O.C.P. / EXPO I on AMD boards)"
+  pt-BR: "Ai Tweaker > Ai Overclock Tuner > XMP I (ou D.O.C.P. / EXPO I em placas AMD)"
+hardware.xmp.paths.msi:
+  en: "at the top of EZ Mode, click XMP / A-XMP / EXPO and choose Profile 1 (or OC > Extreme Memory Profile)"
+  pt-BR: "no topo do EZ Mode, clique em XMP / A-XMP / EXPO e escolha o Perfil 1 (ou OC > Extreme Memory Profile)"
+hardware.xmp.paths.gigabyte:
+  en: "Tweaker > Extreme Memory Profile (X.M.P.) > Profile1 (on AMD DDR5 boards it may show up as EXPO)"
+  pt-BR: "Tweaker > Extreme Memory Profile (X.M.P.) > Profile1 (em placas AMD DDR5 pode aparecer como EXPO)"
+hardware.xmp.paths.asrock:
+  en: "OC Tweaker > DRAM Configuration > Load XMP Setting (or Load EXPO Setting) > Profile 1"
+  pt-BR: "OC Tweaker > DRAM Configuration > Load XMP Setting (ou Load EXPO Setting) > Profile 1"
+hardware.xmp.manualTaskManager:
+  en: 'Open Task Manager (Ctrl + Shift + Esc) > Performance > Memory and check the "Speed" field.'
+  pt-BR: 'Abra o Gerenciador de Tarefas (Ctrl + Shift + Esc) > Desempenho > Memória e veja o campo "Velocidade".'
+hardware.xmp.manualCompare:
+  en: "Compare it with the speed on the stick's label (e.g. 3200 MT/s) or look up the kit model on the manufacturer's website."
+  pt-BR: "Compare com a velocidade da etiqueta do pente (ex.: 3200 MT/s) ou pesquise o modelo do kit no site do fabricante."
+hardware.xmp.manualEnable:
+  en: "If the current speed is lower, enable the XMP/EXPO profile in the BIOS (see the steps below)."
+  pt-BR: "Se a velocidade atual for menor, ative o perfil XMP/EXPO na BIOS (veja os passos abaixo)."
+hardware.xmp.unreadableSummary:
+  en: "Couldn't read the RAM information. Check manually that it's running at the kit's speed."
+  pt-BR: "Não foi possível ler as informações da memória RAM. Confira manualmente se ela está na velocidade do kit."
+hardware.xmp.noSpeedSummary:
+  en: "Windows didn't report the current memory speed. Check manually that it's running at the kit's speed."
+  pt-BR: "O Windows não informou a velocidade atual da memória. Confira manualmente se ela está na velocidade do kit."
+hardware.xmp.otherBrands:
+  en: 'On other brands, look for "XMP", "EXPO", "DOCP" or "Memory Profile" in the overclocking/advanced menus.'
+  pt-BR: 'Em outras marcas, procure por "XMP", "EXPO", "DOCP" ou "Memory Profile" nos menus de overclock/avançado.'
+hardware.xmp.selectProfileSpeed:
+  en: "Select profile 1 (the one showing %{speed} MT/s)."
+  pt-BR: "Selecione o perfil 1 (o que mostra %{speed} MT/s)."
+hardware.xmp.selectProfile:
+  en: "Select profile 1."
+  pt-BR: "Selecione o perfil 1."
+hardware.xmp.verifySpeed:
+  en: 'Check: Task Manager > Performance > Memory > "Speed" should show %{speed} MT/s.'
+  pt-BR: 'Confira: Gerenciador de Tarefas > Desempenho > Memória > "Velocidade" deve mostrar %{speed} MT/s.'
+hardware.xmp.verifyKit:
+  en: 'Check: Task Manager > Performance > Memory > "Speed" should show the kit''s speed.'
+  pt-BR: 'Confira: Gerenciador de Tarefas > Desempenho > Memória > "Velocidade" deve mostrar a velocidade do kit.'
+hardware.xmp.intelLocked:
+  en: "Note: Intel boards with H/B chipsets older than the 500 series (e.g. H310, B365, H410, B460) lock memory at 2666/2933 MT/s — you can't go any higher on them."
+  pt-BR: "Observação: placas Intel com chipset H/B anteriores à série 500 (ex.: H310, B365, H410, B460) travam a memória em 2666/2933 MT/s — nelas não é possível subir mais."
+hardware.xmp.warning:
+  en: "Rarely, XMP/EXPO makes the PC unstable (blue screens, freezes or not booting). After enabling it, test the memory with TestMem5, MemTest86 or OCCT for at least 30 minutes. If you get errors, use a slightly slower profile or update the BIOS. If the PC won't boot, it goes back to defaults on its own after a few attempts (or clear the CMOS)."
+  pt-BR: "Raramente o XMP/EXPO deixa o PC instável (tela azul, travamentos ou não liga). Depois de ativar, teste a memória com TestMem5, MemTest86 ou OCCT por pelo menos 30 minutos. Se der erro, use um perfil um pouco mais lento ou atualize a BIOS. Se o PC não ligar, ele volta sozinho ao padrão após algumas tentativas (ou limpe o CMOS)."
+hardware.xmp.warningLaptop:
+  en: "On laptops, most BIOSes don't offer XMP — in that case the speed is set by the manufacturer."
+  pt-BR: "Em notebooks, a maioria das BIOS não oferece XMP — nesse caso a velocidade é definida pelo fabricante."
+hardware.xmp.improveSummary:
+  en: "Memory is running below the kit's speed. The %{profile} profile lets it run at the rated speed."
+  pt-BR: "A memória está rodando abaixo da velocidade do kit. O perfil %{profile} permite usar a velocidade indicada."
+hardware.xmp.findKitSpeed:
+  en: "Find out your kit's speed: check the label on the stick or look up the code%{code} on Google or the manufacturer's website."
+  pt-BR: "Descubra a velocidade do seu kit: olhe a etiqueta do pente ou pesquise o código%{code} no Google / site do fabricante."
+hardware.xmp.ifFaster:
+  en: "If the kit is faster than %{configured} MT/s (e.g. 3200 or 3600 MT/s), enable the XMP/EXPO profile:"
+  pt-BR: "Se o kit for mais rápido que %{configured} MT/s (ex.: 3200 ou 3600 MT/s), ative o perfil XMP/EXPO:"
+hardware.xmp.labelSpeed:
+  en: "Speed on the kit's label"
+  pt-BR: "Velocidade da etiqueta do kit"
+hardware.xmp.defaultSummary:
+  en: "Memory is at %{configured} MT/s, the default speed (no XMP). We couldn't tell from the stick's code whether your kit is faster — check the label."
+  pt-BR: "A memória está a %{configured} MT/s, a velocidade padrão (sem XMP). Não conseguimos identificar pelo código do pente se o seu kit é mais rápido — confira a etiqueta."
+hardware.xmp.okRatedSummary:
+  en: "Memory is already running at the kit's rated speed (%{configured} MT/s). The XMP/EXPO profile is on or isn't needed."
+  pt-BR: "A memória já roda na velocidade nominal do kit (%{configured} MT/s). O perfil XMP/EXPO está ativo ou não é necessário."
+hardware.xmp.okSameSummary:
+  en: "Memory is running at %{configured} MT/s, the same speed the sticks themselves report."
+  pt-BR: "A memória roda a %{configured} MT/s, a mesma velocidade informada pelos próprios pentes."
+
+# Memory: dual channel
+hardware.dualChannel.title:
+  en: "Dual-channel memory"
+  pt-BR: "Memória em dual channel"
+hardware.dualChannel.slots:
+  en: "%{used} of %{total} slots in use"
+  pt-BR: "%{used} de %{total} slots ocupados"
+hardware.dualChannel.verify:
+  en: 'Check in CPU-Z (Memory tab): the "Channel #" field should show "Dual" (or "2 x 64-bit" on DDR5).'
+  pt-BR: 'Confira no CPU-Z (aba Memory): o campo "Channel #" deve mostrar "Dual" (ou "2 x 64-bit" em DDR5).'
+hardware.dualChannel.emptySummary:
+  en: "Couldn't read how many memory sticks are installed."
+  pt-BR: "Não foi possível ler quantos pentes de memória estão instalados."
+hardware.dualChannel.slotsUsed:
+  en: 'Open Task Manager > Performance > Memory and check "Slots used" (e.g. 2 of 4).'
+  pt-BR: 'Abra o Gerenciador de Tarefas > Desempenho > Memória e veja "Slots usados" (ex.: 2 de 4).'
+hardware.dualChannel.speedOrFaster:
+  en: "%{speed} MT/s or faster"
+  pt-BR: "%{speed} MT/s ou mais"
+hardware.dualChannel.buySecond:
+  en: "Buy a second stick matching the current one: %{gb} GB, same speed%{speed} and, ideally, the same model%{part}."
+  pt-BR: "Compre um segundo pente igual ao atual: %{gb} GB, mesma velocidade%{speed} e, de preferência, o mesmo modelo%{part}."
+hardware.dualChannel.install:
+  en: "Turn off the PC, unplug it and install the stick in the dual-channel slots shown in the board's manual — usually the 2nd and 4th slots from the processor (A2 and B2)."
+  pt-BR: "Desligue o PC, tire da tomada e instale o pente nos slots de dual channel indicados no manual da placa — geralmente o 2º e o 4º slot a partir do processador (A2 e B2)."
+hardware.dualChannel.xmpStillOn:
+  en: "Turn on the PC and, if you were using XMP/EXPO, check that it's still enabled in the BIOS."
+  pt-BR: "Ligue o PC e, se usava XMP/EXPO, confira se continua ativo na BIOS."
+hardware.dualChannel.laptopSlot:
+  en: "On laptops, check the manual for a free slot — some have soldered memory + 1 slot."
+  pt-BR: "Em notebooks, confira no manual se há um slot livre — alguns têm memória soldada + 1 slot."
+hardware.dualChannel.singleCurrent:
+  en: "1 × %{gb} GB stick · single channel"
+  pt-BR: "1 pente de %{gb} GB · single channel"
+hardware.dualChannel.singleRecommended:
+  en: "2 × %{gb} GB sticks · dual channel"
+  pt-BR: "2 pentes de %{gb} GB · dual channel"
+hardware.dualChannel.singleSummary:
+  en: "One stick uses a single memory channel%{slots}. A second channel may help in games, especially with integrated graphics."
+  pt-BR: "Um pente usa só um canal de memória%{slots}. Um segundo canal pode ajudar em jogos, especialmente com vídeo integrado."
+hardware.dualChannel.sameCurrent:
+  en: "%{count} sticks on channel %{channel}"
+  pt-BR: "%{count} pentes no canal %{channel}"
+hardware.dualChannel.sameRecommended:
+  en: "Sticks on different channels (A2 + B2)"
+  pt-BR: "Pentes em canais diferentes (A2 + B2)"
+hardware.dualChannel.sameSummary:
+  en: "All %{count} sticks are on the same memory channel (%{locations}), so they run in single channel and you lose half the bandwidth."
+  pt-BR: "Os %{count} pentes estão no mesmo canal de memória (%{locations}), então rodam em single channel e você perde metade da largura de banda."
+hardware.dualChannel.powerOff:
+  en: "Turn off the PC and unplug it."
+  pt-BR: "Desligue o PC e tire da tomada."
+hardware.dualChannel.move:
+  en: "Move the sticks to the dual-channel slots shown in the motherboard manual — usually A2 and B2 (2nd and 4th slots from the processor)."
+  pt-BR: "Mova os pentes para os slots de dual channel indicados no manual da placa-mãe — geralmente A2 e B2 (2º e 4º slots a partir do processador)."
+hardware.dualChannel.firstBoot:
+  en: "Turn on the PC (the first boot may take a bit longer while the memory trains)."
+  pt-BR: "Ligue o PC (a primeira inicialização pode demorar um pouco mais enquanto a memória é treinada)."
+hardware.dualChannel.multiCurrent:
+  en: "%{count} sticks · %{mode}"
+  pt-BR: "%{count} pentes · %{mode}"
+hardware.dualChannel.multiSummary:
+  en: "The sticks are on different channels (%{channels}), using the memory's full bandwidth%{slots}."
+  pt-BR: "Os pentes estão em canais diferentes (%{channels}), aproveitando toda a largura de banda da memória%{slots}."
+hardware.dualChannel.unknownCurrent:
+  en: "%{count} sticks"
+  pt-BR: "%{count} pentes"
+hardware.dualChannel.unknownSummary:
+  en: "You have %{count} sticks, but the slot names don't let us confirm whether they're in dual channel."
+  pt-BR: "Você tem %{count} pentes, mas os nomes dos slots não deixam confirmar se estão em dual channel."
+hardware.dualChannel.unknownMove:
+  en: 'If it shows "Single", move the sticks to the slots shown in the manual (usually A2 and B2).'
+  pt-BR: 'Se aparecer "Single", mova os pentes para os slots indicados no manual (geralmente A2 e B2).'
+
+# Graphics card: Resizable BAR
+hardware.rebar.paths.asus:
+  en: "Advanced > PCI Subsystem Settings > Above 4G Decoding = Enabled and Re-Size BAR Support = Enabled (or Auto)"
+  pt-BR: "Advanced > PCI Subsystem Settings > Above 4G Decoding = Enabled e Re-Size BAR Support = Enabled (ou Auto)"
+hardware.rebar.paths.msi:
+  en: "Settings > Advanced > PCI Subsystem Settings > Above 4G memory/Crypto Currency mining = Enabled and Re-Size BAR Support = Enabled"
+  pt-BR: "Settings > Advanced > PCI Subsystem Settings > Above 4G memory/Crypto Currency mining = Enabled e Re-Size BAR Support = Enabled"
+hardware.rebar.paths.gigabyte:
+  en: "Settings > IO Ports > Above 4G Decoding = Enabled and Re-Size BAR Support = Auto"
+  pt-BR: "Settings > IO Ports > Above 4G Decoding = Enabled e Re-Size BAR Support = Auto"
+hardware.rebar.paths.asrock:
+  en: "Advanced > Chipset Configuration > Above 4G Decoding = Enabled and Re-Size BAR Support = Enabled"
+  pt-BR: "Advanced > Chipset Configuration > Above 4G Decoding = Enabled e Re-Size BAR Support = Enabled"
+hardware.rebar.what:
+  en: "Resizable BAR (Smart Access Memory on AMD) lets the CPU access all graphics memory at once"
+  pt-BR: "O Resizable BAR (Smart Access Memory na AMD) permite ao processador acessar toda a memória da placa de vídeo de uma vez"
+hardware.rebar.needsUefi:
+  en: 'Resizable BAR requires UEFI boot: disable CSM (only if the "UEFI boot mode" item is OK, otherwise Windows won''t start).'
+  pt-BR: 'O Resizable BAR exige boot UEFI: desative o CSM (só se o item "Modo de boot UEFI" estiver OK, senão o Windows não inicia).'
+hardware.rebar.verify:
+  en: 'Check: NVIDIA Control Panel > System Information > "Resizable BAR: Yes", or AMD Software: Adrenalin > Performance > Tuning > "Smart Access Memory: Enabled".'
+  pt-BR: 'Confira: Painel de Controle NVIDIA > Informações do sistema > "Resizable BAR: Sim", ou AMD Software: Adrenalin > Desempenho > Ajuste > "Smart Access Memory: Ativado".'
+hardware.rebar.noGpuSummary:
+  en: "%{what}. Couldn't identify your graphics card — check manually."
+  pt-BR: "%{what}. Não foi possível identificar sua placa de vídeo — confira manualmente."
+hardware.rebar.integratedSummary:
+  en: "We didn't find a dedicated graphics card (integrated graphics only). Resizable BAR only makes a difference on dedicated cards."
+  pt-BR: "Não encontramos placa de vídeo dedicada (só vídeo integrado). O Resizable BAR só faz diferença em placas dedicadas."
+hardware.rebar.unsupported:
+  en: "Not supported by the GPU"
+  pt-BR: "Não suportado pela GPU"
+hardware.rebar.unsupportedSummary:
+  en: "Your %{gpu} doesn't support Resizable BAR (you need a GeForce RTX 30 or newer, Radeon RX 5000/6000 or newer, or Intel Arc). Nothing to do here."
+  pt-BR: "Sua %{gpu} não suporta Resizable BAR (é preciso GeForce RTX 30 ou mais nova, Radeon RX 5000/6000 ou mais nova, ou Intel Arc). Nada a fazer aqui."
+hardware.rebar.legacySummary:
+  en: "%{what}, but it requires Windows to boot in UEFI mode — right now it's in Legacy mode (CSM)."
+  pt-BR: "%{what}, mas exige que o Windows inicie em modo UEFI — hoje ele está em modo Legacy (CSM)."
+hardware.rebar.legacyThen:
+  en: "Then enable Above 4G Decoding and Re-Size BAR in the BIOS:"
+  pt-BR: "Depois ative Above 4G Decoding e Re-Size BAR na BIOS:"
+hardware.rebar.onBar1:
+  en: "Enabled (BAR1 %{size} MiB)"
+  pt-BR: "Ativado (BAR1 %{size} MiB)"
+hardware.rebar.offBar1:
+  en: "Disabled (BAR1 %{size} MiB)"
+  pt-BR: "Desativado (BAR1 %{size} MiB)"
+hardware.rebar.recommendedSize:
+  en: "Enabled (≈ %{size} MiB)"
+  pt-BR: "Ativado (≈ %{size} MiB)"
+hardware.rebar.activeSummary:
+  en: "%{what}. It's already enabled on your %{gpu}."
+  pt-BR: "%{what}. Na sua %{gpu} ele já está ativo."
+hardware.rebar.offSummary:
+  en: "%{what}. Your %{gpu} supports it, but it's turned off in the BIOS."
+  pt-BR: "%{what}. Sua %{gpu} suporta, mas ele está desligado na BIOS."
+hardware.rebar.offWarning:
+  en: "Update the BIOS if the options don't show up. If the card is older (RTX 30 from 2020/2021), you may need to update its firmware (VBIOS) from the graphics card maker's website."
+  pt-BR: "Atualize a BIOS se as opções não aparecerem. Se a placa for antiga (RTX 30 de 2020/2021), pode ser preciso atualizar o firmware (VBIOS) pelo site da fabricante da placa de vídeo."
+hardware.rebar.unknownSummary:
+  en: "%{what}. We can't confirm automatically whether it's enabled on your %{gpu} — check the driver panel."
+  pt-BR: "%{what}. Não dá para confirmar automaticamente se está ativo na sua %{gpu} — confira no painel do driver."
+
+# Graphics card: drivers
+hardware.gpuDriver.title:
+  en: "Graphics driver"
+  pt-BR: "Driver da placa de vídeo"
+hardware.gpuDriver.titleFor:
+  en: "Graphics driver — %{gpu}"
+  pt-BR: "Driver de vídeo — %{gpu}"
+hardware.gpuDriver.unreadableSummary:
+  en: "Couldn't read the graphics driver version. Up-to-date drivers bring optimizations for new games and bug fixes."
+  pt-BR: "Não foi possível ler a versão do driver de vídeo. Drivers atualizados trazem otimizações para jogos novos e correções de bugs."
+hardware.gpuDriver.genericNvidia:
+  en: "NVIDIA: open the NVIDIA App (or nvidia.com/drivers) > Drivers > download the latest Game Ready driver."
+  pt-BR: "NVIDIA: abra o NVIDIA App (ou nvidia.com/drivers) > Drivers > baixe o Game Ready mais recente."
+hardware.gpuDriver.genericAmd:
+  en: "AMD: open AMD Software: Adrenalin Edition > Home > Check for updates (or amd.com/support)."
+  pt-BR: "AMD: abra o AMD Software: Adrenalin Edition > Início > Verificar atualizações (ou amd.com/support)."
+hardware.gpuDriver.genericIntel:
+  en: "Intel: use the Intel Driver & Support Assistant (intel.com/content/www/us/en/support/detect.html)."
+  pt-BR: "Intel: use o Intel Driver & Support Assistant (intel.com/content/www/br/pt/support/detect.html)."
+hardware.gpuDriver.nvidiaApp:
+  en: "Open the NVIDIA App (get it at nvidia.com/en-us/software/nvidia-app if you don't have it) > Drivers."
+  pt-BR: "Abra o NVIDIA App (baixe em nvidia.com/pt-br/software/nvidia-app se não tiver) > Drivers."
+hardware.gpuDriver.nvidiaInstall:
+  en: 'Download and install the latest "Game Ready" driver (Express installation is fine).'
+  pt-BR: 'Baixe e instale o driver "Game Ready" mais recente (instalação Expressa serve).'
+hardware.gpuDriver.amdApp:
+  en: "Open AMD Software: Adrenalin Edition (right-click the desktop) > Home > Check for updates."
+  pt-BR: "Abra o AMD Software: Adrenalin Edition (botão direito na Área de Trabalho) > Início > Verificar atualizações."
+hardware.gpuDriver.amdSite:
+  en: 'Or download it directly at amd.com/en/support/download/drivers.html ("Auto-Detect and Install").'
+  pt-BR: 'Ou baixe direto em amd.com/pt/support/download/drivers.html ("Detectar e instalar automaticamente").'
+hardware.gpuDriver.intel:
+  en: "Use the Intel Driver & Support Assistant (intel.com/content/www/us/en/support/detect.html) or, for Arc cards, download it at intel.com/arc."
+  pt-BR: "Use o Intel Driver & Support Assistant (intel.com/content/www/br/pt/support/detect.html) ou, para placas Arc, baixe em intel.com.br/arc."
+hardware.gpuDriver.other:
+  en: "Download the latest driver from the graphics card maker's website."
+  pt-BR: "Baixe o driver mais recente no site do fabricante da placa de vídeo."
+hardware.gpuDriver.ddu:
+  en: "If you get freezes or problems after switching cards/drivers, do a clean install: run DDU (Display Driver Uninstaller) in Safe Mode, then install the new driver."
+  pt-BR: "Se tiver travamentos ou problemas depois de trocar de placa/driver, faça uma instalação limpa: use o DDU (Display Driver Uninstaller) em Modo de Segurança e depois instale o driver novo."
+hardware.gpuDriver.unknownVersion:
+  en: "Unknown"
+  pt-BR: "Desconhecido"
+hardware.gpuDriver.noDateSummary:
+  en: "Couldn't read the driver date. Up-to-date drivers bring optimizations for new games and bug fixes."
+  pt-BR: "Não foi possível ler a data do driver. Drivers atualizados trazem otimizações para jogos novos e correções de bugs."
+hardware.gpuDriver.latest:
+  en: "Latest driver"
+  pt-BR: "Driver mais recente"
+hardware.gpuDriver.oldSummary:
+  en: "The %{gpu} driver is from %{date} (%{age}). New drivers bring optimizations for recent games, plus bug and stability fixes."
+  pt-BR: "O driver da %{gpu} é de %{date} (%{age}). Drivers novos trazem otimizações para jogos recentes, correções de bugs e de estabilidade."
+hardware.gpuDriver.okSummary:
+  en: "The %{gpu} driver is up to date (%{age})."
+  pt-BR: "O driver da %{gpu} está atualizado (%{age})."
+
+# Monitor
+hardware.display.laptopScreen:
+  en: "Laptop screen"
+  pt-BR: "Tela do notebook"
+hardware.display.numbered:
+  en: "Monitor %{number}"
+  pt-BR: "Monitor %{number}"
+hardware.display.refreshTitle:
+  en: "Monitor refresh rate"
+  pt-BR: "Taxa de atualização do monitor"
+hardware.display.refreshTitleFor:
+  en: "Refresh rate — %{name}"
+  pt-BR: "Taxa de atualização — %{name}"
+hardware.display.unreadableSummary:
+  en: "Couldn't read the monitor's refresh rate. Many 144 Hz+ monitors ship set to 60 Hz."
+  pt-BR: "Não foi possível ler a taxa de atualização do monitor. Muitos monitores de 144 Hz+ vêm configurados em 60 Hz."
+hardware.display.openSettings:
+  en: "Windows Settings (Win + I) > System > Display > Advanced display."
+  pt-BR: "Configurações do Windows (Win + I) > Sistema > Tela > Configurações de tela avançadas."
+hardware.display.chooseHighest:
+  en: 'Under "Choose a refresh rate", pick the highest value available.'
+  pt-BR: 'Em "Escolher uma taxa de atualização", selecione o maior valor disponível.'
+hardware.display.igpuTitle:
+  en: "Monitor cable on the graphics card — %{name}"
+  pt-BR: "Cabo do monitor na placa de vídeo — %{name}"
+hardware.display.connectedTo:
+  en: "Connected to: %{adapter}"
+  pt-BR: "Ligado em: %{adapter}"
+hardware.display.igpuSummary:
+  en: "The monitor is plugged into the motherboard's video output (integrated graphics), not the %{gpu}. That way games may run on the integrated graphics, with much lower FPS."
+  pt-BR: "O monitor está conectado na saída de vídeo da placa-mãe (vídeo integrado), não na %{gpu}. Assim os jogos podem rodar no vídeo integrado, com FPS muito menor."
+hardware.display.igpuMoveCable:
+  en: "Turn off the PC and move the monitor cable to one of the graphics card's outputs (the horizontal ports lower down on the back of the case)."
+  pt-BR: "Desligue o PC e mude o cabo do monitor para uma das saídas da placa de vídeo (as portas horizontais mais embaixo na traseira do gabinete)."
+hardware.display.igpuDisable:
+  en: 'Turn on the PC. If you want, disable the integrated graphics in the BIOS ("Integrated Graphics" / "IGD" / "Primary Display = PCIe" option).'
+  pt-BR: 'Ligue o PC. Se quiser, desative o vídeo integrado na BIOS (opção "Integrated Graphics" / "IGD" / "Primary Display = PCIe").'
+hardware.display.cableHdmi:
+  en: "You're using HDMI: older HDMI cables/ports (1.4) limit the refresh rate at high resolutions. Prefer DisplayPort or a certified HDMI 2.0/2.1 cable."
+  pt-BR: "Você está usando HDMI: cabos/portas HDMI antigos (1.4) limitam a taxa em resoluções altas. Prefira DisplayPort ou um cabo HDMI 2.0/2.1 certificado."
+hardware.display.cableOld:
+  en: "You're using %{connection}, which limits the refresh rate. Use DisplayPort or HDMI 2.0+."
+  pt-BR: "Você está usando %{connection}, que limita a taxa de atualização. Use DisplayPort ou HDMI 2.0+."
+hardware.display.cableGeneric:
+  en: "Use a DisplayPort or HDMI 2.0+ cable — older cables can limit the maximum rate."
+  pt-BR: "Use cabo DisplayPort ou HDMI 2.0+ — cabos antigos podem limitar a taxa máxima."
+hardware.display.selectMonitor:
+  en: 'At the top, select the monitor "%{name}".'
+  pt-BR: 'No topo, selecione o monitor "%{name}".'
+hardware.display.selectHz:
+  en: 'Under "Choose a refresh rate", select %{hz} Hz.'
+  pt-BR: 'Em "Escolher uma taxa de atualização", selecione %{hz} Hz.'
+hardware.display.gameHz:
+  en: "In games, check that the rate is also set to %{hz} Hz (in CS2: Settings > Video > Refresh Rate)."
+  pt-BR: "Nos jogos, confira se a taxa também está em %{hz} Hz (no CS2: Configurações > Vídeo > Taxa de atualização)."
+hardware.display.adaptiveSync:
+  en: "If the monitor has G-Sync/FreeSync, enable it in the NVIDIA Control Panel or AMD Adrenalin."
+  pt-BR: "Se o monitor tiver G-Sync/FreeSync, ative-o no painel da NVIDIA ou no AMD Adrenalin."
+hardware.display.improveSummary:
+  en: "%{name} supports a higher refresh rate at %{resolution}."
+  pt-BR: "%{name} aceita uma taxa maior em %{resolution}."
+hardware.display.okSummary:
+  en: "%{name} (%{resolution}) is already at the highest rate available (%{hz} Hz)."
+  pt-BR: "%{name} (%{resolution}) já está na maior taxa disponível (%{hz} Hz)."
+hardware.display.lowHzHint:
+  en: "If your monitor is 144 Hz or higher and that option doesn't show up, the cable or port may be holding it back."
+  pt-BR: "Se o seu monitor é de 144 Hz ou mais e essa opção não aparece, o cabo ou a porta podem estar limitando."
+hardware.display.lowHzPlug:
+  en: 'Plug the cable into the graphics card (not the motherboard) and check the monitor''s manual to see whether you need to enable a high-refresh mode (e.g. "Overclock" or DisplayPort 1.2 in the monitor''s menu).'
+  pt-BR: 'Ligue o cabo na placa de vídeo (não na placa-mãe) e confira no manual do monitor se é preciso ativar o modo de alta taxa (ex.: "Overclock" ou DisplayPort 1.2 no menu do monitor).'
+
+# Security / anti-cheat
+hardware.antiCheatReq:
+  en: "Riot Vanguard (VALORANT/LoL) and FACEIT AC require TPM 2.0 and Secure Boot on Windows 11"
+  pt-BR: "O Riot Vanguard (VALORANT/LoL) e o FACEIT AC exigem TPM 2.0 e Secure Boot ativos no Windows 11"
+hardware.hvciReq:
+  en: "The FACEIT anti-cheat requires Memory Integrity (HVCI) to be on, and Riot Vanguard (Valorant/LoL) may require it on some PCs"
+  pt-BR: "O anti-cheat da FACEIT exige a Integridade de Memória (HVCI) ativa, e o Riot Vanguard (Valorant/LoL) pode exigi-la em alguns PCs"
+
+hardware.secureBoot.title:
+  en: "Secure Boot"
+  pt-BR: "Secure Boot (Inicialização Segura)"
+hardware.secureBoot.paths.asus:
+  en: 'Boot > Secure Boot > OS Type = Windows UEFI mode (under Key Management, use "Install Default Secure Boot keys" if asked)'
+  pt-BR: 'Boot > Secure Boot > OS Type = Windows UEFI mode (em Key Management, use "Install Default Secure Boot keys" se pedir)'
+hardware.secureBoot.paths.msi:
+  en: "Settings > Security > Secure Boot > Secure Boot = Enabled (Secure Boot Mode = Standard)"
+  pt-BR: "Settings > Security > Secure Boot > Secure Boot = Enabled (Secure Boot Mode = Standard)"
+hardware.secureBoot.paths.gigabyte:
+  en: "Boot > Secure Boot = Enabled (CSM Support must be Disabled first)"
+  pt-BR: "Boot > Secure Boot = Enabled (o CSM Support precisa estar Disabled antes)"
+hardware.secureBoot.paths.asrock:
+  en: 'Security > Secure Boot = Enabled (use "Install Default Secure Boot keys" if asked)'
+  pt-BR: 'Security > Secure Boot = Enabled (use "Install Default Secure Boot keys" se pedir)'
+hardware.secureBoot.whyWin11:
+  en: "%{req} — keeping it on keeps you eligible to play. It doesn't affect FPS."
+  pt-BR: "%{req} — ativar mantém você apto a jogar. Não afeta o FPS."
+hardware.secureBoot.whyWin10:
+  en: "%{req}; on Windows 10 it isn't mandatory yet, but keeping it on avoids trouble and protects against bootkits. It doesn't affect FPS."
+  pt-BR: "%{req}; no Windows 10 ainda não é obrigatório, mas deixar ativo evita problemas e protege contra bootkits. Não afeta o FPS."
+hardware.secureBoot.verify:
+  en: 'Check: Win + R > msinfo32 > "Secure Boot State" should show "On".'
+  pt-BR: 'Confira: Win + R > msinfo32 > "Estado da Inicialização Segura" deve mostrar "Ativado".'
+hardware.secureBoot.needsUefi:
+  en: "Secure Boot requires UEFI boot with CSM disabled:"
+  pt-BR: "O Secure Boot exige boot UEFI com o CSM desativado:"
+hardware.secureBoot.legacySummary:
+  en: "%{why} To enable it, Windows needs to be in UEFI mode — right now it's in Legacy."
+  pt-BR: "%{why} Para ativá-lo, o Windows precisa estar em modo UEFI — hoje ele está em Legacy."
+hardware.secureBoot.legacyWarning:
+  en: "Don't disable CSM before converting the disk to GPT/UEFI: Windows won't start."
+  pt-BR: "Não desative o CSM antes de converter o disco para GPT/UEFI: o Windows não vai iniciar."
+hardware.secureBoot.offWarning:
+  en: 'If the PC doesn''t start after enabling it, go back into the BIOS and disable Secure Boot (nothing is lost). On boards with erased keys, use "Install/Restore Default Secure Boot keys".'
+  pt-BR: 'Se o PC não iniciar depois de ativar, volte na BIOS e desative o Secure Boot (nada é perdido). Em placas com chaves apagadas, use "Install/Restore Default Secure Boot keys".'
+hardware.secureBoot.ifOff:
+  en: 'If it shows "Off", enable it in the BIOS:'
+  pt-BR: 'Se estiver "Desativado", ative na BIOS:'
+
+hardware.dualBoot.title:
+  en: "Dual boot with Secure Boot"
+  pt-BR: "Dual boot com Secure Boot"
+hardware.dualBoot.summary:
+  en: "%{os} found on your drives. Distros with a Microsoft-signed shim (Ubuntu, Fedora, Debian, Linux Mint, openSUSE, Pop!_OS) boot with Secure Boot on — and it needs to stay on for the anti-cheats that require it on Windows 11."
+  pt-BR: "%{os} encontrado nos seus discos. Distros com shim assinado pela Microsoft (Ubuntu, Fedora, Debian, Linux Mint, openSUSE, Pop!_OS) iniciam com o Secure Boot ligado — e ele precisa continuar ligado para os anti-cheats que o exigem no Windows 11."
+hardware.dualBoot.enrollKey:
+  en: "If your Linux doesn't boot with Secure Boot on, enroll its key (MOK) through the distro's own installer or use a distro with a signed shim — don't turn Secure Boot off to play."
+  pt-BR: "Se o seu Linux não iniciar com o Secure Boot ligado, cadastre a chave dele (MOK) pelo próprio instalador da distro ou use uma distro com shim assinado — não desligue o Secure Boot para jogar."
+hardware.dualBoot.bootMenu:
+  en: "To pick the system at startup, use the GRUB menu or the board's Boot Menu (F11 on MSI and ASRock, F8 on ASUS, F12 on Gigabyte)."
+  pt-BR: "Para escolher o sistema ao ligar, use o menu do GRUB ou o Boot Menu da placa (F11 em MSI e ASRock, F8 em ASUS, F12 em Gigabyte)."
+hardware.dualBoot.clockFix:
+  en: 'In Optimizations, turn on "Fix dual boot time (UTC)" and keep Fast Startup off: it avoids a wrong clock and locked NTFS partitions in Linux.'
+  pt-BR: 'Em Otimizações, ligue "Corrigir hora no dual boot (UTC)" e mantenha a Inicialização Rápida desativada: evita hora errada e partições NTFS travadas no Linux.'
+hardware.dualBoot.on:
+  en: "Secure Boot on"
+  pt-BR: "Secure Boot ligado"
+hardware.dualBoot.off:
+  en: "Secure Boot off"
+  pt-BR: "Secure Boot desligado"
+hardware.dualBoot.recommended:
+  en: "On, with Linux signed"
+  pt-BR: "Ligado, com o Linux assinado"
+hardware.dualBoot.offSummary:
+  en: "%{summary} Secure Boot is currently off."
+  pt-BR: "%{summary} Hoje o Secure Boot está desligado."
+hardware.dualBoot.offWarning:
+  en: "Before turning Secure Boot on, make sure your Linux has a signed shim or an enrolled MOK key; otherwise only Windows will boot (nothing is lost, just turn it off again)."
+  pt-BR: "Antes de ligar o Secure Boot, confirme que o seu Linux tem shim assinado ou chave MOK cadastrada; senão só o Windows vai iniciar (nada é perdido, é só desligar de novo)."
+
+hardware.tpm.pathsAmd.asus:
+  en: "Advanced > AMD fTPM configuration > TPM Device Selection = Firmware TPM"
+  pt-BR: "Advanced > AMD fTPM configuration > TPM Device Selection = Firmware TPM"
+hardware.tpm.pathsAmd.msi:
+  en: "Settings > Security > Trusted Computing > Security Device Support = Enable and AMD fTPM switch = AMD CPU fTPM"
+  pt-BR: "Settings > Security > Trusted Computing > Security Device Support = Enable e AMD fTPM switch = AMD CPU fTPM"
+hardware.tpm.pathsAmd.gigabyte:
+  en: "Settings > Miscellaneous > AMD CPU fTPM = Enabled"
+  pt-BR: "Settings > Miscellaneous > AMD CPU fTPM = Enabled"
+hardware.tpm.pathsAmd.asrock:
+  en: "Advanced > CPU Configuration > AMD fTPM switch = AMD CPU fTPM"
+  pt-BR: "Advanced > CPU Configuration > AMD fTPM switch = AMD CPU fTPM"
+hardware.tpm.pathsIntel.asus:
+  en: "Advanced > PCH-FW Configuration > PTT = Enable"
+  pt-BR: "Advanced > PCH-FW Configuration > PTT = Enable"
+hardware.tpm.pathsIntel.msi:
+  en: "Settings > Security > Trusted Computing > Security Device Support = Enable and TPM Device Selection = PTT"
+  pt-BR: "Settings > Security > Trusted Computing > Security Device Support = Enable e TPM Device Selection = PTT"
+hardware.tpm.pathsIntel.gigabyte:
+  en: "Settings > Miscellaneous > Intel Platform Trust Technology (PTT) = Enabled"
+  pt-BR: "Settings > Miscellaneous > Intel Platform Trust Technology (PTT) = Enabled"
+hardware.tpm.pathsIntel.asrock:
+  en: "Security > Intel(R) Platform Trust Technology = Enabled"
+  pt-BR: "Security > Intel(R) Platform Trust Technology = Enabled"
+hardware.tpm.why:
+  en: "%{req}, and Windows 11 itself requires TPM 2.0. Current processors have it built in (AMD fTPM / Intel PTT) — you just need to enable it in the BIOS. It doesn't affect FPS."
+  pt-BR: "%{req}, e o próprio Windows 11 exige TPM 2.0. Nos processadores atuais ele já vem embutido (AMD fTPM / Intel PTT) — basta ativar na BIOS. Não afeta o FPS."
+hardware.tpm.verify:
+  en: 'Check: Win + R > tpm.msc > "Specification Version: 2.0" and "The TPM is ready for use".'
+  pt-BR: 'Confira: Win + R > tpm.msc > "Versão da especificação: 2.0" e "O TPM está pronto para uso".'
+hardware.tpm.otherBrands:
+  en: 'On other brands/laptops, look for "TPM", "fTPM", "PTT" or "Security Device" in the Security/Advanced menus.'
+  pt-BR: 'Em outras marcas/notebooks, procure por "TPM", "fTPM", "PTT" ou "Security Device" nos menus Security/Advanced.'
+hardware.tpm.active:
+  en: "TPM 2.0 active"
+  pt-BR: "TPM 2.0 ativo"
+hardware.tpm.unknownSummary:
+  en: "%{why} We couldn't read the TPM state."
+  pt-BR: "%{why} Não conseguimos ler o estado do TPM."
+hardware.tpm.errorCurrent:
+  en: "TPM 2.0 with an error (code %{code})"
+  pt-BR: "TPM 2.0 com erro (código %{code})"
+hardware.tpm.errorSummary:
+  en: "%{why} The TPM was found, but Windows reports a problem with it."
+  pt-BR: "%{why} O TPM foi encontrado, mas o Windows informa um problema com ele."
+hardware.tpm.errorDeviceManager:
+  en: "Open Device Manager > Security devices > Trusted Platform Module 2.0 and check the error."
+  pt-BR: "Abra o Gerenciador de Dispositivos > Dispositivos de segurança > Trusted Platform Module 2.0 e veja o erro."
+hardware.tpm.errorUpdateBios:
+  en: "Update the motherboard BIOS (it fixes most fTPM problems)."
+  pt-BR: "Atualize a BIOS da placa-mãe (corrige a maioria dos problemas de fTPM)."
+hardware.tpm.oldSummary:
+  en: "%{why} Your PC is using a TPM 1.2, which doesn't meet the requirement."
+  pt-BR: "%{why} Seu PC está usando um TPM 1.2, que não atende ao requisito."
+hardware.tpm.oldWarning:
+  en: "If your processor is too old to have fTPM/PTT (AMD before Ryzen, Intel before 8th gen), you'll need a TPM 2.0 module compatible with the motherboard."
+  pt-BR: "Se o seu processador for antigo demais para ter fTPM/PTT (AMD anterior ao Ryzen, Intel anterior à 8ª geração), será preciso um módulo TPM 2.0 compatível com a placa-mãe."
+hardware.tpm.notDetected:
+  en: "Not detected"
+  pt-BR: "Não detectado"
+hardware.tpm.missingSummary:
+  en: "%{why} No TPM was found — it's probably disabled in the BIOS."
+  pt-BR: "%{why} Nenhum TPM foi encontrado — provavelmente está desativado na BIOS."
+hardware.tpm.missingWarning:
+  en: "When you enable fTPM for the first time, the BIOS may warn about encryption keys; choose to keep them or create new ones. If you use BitLocker, have your recovery key at hand before touching the TPM."
+  pt-BR: "Ao ativar o fTPM pela primeira vez, a BIOS pode avisar sobre chaves de criptografia; escolha manter/criar novas. Se usa BitLocker, tenha a chave de recuperação em mãos antes de mexer no TPM."
+
+hardware.hvci.title:
+  en: "Memory Integrity (HVCI)"
+  pt-BR: "Integridade de Memória (HVCI)"
+hardware.hvci.why:
+  en: "%{req}. Memory Integrity (Core Isolation) stops malicious drivers from running in the kernel — with it off, FACEIT AC blocks your matches and Vanguard may too. On current processors the FPS cost is small."
+  pt-BR: "%{req}. A Integridade de Memória (Isolamento do Núcleo) impede que drivers maliciosos rodem no kernel — com ela desligada, o FACEIT AC bloqueia suas partidas e o Vanguard pode bloquear. Nos processadores atuais o custo em FPS é pequeno."
+hardware.hvci.verify:
+  en: 'Check: on the same screen, "Memory integrity" should show as "On" after restarting.'
+  pt-BR: 'Confira: na mesma tela, "Integridade da memória" deve aparecer como "Ativado" depois de reiniciar.'
+hardware.hvci.virtFirst:
+  en: 'It depends on virtualization: first enable SVM/VT-x in the BIOS (see the "Virtualization (SVM / VT-x)" item on this screen).'
+  pt-BR: 'Ela depende da Virtualização: primeiro ative SVM/VT-x na BIOS (veja o item "Virtualização (SVM / VT-x)" nesta tela).'
+hardware.hvci.openSecurity:
+  en: "Open Windows Security > Device security > Core isolation details (shortcut: Win + R > windowsdefender://coreisolation > Enter)."
+  pt-BR: "Abra a Segurança do Windows > Segurança do dispositivo > Detalhes do isolamento do núcleo (atalho: Win + R > windowsdefender://coreisolation > Enter)."
+hardware.hvci.turnOn:
+  en: 'Turn on "Memory integrity" and confirm the Windows prompt (UAC).'
+  pt-BR: 'Ligue "Integridade da memória" e confirme o aviso do Windows (UAC).'
+hardware.hvci.turnOnAgain:
+  en: 'Turn "Memory integrity" back on and confirm the Windows prompt (UAC).'
+  pt-BR: 'Ligue de novo "Integridade da memória" e confirme o aviso do Windows (UAC).'
+hardware.hvci.incompatibleDrivers:
+  en: 'If Windows warns about incompatible drivers, click "Review incompatible drivers", update or uninstall the program that owns the listed driver and try again.'
+  pt-BR: 'Se o Windows avisar sobre drivers incompatíveis, clique em "Examinar drivers incompatíveis", atualize ou desinstale o programa dono do driver listado e tente de novo.'
+hardware.hvci.restart:
+  en: "Restart the PC."
+  pt-BR: "Reinicie o PC."
+hardware.hvci.warning:
+  en: "Always turn it on from the Windows Security screen: it checks for incompatible drivers first. Forcing it through the registry can stop Windows from starting if an old driver isn't compatible."
+  pt-BR: "Ligue sempre pela tela da Segurança do Windows: ela verifica drivers incompatíveis antes. Forçar pelo registro pode impedir o Windows de iniciar se algum driver antigo não for compatível."
+hardware.hvci.pendingOff:
+  en: "On now, off after the next restart"
+  pt-BR: "Ativada agora, desligada a partir do próximo reinício"
+hardware.hvci.pendingOffSummary:
+  en: "%{why} It's still running, but it was turned off and stops working once the PC restarts."
+  pt-BR: "%{why} Ela ainda está rodando, mas foi desligada e deixa de valer quando o PC reiniciar."
+hardware.hvci.pendingOn:
+  en: "On, waiting for a restart"
+  pt-BR: "Ligada, aguardando reinício"
+hardware.hvci.pendingOnSummary:
+  en: "%{why} It's already been turned on, but only takes effect after you restart the PC."
+  pt-BR: "%{why} Ela já foi ligada, mas só passa a valer depois de reiniciar o PC."
+
+hardware.uefi.title:
+  en: "UEFI boot mode"
+  pt-BR: "Modo de boot UEFI"
+hardware.uefi.why:
+  en: "UEFI mode (with CSM off) is required for Secure Boot and Resizable BAR — and therefore for the anti-cheats that require Secure Boot on Windows 11."
+  pt-BR: "O modo UEFI (com CSM desligado) é necessário para Secure Boot e Resizable BAR — e, portanto, para os anti-cheats que exigem Secure Boot no Windows 11."
+hardware.uefi.convertFirst:
+  en: 'First convert Windows to UEFI (see the "UEFI boot mode" item on this screen).'
+  pt-BR: 'Primeiro converta o Windows para UEFI (veja o item "Modo de boot UEFI" nesta tela).'
+hardware.uefi.legacySummary:
+  en: "%{why} Your Windows is installed in Legacy mode (MBR disk)."
+  pt-BR: "%{why} Seu Windows está instalado em modo Legacy (disco MBR)."
+hardware.uefi.backup:
+  en: "Back up your important files before you start."
+  pt-BR: "Faça backup dos seus arquivos importantes antes de começar."
+hardware.uefi.validate:
+  en: "Open Command Prompt as administrator and run: mbr2gpt /validate /allowFullOS"
+  pt-BR: "Abra o Prompt de Comando como administrador e rode: mbr2gpt /validate /allowFullOS"
+hardware.uefi.convert:
+  en: "If validation passes, run: mbr2gpt /convert /allowFullOS (converts the system disk from MBR to GPT without erasing data)."
+  pt-BR: "Se a validação passar, rode: mbr2gpt /convert /allowFullOS (converte o disco do sistema de MBR para GPT sem apagar dados)."
+hardware.uefi.verify:
+  en: 'Check: Win + R > msinfo32 > "BIOS Mode" should show "UEFI".'
+  pt-BR: 'Confira: Win + R > msinfo32 > "Modo da BIOS" deve mostrar "UEFI".'
+hardware.uefi.warning:
+  en: "Back up first. If the conversion fails or you disable CSM without converting the disk, Windows won't start (just re-enable CSM to go back). If in doubt, ask someone experienced for help."
+  pt-BR: "Faça backup antes. Se a conversão falhar ou você desativar o CSM sem converter o disco, o Windows não inicia (basta reativar o CSM para voltar). Se tiver dúvida, peça ajuda a alguém experiente."
+hardware.uefi.unknownStep:
+  en: 'Check: Win + R > msinfo32 > "BIOS Mode" should show "UEFI". If it shows "Legacy", you''ll need to convert the disk with mbr2gpt.'
+  pt-BR: 'Confira: Win + R > msinfo32 > "Modo da BIOS" deve mostrar "UEFI". Se mostrar "Herdado" (Legacy), será preciso converter o disco com o mbr2gpt.'
+
+# Processor
+hardware.virt.title:
+  en: "Virtualization (SVM / VT-x)"
+  pt-BR: "Virtualização (SVM / VT-x)"
+hardware.virt.summary:
+  en: "Only needed for WSL, Docker, virtual machines, Android emulators and Windows security features (VBS). It doesn't change FPS."
+  pt-BR: "Só é necessária para WSL, Docker, máquinas virtuais, emuladores de Android e recursos de segurança do Windows (VBS). Não muda o FPS."
+hardware.virt.offSummary:
+  en: "%{summary} Only enable it if you're going to use one of these features."
+  pt-BR: "%{summary} Ative apenas se for usar algum desses recursos."
+
+hardware.cpu.laptopTitle:
+  en: "Laptop plugged in and in performance mode"
+  pt-BR: "Notebook na tomada e modo desempenho"
+hardware.cpu.laptopSummary:
+  en: "On battery, laptops cut processor and graphics card clocks a lot. For gaming, use the charger and the manufacturer's performance mode."
+  pt-BR: "Na bateria, notebooks reduzem bastante o clock do processador e da placa de vídeo. Para jogar, use o carregador e o modo de desempenho do fabricante."
+hardware.cpu.laptopCharger:
+  en: "Plug in the original charger (weaker chargers limit power)."
+  pt-BR: "Conecte o carregador original (carregadores mais fracos limitam a potência)."
+hardware.cpu.laptopMode:
+  en: "Turn on Performance/Turbo mode in the manufacturer's app: Armoury Crate (ASUS), Lenovo Vantage / Legion Space, MSI Center, OMEN Gaming Hub (HP), Alienware Command Center (Dell), Acer NitroSense / PredatorSense."
+  pt-BR: "Ative o modo Desempenho/Turbo no app do fabricante: Armoury Crate (ASUS), Lenovo Vantage / Legion Space, MSI Center, OMEN Gaming Hub (HP), Alienware Command Center (Dell), Acer NitroSense / PredatorSense."
+hardware.cpu.laptopMux:
+  en: 'If the laptop has a MUX Switch / "dedicated GPU" mode (Ultimate, dGPU only), turn it on for gaming.'
+  pt-BR: 'Se o notebook tiver MUX Switch / modo "GPU dedicada" (Ultimate, dGPU only), ative-o para jogos.'
+hardware.cpu.laptopAirflow:
+  en: "Keep the air vents clear and clean out the dust regularly — a hot laptop loses performance."
+  pt-BR: "Deixe as saídas de ar livres e limpe a poeira periodicamente — notebook quente perde desempenho."
+hardware.cpu.onBattery:
+  en: "On battery now"
+  pt-BR: "Na bateria agora"
+hardware.cpu.pluggedIn:
+  en: "Plugged in"
+  pt-BR: "Na tomada"
+hardware.cpu.pboPaths.asus:
+  en: "Ai Tweaker > Precision Boost Overdrive (or Advanced > AMD Overclocking > Precision Boost Overdrive)"
+  pt-BR: "Ai Tweaker > Precision Boost Overdrive (ou Advanced > AMD Overclocking > Precision Boost Overdrive)"
+hardware.cpu.pboPaths.msi:
+  en: "OC > Advanced CPU Configuration > AMD Overclocking > Precision Boost Overdrive"
+  pt-BR: "OC > Advanced CPU Configuration > AMD Overclocking > Precision Boost Overdrive"
+hardware.cpu.pboPaths.gigabyte:
+  en: "Tweaker > Advanced CPU Settings > Precision Boost Overdrive"
+  pt-BR: "Tweaker > Advanced CPU Settings > Precision Boost Overdrive"
+hardware.cpu.pboPaths.asrock:
+  en: "Advanced > AMD Overclocking > Precision Boost Overdrive"
+  pt-BR: "Advanced > AMD Overclocking > Precision Boost Overdrive"
+hardware.cpu.pboEnable:
+  en: 'Set Precision Boost Overdrive = Enabled (or "Advanced" with PBO Limits = Motherboard).'
+  pt-BR: 'Defina Precision Boost Overdrive = Enabled (ou "Advanced" com PBO Limits = Motherboard).'
+hardware.cpu.pboCurve:
+  en: "In Curve Optimizer: All Cores > Negative > start with 10 to 15. Higher values give more boost, but may become unstable."
+  pt-BR: "Em Curve Optimizer: All Cores > Negative > comece com 10 a 15. Valores maiores dão mais boost, mas podem ficar instáveis."
+hardware.cpu.pboTest:
+  en: "Test: Cinebench R23 (10 min) and OCCT, then play normally. If it freezes or blue-screens, lower the Curve Optimizer (e.g. 15 → 10 → 5). For per-core fine-tuning, use CoreCycler."
+  pt-BR: "Teste: Cinebench R23 (10 min) e OCCT, e jogue normalmente. Se travar ou der tela azul, diminua o Curve Optimizer (ex.: 15 → 10 → 5). Para ajuste fino por núcleo, use o CoreCycler."
+hardware.cpu.pboSummary:
+  en: "PBO raises the power limits and Curve Optimizer lowers the voltage per core, letting the processor hold higher clocks. Typical gain of 2% to 5% in CPU-bound games, depending on the cooler."
+  pt-BR: "O PBO aumenta os limites de energia e o Curve Optimizer reduz a voltagem por núcleo, deixando o processador manter clocks mais altos. Ganho típico de 2% a 5% em jogos limitados pelo processador, dependendo do cooler."
+hardware.cpu.pboX3d:
+  en: "On Ryzen X3D chips PBO is limited — a negative Curve Optimizer is what helps most (Ryzen 7000/9000 X3D)."
+  pt-BR: "Nos Ryzen X3D o PBO é limitado — o Curve Optimizer negativo é o que mais ajuda (Ryzen 7000/9000 X3D)."
+hardware.cpu.pboWarning:
+  en: "Overclocking can cause instability and raise temperatures. Monitor temperatures with HWiNFO. If you run into problems, switch back to Auto or use “Load Optimized Defaults”."
+  pt-BR: "O overclock pode causar instabilidade e aumentar a temperatura. Monitore com o HWiNFO. Se houver problemas, volte para Auto ou use “Load Optimized Defaults”."
+hardware.cpu.cstatesTitle:
+  en: "Global C-State Control: leave it on Auto"
+  pt-BR: "Global C-State Control: deixe em Auto"
+hardware.cpu.cstatesSummary:
+  en: "Leave C-States on Auto or Enabled. Turning them off barely changes FPS on current Ryzen chips and can reduce boost."
+  pt-BR: "Deixe os C-States em Auto ou Enabled. Desativar quase não muda o FPS nos Ryzen atuais e pode reduzir o boost."
+hardware.cpu.turboPaths.asus:
+  en: "Ai Tweaker > Intel(R) Turbo Boost / Advanced > CPU Configuration > CPU Power Management Control: Intel Turbo Boost Technology = Enabled and Turbo Boost Max Technology 3.0 = Enabled"
+  pt-BR: "Ai Tweaker > Intel(R) Turbo Boost / Advanced > CPU Configuration > CPU Power Management Control: Intel Turbo Boost Technology = Enabled e Turbo Boost Max Technology 3.0 = Enabled"
+hardware.cpu.turboPaths.msi:
+  en: 'OC > Advanced CPU Configuration: Intel Turbo Boost = Enabled and Turbo Boost Max 3.0 = Enabled; power limits under "CPU Cooler Tuning" (Boxed/Tower/Water cooler) in EZ Mode'
+  pt-BR: 'OC > Advanced CPU Configuration: Intel Turbo Boost = Enabled e Turbo Boost Max 3.0 = Enabled; limites de energia em "CPU Cooler Tuning" (Boxed/Tower/Water cooler) no EZ Mode'
+hardware.cpu.turboPaths.gigabyte:
+  en: "Tweaker > Advanced CPU Settings: Intel Turbo Boost Technology = Enabled and Turbo Boost Max Technology 3.0 = Enabled"
+  pt-BR: "Tweaker > Advanced CPU Settings: Intel Turbo Boost Technology = Enabled e Turbo Boost Max Technology 3.0 = Enabled"
+hardware.cpu.turboPaths.asrock:
+  en: "OC Tweaker > CPU Configuration: Intel Turbo Boost Technology = Enabled and Intel Turbo Boost Max Technology 3.0 = Enabled"
+  pt-BR: "OC Tweaker > CPU Configuration: Intel Turbo Boost Technology = Enabled e Intel Turbo Boost Max Technology 3.0 = Enabled"
+hardware.cpu.turboLimits:
+  en: 'Power limits (PL1/PL2, "Long/Short Duration Package Power Limit"): with a stock cooler, keep the Intel defaults. Only raise them with good cooling (tower air cooler or water cooler) and keep an eye on temperatures.'
+  pt-BR: 'Limites de energia (PL1/PL2, "Long/Short Duration Package Power Limit"): com cooler box mantenha o padrão Intel. Só aumente com refrigeração boa (air cooler torre ou water cooler) e monitore temperaturas.'
+hardware.cpu.turboTest:
+  en: "Test with Cinebench R23 and HWiNFO: if the CPU goes past 95–100 °C or the clock drops a lot, set the limits back to default."
+  pt-BR: "Teste com Cinebench R23 e HWiNFO: se a CPU passa de 95–100 °C ou o clock cai muito, volte os limites para o padrão."
+hardware.cpu.turboWarningRaptor:
+  en: '13th/14th gen Core i: keep the BIOS up to date (microcode 0x12B or newer) and prefer the "Intel Default Settings" profile — excessive power limits speed up the degradation of these processors.'
+  pt-BR: 'Core i 13ª/14ª geração: mantenha a BIOS atualizada (microcódigo 0x12B ou mais novo) e prefira o perfil "Intel Default Settings" — limites de energia exagerados aceleram a degradação desses processadores.'
+hardware.cpu.turboWarning:
+  en: "Higher power limits can greatly increase temperatures and power use. Only raise them with adequate cooling."
+  pt-BR: "Limites de energia mais altos podem elevar muito a temperatura e o consumo. Só aumente os limites com refrigeração adequada."
+hardware.cpu.turboTitle:
+  en: "Turbo Boost and power limits (Intel)"
+  pt-BR: "Turbo Boost e limites de energia (Intel)"
+hardware.cpu.turboSummary:
+  en: "Make sure Turbo Boost (and Turbo Boost Max 3.0, if your processor has it) is on. Entry-level boards sometimes limit power and the processor can't sustain turbo in heavy games."
+  pt-BR: "Confirme que o Turbo Boost (e o Turbo Boost Max 3.0, se o seu processador tiver) está ativo. Placas de entrada às vezes limitam a energia e o processador não sustenta o turbo em jogos pesados."
+
+# BIOS
+hardware.biosAge.title:
+  en: "BIOS up to date"
+  pt-BR: "BIOS atualizada"
+hardware.biosAge.noteModel:
+  en: 'Write down the exact board model: %{model} (it also shows in Win + R > msinfo32 > "BaseBoard Product").'
+  pt-BR: 'Anote o modelo exato da placa: %{model} (também aparece em Win + R > msinfo32 > "Produto da placa base").'
+hardware.biosAge.noteModelUnknown:
+  en: 'Write down the exact model of your motherboard (it shows in Win + R > msinfo32 > "BaseBoard Product").'
+  pt-BR: 'Anote o modelo exato da sua placa-mãe (aparece em Win + R > msinfo32 > "Produto da placa base").'
+hardware.biosAge.paths.asus:
+  en: "download the latest BIOS at asus.com/support (search for the model) and update with EZ Flash 3 (Tool > ASUS EZ Flash 3 Utility) using the file on a FAT32 USB drive, or with the BIOS FlashBack button"
+  pt-BR: "baixe a BIOS mais recente em asus.com/br/support (procure o modelo) e atualize pelo EZ Flash 3 (Tool > ASUS EZ Flash 3 Utility) com o arquivo num pendrive FAT32, ou pelo botão BIOS FlashBack"
+hardware.biosAge.paths.msi:
+  en: "download the latest BIOS at msi.com/support (search for the model), extract it to a FAT32 USB drive and update with M-Flash (M-Flash button in the BIOS) or the Flash BIOS Button"
+  pt-BR: "baixe a BIOS mais recente em br.msi.com/support (procure o modelo), extraia num pendrive FAT32 e atualize pelo M-Flash (botão M-Flash na BIOS) ou pelo Flash BIOS Button"
+hardware.biosAge.paths.gigabyte:
+  en: "download the latest BIOS at gigabyte.com/Support (search for the model) and update with Q-Flash (F8 key in the BIOS) or the Q-Flash Plus button"
+  pt-BR: "baixe a BIOS mais recente em gigabyte.com/br/Support (procure o modelo) e atualize pelo Q-Flash (tecla F8 na BIOS) ou pelo botão Q-Flash Plus"
+hardware.biosAge.paths.asrock:
+  en: "download the latest BIOS at asrock.com/support (search for the model) and update with Instant Flash (Tool > Instant Flash) using the file on a FAT32 USB drive"
+  pt-BR: "baixe a BIOS mais recente em asrock.com/support (procure o modelo) e atualize pelo Instant Flash (Tool > Instant Flash) com o arquivo num pendrive FAT32"
+hardware.biosAge.otherBrands:
+  en: "Laptops and branded PCs (Dell, HP, Lenovo, Acer…): use the manufacturer's app (SupportAssist, HP Support Assistant, Lenovo Vantage…) or the model's support page."
+  pt-BR: "Notebooks e PCs de marca (Dell, HP, Lenovo, Acer…): use o app do fabricante (SupportAssist, HP Support Assistant, Lenovo Vantage…) ou a página de suporte do modelo."
+hardware.biosAge.changelog:
+  en: "Read the changelog: if there are required intermediate versions (common on AMD boards), install them in the order given."
+  pt-BR: "Leia a lista de mudanças: se houver versões intermediárias obrigatórias (comum em placas AMD), instale-as na ordem indicada."
+hardware.biosAge.afterUpdate:
+  en: "After updating, the BIOS goes back to defaults: re-enable XMP/EXPO, Resizable BAR, fTPM/Secure Boot and anything else that changed."
+  pt-BR: "Depois de atualizar, a BIOS volta ao padrão: reative XMP/EXPO, Resizable BAR, fTPM/Secure Boot e o que mais tiver mudado."
+hardware.biosAge.warning:
+  en: "Never turn off or unplug the PC during the update — a power outage at that moment can brick the motherboard. If possible, use a UPS."
+  pt-BR: "Nunca desligue o PC nem tire da tomada durante a atualização — uma queda de energia nesse momento pode inutilizar a placa-mãe. Se possível, use um nobreak."
+hardware.biosAge.unreadableSummary:
+  en: "Couldn't read the BIOS version. BIOS updates usually improve memory compatibility and performance and fix security flaws."
+  pt-BR: "Não foi possível ler a versão da BIOS. Atualizações de BIOS costumam melhorar compatibilidade e desempenho da memória e corrigir falhas de segurança."
+hardware.biosAge.checkVersion:
+  en: 'Check the version and date in Win + R > msinfo32 > "BIOS Version/Date".'
+  pt-BR: 'Veja a versão e a data em Win + R > msinfo32 > "Versão/data do BIOS".'
+hardware.biosAge.noDateSummary:
+  en: "Couldn't read the BIOS date. Compare the installed version with the latest one on the motherboard maker's website."
+  pt-BR: "Não foi possível ler a data da BIOS. Compare a versão instalada com a mais recente no site do fabricante da placa-mãe."
+hardware.biosAge.latest:
+  en: "Latest version"
+  pt-BR: "Versão mais recente"
+hardware.biosAge.oldSummary:
+  en: "Your BIOS is from %{date} (%{age}). Updates usually improve memory compatibility and performance (more stable XMP/EXPO) and processor support, and fix security flaws."
+  pt-BR: "Sua BIOS é de %{date} (%{age}). Atualizações costumam melhorar a compatibilidade e o desempenho da memória (XMP/EXPO mais estável), o suporte a processadores e corrigir falhas de segurança."
+hardware.biosAge.okSummary:
+  en: "Your BIOS is recent (%{age})."
+  pt-BR: "Sua BIOS é recente (%{age})."
+
+hardware.fans.title:
+  en: "Fan curve and temperatures"
+  pt-BR: "Curva das ventoinhas e temperaturas"
+hardware.fans.summary:
+  en: "The processor and graphics card lower their clocks when they get too hot (thermal throttling). A good fan curve keeps boost high through long matches."
+  pt-BR: "Processador e placa de vídeo reduzem o clock quando esquentam demais (thermal throttling). Uma boa curva de ventoinhas mantém o boost alto em partidas longas."
+hardware.fans.measure:
+  en: "Measure first: open HWiNFO (Sensors mode) and play or run OCCT for 15 minutes. A processor below ~85 °C and a graphics card below ~83 °C are comfortable."
+  pt-BR: "Meça primeiro: abra o HWiNFO (modo Sensors) e jogue/rode o OCCT por 15 minutos. Processador abaixo de ~85 °C e placa de vídeo abaixo de ~83 °C são confortáveis."
+hardware.fans.laptop:
+  en: "On laptops, adjust the fans through the manufacturer's app (Turbo/Performance mode) and use a cooling pad."
+  pt-BR: "Em notebooks, ajuste as ventoinhas pelo app do fabricante (modo Turbo/Desempenho) e use uma base com ventilação."
+hardware.fans.paths.asus:
+  en: "Monitor > Q-Fan Configuration (or F6 key > Q-Fan Control)"
+  pt-BR: "Monitor > Q-Fan Configuration (ou tecla F6 > Q-Fan Control)"
+hardware.fans.paths.msi:
+  en: "Hardware Monitor (button at the top of the BIOS)"
+  pt-BR: "Hardware Monitor (botão no topo da BIOS)"
+hardware.fans.paths.gigabyte:
+  en: "Smart Fan 6 (F6 key)"
+  pt-BR: "Smart Fan 6 (tecla F6)"
+hardware.fans.paths.asrock:
+  en: "H/W Monitor > FAN-Tastic Tuning"
+  pt-BR: "H/W Monitor > FAN-Tastic Tuning"
+hardware.fans.curve:
+  en: 'Use the "Standard" or "Performance" profile, or create a curve: ~40% up to 50 °C, ~70% at 70 °C and 100% from 85 °C.'
+  pt-BR: 'Use o perfil "Standard" ou "Performance", ou crie uma curva: ~40% até 50 °C, ~70% em 70 °C e 100% a partir de 85 °C.'
+hardware.fans.clean:
+  en: "If temperatures are still high, clean out the dust and consider replacing the thermal paste."
+  pt-BR: "Se as temperaturas estiverem altas mesmo assim, limpe a poeira e considere trocar a pasta térmica."
+
+hardware.fastBoot.title:
+  en: "Fast Boot (BIOS quick startup)"
+  pt-BR: "Fast Boot (inicialização rápida da BIOS)"
+hardware.fastBoot.summary:
+  en: "Skips some checks to start the PC faster."
+  pt-BR: "Pula algumas verificações para ligar o PC mais depressa."
+hardware.fastBoot.warning:
+  en: "With Fast Boot on, it can be hard to get into the BIOS with the Del key. If so, use Settings > System > Recovery > Advanced startup > UEFI Firmware Settings."
+  pt-BR: "Com o Fast Boot ligado pode ficar difícil entrar na BIOS pela tecla Del. Nesse caso use Configurações > Sistema > Recuperação > Inicialização avançada > Configurações de Firmware UEFI."
+
+hardware.unusedDevices.title:
+  en: "Disable devices you don't use"
+  pt-BR: "Desativar dispositivos que você não usa"
+hardware.unusedDevices.summary:
+  en: "Turning off unused built-in devices may speed up startup."
+  pt-BR: "Desativar dispositivos integrados que você não usa pode acelerar a inicialização."
+hardware.unusedDevices.paths.asus:
+  en: "Advanced > Onboard Devices Configuration (serial port, extra controllers, Wi-Fi/Bluetooth, HD audio)"
+  pt-BR: "Advanced > Onboard Devices Configuration (porta serial, controladoras extras, Wi-Fi/Bluetooth, áudio HD)"
+hardware.unusedDevices.paths.msi:
+  en: "Settings > Advanced > Integrated Peripherals"
+  pt-BR: "Settings > Advanced > Integrated Peripherals"
+hardware.unusedDevices.paths.gigabyte:
+  en: "Settings > IO Ports"
+  pt-BR: "Settings > IO Ports"
+hardware.unusedDevices.paths.asrock:
+  en: "Advanced > Onboard Devices Configuration / Super IO Configuration"
+  pt-BR: "Advanced > Onboard Devices Configuration / Super IO Configuration"
+hardware.unusedDevices.disable:
+  en: "Only disable what you're sure you don't use: serial/COM port, extra SATA/RAID controllers with no drives, Wi-Fi/Bluetooth (if you're wired) or onboard audio (if you use a USB headset/DAC)."
+  pt-BR: "Desative só o que você tem certeza que não usa: porta serial/COM, controladoras SATA/RAID extras sem discos, Wi-Fi/Bluetooth (se usa cabo) ou áudio onboard (se usa headset USB/DAC)."
+hardware.unusedDevices.rgb:
+  en: "In Windows, RGB software (iCUE, Armoury Crate, Mystic Light, RGB Fusion) that starts with the system uses CPU in the background — if you don't use it, disable it in FreeBoost's Apps > Startup screen."
+  pt-BR: "No Windows, softwares de RGB (iCUE, Armoury Crate, Mystic Light, RGB Fusion) iniciando com o sistema gastam CPU em segundo plano — se não usa, desative-os na tela Apps > Inicialização do FreeBoost."
+hardware.unusedDevices.warning:
+  en: "Don't disable something you use (e.g. the onboard network card or the motherboard's audio). If something stops working, just re-enable it in the BIOS."
+  pt-BR: "Não desative algo que você usa (ex.: a placa de rede onboard ou o áudio da placa-mãe). Se algo parar de funcionar, é só reativar na BIOS."
+
+# Storage
+hardware.storage.ssdTitle:
+  en: "Windows installed on an SSD"
+  pt-BR: "Windows instalado em SSD"
+hardware.storage.hdd:
+  en: "Hard drive (HDD)"
+  pt-BR: "HD mecânico"
+hardware.storage.nvmeSsd:
+  en: "NVMe SSD"
+  pt-BR: "SSD NVMe"
+hardware.storage.hddSummary:
+  en: "Windows (%{drive}) is on a hard drive (HDD). Switching to an SSD is the upgrade that changes the experience the most: boot, map loading and stutters from disk reads drop drastically."
+  pt-BR: "O Windows (%{drive}) está num HD mecânico. Trocar por SSD é o upgrade que mais muda a experiência: boot, carregamento de mapas e travadinhas por leitura de disco caem drasticamente."
+hardware.storage.buySsd:
+  en: 'Buy an NVMe (M.2) SSD if the motherboard has an M.2 slot — or a 2.5" SATA SSD if it doesn''t. 500 GB to 1 TB is a good size.'
+  pt-BR: 'Compre um SSD NVMe (M.2) se a placa-mãe tiver slot M.2 — ou um SSD SATA de 2,5" se não tiver. 500 GB a 1 TB é um bom tamanho.'
+hardware.storage.clone:
+  en: "Clone the current drive to the SSD (Macrium Reflect Free, or the SSD maker's free software) or do a clean Windows install on the SSD."
+  pt-BR: "Clone o disco atual para o SSD (Macrium Reflect Free, ou o software gratuito do fabricante do SSD) ou faça uma instalação limpa do Windows no SSD."
+hardware.storage.games:
+  en: "Install competitive games (CS2, Valorant) on the SSD; the HDD can hold files and less-played games."
+  pt-BR: "Instale os jogos competitivos (CS2, Valorant) no SSD; o HD pode ficar para arquivos e jogos menos usados."
+hardware.storage.nvmeSummary:
+  en: "Windows (%{drive}) is on an NVMe SSD — the fastest type of drive."
+  pt-BR: "O Windows (%{drive}) está num SSD NVMe — o tipo de disco mais rápido."
+hardware.storage.sataSummary:
+  en: "Windows (%{drive}) is on an SSD. An NVMe would load a bit faster, but in games the difference from a SATA SSD is small."
+  pt-BR: "O Windows (%{drive}) está num SSD. Um NVMe carregaria um pouco mais rápido, mas em jogos a diferença para um SSD SATA é pequena."
+hardware.storage.unknownSummary:
+  en: "Couldn't tell whether the Windows drive (%{drive}) is an SSD or an HDD."
+  pt-BR: "Não foi possível identificar se o disco do Windows (%{drive}) é SSD ou HD."
+hardware.storage.checkType:
+  en: 'Open Task Manager > Performance and click the Windows drive: the type shows as "SSD" or "HDD".'
+  pt-BR: 'Abra o Gerenciador de Tarefas > Desempenho e clique no disco do Windows: o tipo aparece como "SSD" ou "HDD".'
+hardware.storage.hddUpgrade:
+  en: "If it's an HDD, switching to an SSD (ideally NVMe) is the upgrade that improves boot and loading times the most."
+  pt-BR: "Se for HDD, trocar por um SSD (de preferência NVMe) é o upgrade que mais melhora boot e carregamentos."
+hardware.storage.freeTitle:
+  en: "Free space on the system drive (%{drive})"
+  pt-BR: "Espaço livre no disco do sistema (%{drive})"
+hardware.storage.freeCurrent:
+  en: "%{pct}% free (%{free} of %{total})"
+  pt-BR: "%{pct}% livre (%{free} de %{total})"
+hardware.storage.freeRecommended:
+  en: "15% free or more"
+  pt-BR: "15% livre ou mais"
+hardware.storage.freeLowSummary:
+  en: "With the system drive almost full, Windows runs out of room for the page file, updates and shader cache, causing stutters and slowdowns."
+  pt-BR: "Com o disco do sistema quase cheio, o Windows fica sem espaço para arquivo de paginação, atualizações e cache de shaders, causando travadinhas e lentidão."
+hardware.storage.freeCleanup:
+  en: "Use FreeBoost's Cleanup and Deep Scan screens to remove temporary files and caches."
+  pt-BR: "Use as telas Limpeza e Deep Scan do FreeBoost para remover arquivos temporários e caches."
+hardware.storage.freeUninstall:
+  en: "Uninstall games and programs you don't use (Settings > Apps > Installed apps)."
+  pt-BR: "Desinstale jogos e programas que não usa (Configurações > Aplicativos > Aplicativos instalados)."
+hardware.storage.freeMoveGames:
+  en: "Move games to another drive: in Steam, game Properties > Installed Files > Move install folder."
+  pt-BR: "Mova jogos para outro disco: na Steam, Propriedades do jogo > Arquivos instalados > Mover pasta de instalação."
+hardware.storage.freeStorageSense:
+  en: "Use Storage Sense: Settings > System > Storage."
+  pt-BR: "Use o Sensor de Armazenamento: Configurações > Sistema > Armazenamento."
+hardware.storage.freeOkSummary:
+  en: "There's enough free space for Windows, updates and game caches."
+  pt-BR: "Há espaço livre suficiente para o Windows, atualizações e cache dos jogos."
+hardware.storage.freeUnreadableSummary:
+  en: "Couldn't read the free space on the system drive. Keep at least 15% free to avoid slowdowns."
+  pt-BR: "Não foi possível ler o espaço livre do disco do sistema. Mantenha pelo menos 15% livre para evitar lentidão."
+hardware.storage.freeExplorer:
+  en: "Open File Explorer > This PC and check the space bar of the Windows drive."
+  pt-BR: "Abra o Explorador de Arquivos > Este Computador e veja a barra de espaço do disco do Windows."
+
+hardware.refresh.game:
+  en: "Close CS2 first. If it's already closed, try again."
+  pt-BR: "Feche o CS2 primeiro. Se já estiver fechado, tente novamente."
+hardware.refresh.busy:
+  en: "Finish the current refresh rate preview first."
+  pt-BR: "Termine o teste de taxa de atualização atual primeiro."
+hardware.refresh.changed:
+  en: "The display settings changed. Rescan and try again."
+  pt-BR: "As configurações da tela mudaram. Reanalise e tente de novo."
+hardware.refresh.rejected:
+  en: "Windows rejected this refresh rate."
+  pt-BR: "O Windows recusou esta taxa de atualização."
+hardware.refresh.backup:
+  en: "Couldn't use the refresh rate backup."
+  pt-BR: "Não foi possível usar o backup da taxa de atualização."
+hardware.refresh.worker:
+  en: "Couldn't run the refresh rate preview."
+  pt-BR: "Não foi possível testar a taxa de atualização."
+hardware.refresh.restoreFailed:
+  en: "Couldn't restore the previous refresh rate. Set it in Windows Settings > System > Display > Advanced display."
+  pt-BR: "Não foi possível restaurar a taxa de atualização anterior. Ajuste no Windows em Configurações > Sistema > Tela > Tela avançada."
+hardware.display.refreshTitleNumbered:
+  en: "Refresh rate — %{name} (display %{number})"
+  pt-BR: "Taxa de atualização — %{name} (tela %{number})"
+
+# Additional read-only BIOS and hardware checks
+hardware.readings.modelManual:
+  en: "Open the support page for your exact board or laptop model. Use its firmware guide to find the setting if it is available."
+  pt-BR: "Abra a página de suporte do modelo exato da placa ou do notebook. Use o manual da BIOS para localizar a opção, se existir."
+hardware.readings.modulesTitle:
+  en: "Installed memory modules"
+  pt-BR: "Pentes de memória instalados"
+hardware.readings.mixed:
+  en: "The reported part numbers or capacities differ. Mixed modules can run at a lower common speed."
+  pt-BR: "Os códigos ou as capacidades informados são diferentes. Pentes misturados podem rodar a uma velocidade comum mais baixa."
+hardware.readings.matchingModules:
+  en: "Windows reports matching part numbers and capacities. Check the packaging to confirm they came from one kit."
+  pt-BR: "O Windows informa códigos e capacidades iguais. Confira a embalagem para saber se os pentes são do mesmo kit."
+hardware.readings.modulesUnknown:
+  en: "Windows did not report enough information to compare all modules."
+  pt-BR: "O Windows não informou dados suficientes para comparar todos os pentes."
+hardware.readings.checkModules:
+  en: "Compare the labels and the board or laptop's memory compatibility list. If you need to replace RAM, choose a matched kit."
+  pt-BR: "Compare as etiquetas e a lista de memórias compatíveis da placa ou do notebook. Se precisar trocar a RAM, escolha um kit com pentes iguais."
+hardware.readings.voltageTitle:
+  en: "Configured memory voltage"
+  pt-BR: "Tensão configurada da memória"
+hardware.readings.voltageReported:
+  en: "These are firmware-reported settings in millivolts. Compare them with the kit's profile if troubleshooting stability."
+  pt-BR: "São os valores em milivolts informados pela BIOS. Compare com o perfil do kit se houver instabilidade."
+hardware.readings.voltageUnknown:
+  en: "The BIOS did not report configured voltage for every module."
+  pt-BR: "A BIOS não informou a tensão configurada de todos os pentes."
+hardware.readings.voltageManual:
+  en: "Check the memory voltage in the BIOS, if shown, and compare with the kit's specification. Leave voltage on the supported profile or default."
+  pt-BR: "Confira a tensão da memória na BIOS, se aparecer, e compare com a ficha do kit. Mantenha o valor padrão ou o do perfil compatível."
+hardware.readings.slotsTitle:
+  en: "Memory slot placement"
+  pt-BR: "Posição dos pentes de memória"
+hardware.readings.slotsMatch:
+  en: "The reported slots match the board manual's placement for two modules."
+  pt-BR: "Os slots informados batem com a posição indicada pelo manual para dois pentes."
+hardware.readings.slotsMismatch:
+  en: "The board manual specifies A2 and B2 for two modules."
+  pt-BR: "O manual da placa indica A2 e B2 para dois pentes."
+hardware.readings.slotsUnknown:
+  en: "Correct placement depends on the exact board and its slot labels."
+  pt-BR: "A posição correta depende do modelo exato da placa e dos nomes dos slots."
+hardware.readings.slotsManual:
+  en: "Check the memory diagram in the board manual. Confirm the labels on the board before moving anything, then shut down and unplug the PC."
+  pt-BR: "Veja o diagrama de memória no manual. Confira os nomes na placa antes de mover os pentes, depois desligue o PC e tire da tomada."
+hardware.readings.slotsRecovery:
+  en: "If the PC fails to boot after memory training, turn it off, unplug it, and return the modules to their previous slots."
+  pt-BR: "Se o PC não iniciar após o treinamento da memória, desligue, tire da tomada e devolva os pentes aos slots anteriores."
+hardware.readings.coresTitle:
+  en: "CPU cores and threads"
+  pt-BR: "Núcleos e threads do processador"
+hardware.readings.coresManual:
+  en: "Compare Task Manager's CPU counts with the exact processor specification. Check BIOS core and SMT/Hyper-Threading settings, Windows boot limits, or VM configuration as applicable."
+  pt-BR: "Compare os números do Gerenciador de Tarefas com a ficha do processador. Confira núcleos e SMT/Hyper-Threading na BIOS, limites de inicialização do Windows ou a configuração da máquina virtual."
+hardware.readings.coresUnknown:
+  en: "Windows did not report usable counts for a single processor."
+  pt-BR: "O Windows não informou contagens válidas para um único processador."
+hardware.readings.coreCounts:
+  en: "%{cores} cores, %{threads} threads"
+  pt-BR: "%{cores} núcleos, %{threads} threads"
+hardware.readings.coreSpecUnknown:
+  en: "Windows reports these counts. Verify the expected counts for your exact CPU model."
+  pt-BR: "O Windows informa essas contagens. Confira os números previstos para o modelo exato do processador."
+hardware.readings.coreConflict:
+  en: "The reported counts exceed the model's published counts. Verify the CPU model and configuration."
+  pt-BR: "As contagens informadas passam das publicadas para o modelo. Confira o processador e a configuração."
+hardware.readings.coresMatch:
+  en: "The reported core and thread counts match the CPU specification."
+  pt-BR: "As contagens informadas batem com a ficha do processador."
+hardware.readings.coresFewer:
+  en: "Fewer cores than specified (%{expected}). Firmware settings or system limits can explain the difference."
+  pt-BR: "Menos núcleos que o previsto (%{expected}). Opções da BIOS ou limites do sistema podem explicar a diferença."
+hardware.readings.threadsFewer:
+  en: "Fewer threads than specified (%{expected}). SMT/Hyper-Threading or system limits can explain the difference."
+  pt-BR: "Menos threads que o previsto (%{expected}). O estado do SMT/Hyper-Threading ou limites do sistema podem explicar a diferença."
+hardware.readings.linkTitle:
+  en: "PCIe link (%{gpu})"
+  pt-BR: "Conexão PCIe (%{gpu})"
+hardware.readings.linkFull:
+  en: "The Windows reading matches the graphics card's reported maximum link."
+  pt-BR: "A leitura do Windows bate com o máximo informado pela placa de vídeo."
+hardware.readings.linkUnknown:
+  en: "Windows did not provide a complete, consistent link reading."
+  pt-BR: "O Windows não informou dados completos e consistentes da conexão."
+hardware.readings.linkNarrow:
+  en: "The reported link has fewer lanes than the card supports. Slot wiring, shared lanes, or the system design can explain it."
+  pt-BR: "A conexão informada tem menos pistas que a placa aceita. A ligação do slot, o compartilhamento de pistas ou o projeto do PC podem explicar isso."
+hardware.readings.linkSlower:
+  en: "The reported generation is below the card's maximum. Idle power saving or a platform limit can explain it."
+  pt-BR: "A geração informada está abaixo do máximo da placa. Economia de energia em repouso ou um limite da plataforma podem explicar isso."
+hardware.readings.linkManual:
+  en: "Check the board and card specifications for slot generation, lane count and sharing. Confirm the link under normal graphics load before acting."
+  pt-BR: "Confira a geração, a quantidade e o compartilhamento de pistas nas fichas da placa-mãe e da placa de vídeo. Verifique a conexão sob carga gráfica normal antes de agir."
+hardware.readings.linkLaptop:
+  en: "Check the laptop specification. The GPU's connection may be fixed by the laptop design."
+  pt-BR: "Confira a ficha do notebook. A conexão da GPU pode ser fixa de fábrica."
+hardware.readings.linkEndpoint:
+  en: "Card maximum reported by Windows: %{maximum}. The slot may support less."
+  pt-BR: "Máximo da placa informado pelo Windows: %{maximum}. O slot pode aceitar menos."
+hardware.readings.linkValue:
+  en: "Gen %{speed} ×%{width}"
+  pt-BR: "Geração %{speed} ×%{width}"
+hardware.readings.linkSpeed:
+  en: "Gen %{speed}"
+  pt-BR: "Geração %{speed}"
+hardware.readings.boostTitle:
+  en: "Precision Boost (Ryzen)"
+  pt-BR: "Precision Boost (Ryzen)"
+hardware.readings.boostSummary:
+  en: "Boost is on by default. Windows can't read the BIOS switch, but you can see it working."
+  pt-BR: "O boost vem ligado de fábrica. O Windows não lê a opção da BIOS, mas dá para ver funcionando."
+hardware.readings.boostAmd:
+  en: "Task Manager > Performance > CPU: while playing, Speed should go above Base speed. If it never does, check Precision Boost (Core Performance Boost) in your BIOS manual."
+  pt-BR: "Gerenciador de Tarefas > Desempenho > CPU: durante o jogo, a Velocidade deve passar da Velocidade base. Se nunca passar, procure Precision Boost (Core Performance Boost) no manual da BIOS."
+hardware.readings.x3dTitle:
+  en: "Ryzen X3D scheduling"
+  pt-BR: "Agendamento do Ryzen X3D"
+hardware.readings.x3dSummary:
+  en: "Preferred-core policy and parking depend on the BIOS, chipset driver and workload."
+  pt-BR: "A preferência de núcleos e o estacionamento dependem da BIOS, do driver do chipset e da carga."
+hardware.readings.x3dManual:
+  en: "Check AMD's chipset release notes for your CPU and the board manual for its preferred-core settings. Keep the default scheduling policy."
+  pt-BR: "Veja as notas do driver de chipset da AMD e o manual da placa para conferir a preferência de núcleos. Mantenha a política padrão de agendamento."
+hardware.readings.x3dDual:
+  en: "This model has separate cache and frequency chiplets. Check AMD's scheduling requirements before forcing a preference or changing core parking."
+  pt-BR: "Este modelo tem chiplets distintos para cache e frequência. Confira os requisitos de agendamento da AMD antes de forçar uma preferência ou mudar o estacionamento de núcleos."
+hardware.readings.ftpmTitle:
+  en: "AMD fTPM stutter fix"
+  pt-BR: "Correção de travadas do AMD fTPM"
+hardware.readings.ftpmSummary:
+  en: "AMD documented intermittent stutter on some older firmware. A BIOS version alone can't confirm the AGESA fix."
+  pt-BR: "A AMD documentou travadas em algumas BIOS antigas. Só a versão da BIOS não confirma a correção do AGESA."
+hardware.readings.ftpmManual:
+  en: "Check release notes for your exact board and revision for AGESA 1.2.0.7 or a newer included fix. Keep TPM enabled."
+  pt-BR: "Consulte as notas da versão para o modelo e a revisão exatos da placa e procure AGESA 1.2.0.7 ou uma correção posterior. Mantenha o TPM ligado."
+hardware.readings.microcodeTitle:
+  en: "Intel desktop stability update"
+  pt-BR: "Atualização de estabilidade da Intel"
+hardware.readings.microcodeSummary:
+  en: "Intel published microcode fixes for affected 13th and 14th Gen desktop CPUs. The loaded revision is unknown."
+  pt-BR: "A Intel publicou correções de microcódigo para CPUs desktop afetadas de 13ª e 14ª geração. A revisão em uso é desconhecida."
+hardware.readings.microcodeManual:
+  en: "Compare the installed BIOS version with the exact model's release notes. Look for Intel's 0x12F mitigation or a documented successor and keep Intel defaults."
+  pt-BR: "Compare a versão da BIOS instalada com as notas do modelo exato. Procure a correção 0x12F da Intel ou uma sucessora documentada e mantenha os padrões da Intel."
+hardware.readings.above4gTitle:
+  en: "Above 4G Decoding and CSM"
+  pt-BR: "Above 4G Decoding e CSM"
+hardware.readings.above4gSummary:
+  en: "Windows boot mode and Resizable BAR cannot confirm either firmware switch."
+  pt-BR: "O modo de inicialização do Windows e o Resizable BAR não confirmam o estado dessas opções da BIOS."
+hardware.readings.above4gManual:
+  en: "Check Above 4G Decoding and CSM separately in your model's manual. Before any boot-mode change, confirm UEFI boot and keep your recovery key. If Windows stops booting, restore the previous setting."
+  pt-BR: "Confira Above 4G Decoding e CSM separadamente no manual do modelo. Antes de mudar o modo de inicialização, confirme o boot UEFI e guarde a chave de recuperação. Se o Windows não iniciar, restaure a opção anterior."
+hardware.readings.igpuTitle:
+  en: "Integrated graphics use"
+  pt-BR: "Uso do vídeo integrado"
+hardware.readings.igpuSummary:
+  en: "The adapter list alone cannot tell which GPU renders a game. Hybrid laptops can use both GPUs."
+  pt-BR: "A lista de placas não identifica qual GPU renderiza o jogo. Notebooks híbridos podem usar as duas GPUs."
+hardware.readings.igpuManual:
+  en: "While playing, compare the game's GPU Engine in Task Manager with the adapters on the Performance tab. Check the display connection on a desktop."
+  pt-BR: "Durante o jogo, compare o mecanismo de GPU do processo no Gerenciador de Tarefas com as placas na aba Desempenho. Em desktops, confira onde o monitor está ligado."
+hardware.readings.dmaTitle:
+  en: "Kernel DMA Protection / IOMMU"
+  pt-BR: "Proteção DMA de Kernel / IOMMU"
+hardware.readings.dmaSummary:
+  en: "Windows protection depends on the IOMMU and other platform requirements. Check the Windows status if your anti-cheat asks for it."
+  pt-BR: "A proteção do Windows depende do IOMMU e de outros requisitos da plataforma. Confira o estado no Windows se o anti-cheat pedir."
+hardware.readings.dmaManual:
+  en: "Open System Information (msinfo32) and look for Kernel DMA Protection in System Summary."
+  pt-BR: "Abra Informações do Sistema (msinfo32) e procure Proteção DMA de Kernel no Resumo do Sistema."
+hardware.readings.dmaFirmware:
+  en: "If it shows Off, consult the model's documentation for IOMMU support (Intel VT-d or AMD-Vi). Keep existing security features enabled."
+  pt-BR: "Se estiver desativada, consulte o manual do modelo para conferir o suporte a IOMMU (Intel VT-d ou AMD-Vi). Mantenha as proteções atuais ligadas."
+hardware.readings.bootRecovery:
+  en: "Keep your recovery key before changing boot options. If Windows stops booting, restore the previous boot settings."
+  pt-BR: "Guarde a chave de recuperação antes de mudar opções de boot. Se o Windows não iniciar, restaure as opções anteriores."
+
+hardware.readings.linkIntel:
+  en: "Intel Arc cards show Windows their internal link, so the slot link can't be checked here."
+  pt-BR: "Placas Intel Arc mostram ao Windows a conexão interna delas, então não dá para conferir o slot por aqui."

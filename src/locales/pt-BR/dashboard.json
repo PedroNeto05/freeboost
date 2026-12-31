@@ -1,0 +1,79 @@
+{
+  "page": {
+    "title": "Painel"
+  },
+  "quick": {
+    "checking": "Verificando otimizações…",
+    "loadFailed": "Não foi possível verificar as otimizações.",
+    "allDone": "Os ajustes recomendados disponíveis já estão ativos.",
+    "pending_one": "{{count}} ajuste recomendado está desligado.",
+    "pending_other": "{{count}} ajustes recomendados estão desligados.",
+    "viewTweaks": "Ver ajustes",
+    "applying": "Aplicando…",
+    "optimizeNow": "Otimizar agora",
+    "active": "Ajustes ativos",
+    "activeCount": "<strong>{{active}}</strong> de {{total}}",
+    "confirm": {
+      "title_one": "Aplicar {{count}} ajuste recomendado?",
+      "title_other": "Aplicar {{count}} ajustes recomendados?",
+      "skipped_one": "{{count}} ajuste pode afetar programas instalados. Revise em Otimizações.",
+      "skipped_other": "{{count}} ajustes podem afetar programas instalados. Revise em Otimizações.",
+      "description": "Para desfazer, use Otimizações ou Restauração."
+    },
+    "toast": {
+      "success_one": "{{count}} ajuste aplicado.",
+      "success_other": "{{count}} ajustes aplicados.",
+      "applied_zero": "Nenhum ajuste aplicado",
+      "applied_one": "{{count}} ajuste aplicado",
+      "applied_other": "{{count}} ajustes aplicados",
+      "partial": "{{applied}}, {{failed}} com falha.",
+      "restart": "Reinicie o PC para concluir.",
+      "more": "…e mais {{count}}.",
+      "failed": "Não foi possível aplicar os ajustes"
+    },
+    "review": "Há ajustes recomendados para revisar.",
+    "antiCheatNote": "O FreeBoost não mexe em anti-cheats.",
+    "previewMore": "+{{remaining}}"
+  },
+  "shortcuts": {
+    "title": "Atalhos",
+    "profiles": "Conjuntos de ajustes.",
+    "cleanup": "Arquivos temporários e caches.",
+    "deepscan": "Encontre arquivos antigos e sobras de programas.",
+    "hardware": "Memória, placa de vídeo e monitor.",
+    "improvements_one": "{{count}} melhoria possível",
+    "improvements_other": "{{count}} melhorias possíveis",
+    "allGood": "Tudo certo",
+    "reclaimable": "{{size}} para liberar"
+  },
+  "usage": {
+    "title": "Uso do PC",
+    "cpu": "Processador",
+    "cpuHint": "{{cores}} núcleos · {{threads}} threads",
+    "memory": "Memória",
+    "memoryHint": "{{used}} de {{total}}",
+    "uptime": "Ligado há",
+    "processes_one": "{{count}} processo aberto",
+    "processes_other": "{{count}} processos abertos"
+  },
+  "pc": {
+    "title": "Seu PC",
+    "os": "Sistema",
+    "cpu": "Processador",
+    "gpu_one": "Placa de vídeo",
+    "gpu_other": "Placas de vídeo",
+    "ram": "Memória RAM",
+    "hostname": "Nome do PC",
+    "dualboot": "Outros sistemas instalados",
+    "none": "Nenhum"
+  },
+  "storage": {
+    "title": "Armazenamento",
+    "free": "{{free}} livres de {{total}}",
+    "empty": "Nenhuma unidade encontrada",
+    "kind": {
+      "ssd": "SSD",
+      "hdd": "HD"
+    }
+  }
+}

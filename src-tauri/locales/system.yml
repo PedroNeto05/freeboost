@@ -1,0 +1,40 @@
+# Backend texts of src-tauri/src/system.rs, dualboot.rs and util/ (Dashboard info, elevation, dual boot). Format and rules: docs/i18n.md.
+# Every key in this file starts with "system.".
+_version: 2
+
+system.collectFailed:
+  en: "Couldn't collect system information: %{error}"
+  pt-BR: "Falha ao coletar informações do sistema: %{error}"
+system.readFailed:
+  en: "Couldn't read system information: %{error}"
+  pt-BR: "Falha ao ler informações do sistema: %{error}"
+system.stateCorrupted:
+  en: System state corrupted
+  pt-BR: Estado do sistema corrompido
+system.monitorFailed:
+  en: "Couldn't start the system monitor: %{error}"
+  pt-BR: "Falha ao iniciar monitor do sistema: %{error}"
+system.relaunchFailed:
+  en: "Couldn't relaunch as administrator: %{error}"
+  pt-BR: "Falha ao reabrir como administrador: %{error}"
+system.elevationCancelled:
+  en: Permission request canceled. FreeBoost is still running without administrator access.
+  pt-BR: Permissão cancelada. O FreeBoost continua aberto sem acesso de administrador.
+system.elevationFailed:
+  en: "Couldn't relaunch as administrator (code %{code})."
+  pt-BR: "Não foi possível reabrir como administrador (código %{code})."
+system.unknownCpu:
+  en: Unknown processor
+  pt-BR: Processador desconhecido
+system.localDisk:
+  en: Local Disk
+  pt-BR: Disco Local
+system.dualboot.disk:
+  en: Disk %{number}
+  pt-BR: Disco %{number}
+system.dualboot.diskNamed:
+  en: Disk %{number} (%{name})
+  pt-BR: Disco %{number} (%{name})
+system.dualboot.listJoin:
+  en: "%{rest} and %{last}"
+  pt-BR: "%{rest} e %{last}"

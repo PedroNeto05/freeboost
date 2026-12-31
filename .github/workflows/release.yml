@@ -1,0 +1,110 @@
+name: Release
+
+# Gera o instalador NSIS e cria um Release em rascunho no GitHub (revise e publique à mão).
+# O instalador usa a assinatura do updater do Tauri, sem Authenticode.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Conferir tag, versões e notas
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.release.outputs.tag }}
+      notes: ${{ steps.release.outputs.notes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+
+      - id: release
+        run: node scripts/release.mjs prepare
+
+  checks:
+    name: Checagens
+    needs: prepare
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    name: Instalador Windows
+    needs: [prepare, checks]
+    runs-on: windows-latest
+    outputs:
+      release-id: ${{ steps.tauri.outputs.releaseId }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Preparar cache do Cargo para a checagem de licenças
+        working-directory: src-tauri
+        run: cargo fetch --locked --target x86_64-pc-windows-msvc
+
+      - uses: tauri-apps/tauri-action@v1
+        id: tauri
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          args: --target x86_64-pc-windows-msvc -- --locked
+          tagName: ${{ needs.prepare.outputs.tag }}
+          releaseName: FreeBoost ${{ needs.prepare.outputs.tag }}
+          releaseBody: ${{ needs.prepare.outputs.notes }}
+          releaseDraft: true
+          prerelease: false
+          uploadUpdaterJson: true
+          updaterJsonPreferNsis: true
+
+  verify:
+    name: Conferir instalador, assinatura e notas no rascunho
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+
+      - name: Instalar o Minisign
+        run: sudo apt-get update && sudo apt-get install -y minisign
+
+      - name: Validar o rascunho
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_ID: ${{ needs.release.outputs.release-id }}
+        run: node scripts/release.mjs verify

@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "desktop-capability",
+  "description": "Atualização automática via GitHub Releases: checar, baixar/instalar e reiniciar o app.",
+  "platforms": ["windows"],
+  "windows": ["main"],
+  "permissions": ["updater:allow-check", "updater:allow-download-and-install", "process:allow-restart"]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "Deep Scan",
+  "description": "Find old files and leftovers from uninstalled programs.",
+  "newScan": "New scan",
+  "idle": {
+    "title": "PC scan",
+    "description": "The scan may take a few minutes.",
+    "start": "Start scan",
+    "checked": {
+      "title": "What the scan looks for",
+      "unused": {
+        "title": "Old files and caches",
+        "description": "Old installers, logs, error reports and caches."
+      },
+      "registry": {
+        "title": "Orphaned registry entries",
+        "description": "Entries left by uninstalled programs. FreeBoost backs them up before deletion."
+      },
+      "orphanFolders": {
+        "title": "Orphaned program folders",
+        "description": "Folders left by uninstalled programs. Removed folders go to the Recycle Bin."
+      }
+    }
+  },
+  "scanning": {
+    "label": "Scanning",
+    "preparing": "Preparing the scan…",
+    "progress": "Scan progress",
+    "cancelling": "Cancelling…",
+    "cancellingLabel": "Cancelling",
+    "filesScanned": "Files scanned",
+    "foundSoFar": "Found so far",
+    "phases": {
+      "registry": "Scanning the registry…",
+      "done": "Done"
+    }
+  },
+  "results": {
+    "emptyTitle": "No items found",
+    "emptyDescription": "Scan completed in {{duration}}.",
+    "found": "Found",
+    "items": "Items",
+    "duration": "Duration",
+    "title": "Results",
+    "description": "Open a group to review its items."
+  },
+  "footer": {
+    "selected_one": "<strong>{{size}}</strong> in {{count, number}} selected item",
+    "selected_other": "<strong>{{size}}</strong> in {{count, number}} selected items",
+    "clean": "Clean selected",
+    "cleaning": "Cleaning…",
+    "cleaningLabel": "Cleaning"
+  },
+  "confirm": {
+    "title": "Delete selected items?",
+    "description": "Registry entries are saved as .reg backups you can recover in Restore. Old installers go to the Recycle Bin. Other files are permanently deleted.",
+    "deleteSize": "Delete {{size}}",
+    "deleteItems_one": "Delete {{count, number}} item",
+    "deleteItems_other": "Delete {{count, number}} items"
+  },
+  "orphanConfirm": {
+    "title": "Move folders to the Recycle Bin?",
+    "description": "These folders may contain settings or saved data. Clear the ones you want to keep. You can recover removed folders from the Recycle Bin.",
+    "action": "Move to Recycle Bin"
+  },
+  "group": {
+    "selectAll": "Select the whole {{name}} group",
+    "registry": "Registry",
+    "review": "Review before deleting",
+    "items_one": "{{count, number}} item",
+    "items_other": "{{count, number}} items",
+    "partial_one": "{{partial}} of {{count, number}} item",
+    "partial_other": "{{partial}} of {{count, number}} items",
+    "backupNote": "A .reg backup is made before removing (restorable from Restore).",
+    "recycleNote": "Removed folders go to the Recycle Bin.",
+    "noItems": "Nothing to show.",
+    "showing": "Showing the {{shown}} largest of {{total}}. Check the whole group to include them all.",
+    "truncated": "The scan included only the {{total}} largest items. Scan again after cleanup to find the rest.",
+    "listLabel": "Items in {{name}}"
+  },
+  "item": {
+    "select": "Select {{path}}"
+  },
+  "done": {
+    "title": "Cleanup complete",
+    "freed": "<strong>{{size}}</strong> freed",
+    "recycled": "<strong>{{size}}</strong> moved to the Recycle Bin",
+    "removed_one": "{{count, number}} item removed",
+    "removed_other": "{{count, number}} items removed",
+    "skipped_one": "{{count, number}} item skipped",
+    "skipped_other": "{{count, number}} items skipped",
+    "skippedNote": "Skipped items may be in use, need administrator access or have changed since the scan.",
+    "moreWarnings_one": "and {{count, number}} more warning",
+    "moreWarnings_other": "and {{count, number}} more warnings"
+  },
+  "toast": {
+    "scanFailed": "Deep Scan failed",
+    "cancelFailed": "Couldn't cancel",
+    "cleanFailed": "Cleanup failed",
+    "freed": "{{size}} freed",
+    "recycled": "{{size}} moved to the Recycle Bin",
+    "onlyListed": {
+      "title": "Only the listed items stay checked",
+      "description_one": "{{count, number}} item in this group that isn't in the list was left out. Check the whole group again to include everything.",
+      "description_other": "{{count, number}} items in this group that aren't in the list were left out. Check the whole group again to include everything."
+    }
+  },
+  "groups": {
+    "temp": {
+      "name": "Temporary files",
+      "description": "User and Windows temporary files older than 1 day. Files in use are skipped.",
+      "reason": "Temporary file",
+      "phase": "Scanning temporary files…"
+    },
+    "browser_cache": {
+      "name": "Browser cache",
+      "description": "Clears temporary browser files. Keeps profiles, passwords, cookies, and history.",
+      "reason": "Browser cache",
+      "phase": "Scanning browser caches…"
+    },
+    "app_cache": {
+      "name": "App cache",
+      "description": "Cache from Discord, Spotify, Teams, Slack and VS Code. It's rebuilt automatically.",
+      "reason": "App cache",
+      "phase": "Scanning app caches…"
+    },
+    "shader_cache": {
+      "name": "DirectX, NVIDIA and AMD shader cache",
+      "description": "Games rebuild these caches, so the first match may stutter. Skipped while a game is open.",
+      "reason": "Shader cache (rebuilt automatically)",
+      "phase": "Scanning shader caches…"
+    },
+    "crash_dumps": {
+      "name": "Memory dumps and error reports",
+      "description": "Files used to investigate crashes and blue screens.",
+      "reason": "Memory dump / error report",
+      "phase": "Scanning memory dumps and error reports…"
+    },
+    "wu_leftovers": {
+      "name": "Windows Update leftovers",
+      "description": "Windows downloads removed updates again if needed. Cleanup skips this group while an update is waiting for a restart.",
+      "reason": "Windows Update download",
+      "phase": "Scanning Windows Update leftovers…"
+    },
+    "old_temp": {
+      "name": "Old temporary files in AppData",
+      "description": "Temporary app files unchanged for over 30 days.",
+      "reason": "Temporary file unused for over 30 days",
+      "phase": "Looking for old temporary files in AppData…"
+    },
+    "old_logs": {
+      "name": "Old Windows logs",
+      "description": "Windows activity logs older than 14 days.",
+      "reason": "Log older than 14 days",
+      "phase": "Scanning Windows logs…"
+    },
+    "old_installers": {
+      "name": "Old installers in Downloads",
+      "description": ".exe and .msi files in the Downloads folder downloaded more than 90 days ago. They go to the Recycle Bin, so you can get them back if you change your mind.",
+      "reason": "Installer downloaded more than 90 days ago",
+      "phase": "Scanning old installers in Downloads…"
+    },
+    "orphan_folders": {
+      "name": "Orphaned program folders",
+      "description": "Unused folders unchanged for over 30 days. They may contain data or settings.",
+      "phase": "Looking for orphaned program folders…"
+    },
+    "reg_uninstall": {
+      "name": "Registry: uninstalled programs",
+      "description": "\"Programs and Features\" entries whose files are no longer on disk."
+    },
+    "reg_muicache": {
+      "name": "Registry: Names of uninstalled programs",
+      "description": "Program names saved by Explorer whose executables no longer exist."
+    },
+    "reg_run": {
+      "name": "Registry: broken startup items",
+      "description": "Startup items (Run) that point to files that don't exist."
+    },
+    "reg_app_paths": {
+      "name": "Registry: Invalid program paths",
+      "description": "Run shortcuts (App Paths) for executables that no longer exist."
+    },
+    "reg_shared_dlls": {
+      "name": "Registry: missing shared DLLs",
+      "description": "Shared DLL counters (SharedDLLs) for files that no longer exist."
+    }
+  },
+  "reasons": {
+    "orphanFolder": "No use detected.",
+    "orphanFolderNeedsAdmin": "No use detected. Administrator access is required to remove it.",
+    "programUninstalled": "Program is no longer installed: {{program}} (missing: {{path}})",
+    "missingExecutable": "Executable no longer exists: {{path}}",
+    "brokenStartup": "Startup item points to a missing file: {{path}}",
+    "missingSharedFile": "Shared file no longer exists: {{path}}"
+  }
+}

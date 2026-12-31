@@ -1,0 +1,588 @@
+{
+  "title": "Jogos",
+  "tabs": {
+    "all": "Todos os jogos"
+  },
+  "latency": {
+    "title": "Tela e latência",
+    "display": {
+      "title": "Taxa de atualização do monitor",
+      "current": "Atual: {{current}}",
+      "recommended": "Atual: {{current}} · Recomendada: {{recommended}}",
+      "manual": "No Windows, abra Configurações › Sistema › Tela › Tela avançada."
+    },
+    "windowed": {
+      "title": "Otimizações para jogos em janela",
+      "description": "Pode reduzir a latência em jogos DirectX 10/11 compatíveis, em janela ou sem borda. Reinicie o jogo após mudar.",
+      "requiresVersion": "Requer Windows 11 22H2 ou mais recente e um jogo DirectX 10/11 compatível.",
+      "review": "Revisar ajuste"
+    },
+    "reflex": {
+      "title": "NVIDIA Reflex",
+      "description": "Ative nas opções de vídeo dos jogos compatíveis. Requer uma GeForce com suporte ao Reflex."
+    },
+    "vsync": {
+      "title": "V-Sync",
+      "description": "Desativar o V-Sync no jogo pode reduzir a latência. Reative se o corte na imagem incomodar."
+    }
+  },
+  "inGame": {
+    "title": "Ajustes no jogo"
+  },
+  "base": {
+    "title": "Energia e prioridade",
+    "review": "Revisar perfil",
+    "activate": "Revisar ajustes",
+    "profileName": "Energia e prioridade para jogos"
+  },
+  "list": {
+    "title": "Seus jogos",
+    "none": "Nenhum outro jogo encontrado.",
+    "subtitle": "{{launcher}} · Perfil {{profile}}",
+    "anyGame": "Qualquer outro jogo"
+  },
+  "cs2": {
+    "experimental": "Experimental",
+    "tabs": {
+      "video": "Vídeo",
+      "windows": "Windows",
+      "latency": "Latência",
+      "inGame": "Opções de arranque",
+      "setup": "Mira e HUD"
+    },
+    "notInstalled": {
+      "title": "O CS2 não está instalado",
+      "description": "Instale pela Steam para usar os perfis de vídeo e o benchmark."
+    },
+    "base": {
+      "profileName": "Energia e prioridade para o CS2"
+    },
+    "latency": {
+      "title": "Ajustes no CS2",
+      "reflex": "Ative em Configurações › Vídeo › Vídeo avançado.",
+      "reflexMissing": "Sua placa de vídeo não oferece suporte ao Reflex.",
+      "vsync": "Desativar o V-Sync pode reduzir a latência, mas pode causar cortes na imagem. Com G-SYNC, a Valve recomenda ativar V-Sync e Reflex para evitar cortes.",
+      "antiLag": {
+        "title": "AMD Radeon Anti-Lag 2.0",
+        "description": "Ative em Configurações › Vídeo › Vídeo avançado. Requer placa e driver compatíveis.",
+        "missing": "Sua placa de vídeo não oferece suporte ao Anti-Lag 2.0."
+      },
+      "gpuLimit": "Reflex e Anti-Lag ajudam mais quando a placa de vídeo está no limite."
+    },
+    "windowsTitle": "Windows para o CS2"
+  },
+  "valorant": {
+    "windowsTitle": "Windows para o VALORANT"
+  },
+  "row": {
+    "profile": "Perfil {{profile}}",
+    "optimized": "Otimizado",
+    "tips": "Dicas e comandos de console",
+    "optimize": "Otimizar",
+    "tipsIntro": "Ajuste no jogo em {{path}}.",
+    "copy": "Copiar",
+    "copied": "Copiado: {{text}}",
+    "copyFailed": "Não foi possível copiar. Selecione o comando e use Ctrl+C."
+  },
+  "tips": {
+    "cs2": {
+      "settingsPath": "Configurações › Vídeo › Vídeo avançado",
+      "consoleHint": "Ative em Configurações › Jogo › Habilitar console do desenvolvedor e abra com a tecla ~. Para ver FPS, use Configurações › Jogo › Telemetria.",
+      "settings": {
+        "displayMode": {
+          "name": "Modo de exibição",
+          "value": "Tela cheia",
+          "why": "No Windows 11, você também pode testar o modo sem borda com as otimizações para jogos em janela ativadas."
+        },
+        "playerContrast": {
+          "name": "Realçar contraste dos jogadores",
+          "value": "Ativado",
+          "why": "Facilita ver os jogadores no cenário."
+        },
+        "vsync": {
+          "name": "Aguardar sincronização vertical",
+          "value": "Desativado para menor latência",
+          "why": "Desativar o V-Sync pode reduzir a latência, mas pode causar cortes na imagem. Com G-SYNC, a Valve recomenda ativar V-Sync e Reflex para evitar cortes."
+        },
+        "reflex": {
+          "name": "NVIDIA Reflex",
+          "value": "Ativado",
+          "why": "Em placas GeForce compatíveis, ajuda mais quando a GPU está no limite."
+        },
+        "antiAliasing": {
+          "name": "Modo de antisserrilhado",
+          "value": "MSAA 4x",
+          "why": "MSAA 4x suaviza as bordas e pesa menos que 8x. Se o FPS estiver baixo, teste a opção Nenhum."
+        },
+        "shadowQuality": {
+          "name": "Qualidade global das sombras",
+          "value": "Alta",
+          "why": "Sombras mostram jogadores atrás de quinas."
+        },
+        "dynamicShadows": {
+          "name": "Sombras dinâmicas",
+          "value": "Todas",
+          "why": "Com \"Só do sol\" você perde sombras de jogadores vindas de outras luzes."
+        },
+        "textureDetail": {
+          "name": "Detalhe de modelos e texturas",
+          "value": "Baixo",
+          "why": "Pouca diferença na imagem e menos uso de memória de vídeo."
+        },
+        "textureFiltering": {
+          "name": "Filtragem de texturas",
+          "value": "Bilinear",
+          "why": "A mais leve. Se sobrar FPS, Anisotrópica 4x."
+        },
+        "shaderDetail": {
+          "name": "Detalhe de shaders",
+          "value": "Baixo",
+          "why": "Menos efeitos de iluminação, mais FPS."
+        },
+        "particleDetail": {
+          "name": "Detalhe de partículas",
+          "value": "Baixo",
+          "why": "Reduz partículas de explosões e impactos. A fumaça das granadas fica igual."
+        },
+        "ambientOcclusion": {
+          "name": "Oclusão de ambiente",
+          "value": "Média",
+          "why": "Se o FPS estiver baixo, teste desativar."
+        },
+        "hdr": {
+          "name": "High Dynamic Range",
+          "value": "Qualidade"
+        },
+        "fsr": {
+          "name": "FidelityFX Super Resolution",
+          "value": "Desativado (maior qualidade)",
+          "why": "Ativar pode aumentar o FPS e deixar jogadores distantes menos nítidos."
+        }
+      },
+      "commands": {
+        "maxFps": "Limite padrão dos perfis de vídeo do FreeBoost."
+      }
+    }
+  },
+  "launchOptions": {
+    "title": "Opções de arranque",
+    "optionsGroupLabel": "Opções de arranque do CS2",
+    "groups": {
+      "recommended": "Recomendadas",
+      "screen": "Tela",
+      "performance": "Sistema e desempenho",
+      "game": "Jogo",
+      "security": "Segurança"
+    },
+    "screenPriority": "O que você definir aqui vale mais que os ajustes do jogo e que o perfil de vídeo do FreeBoost.",
+    "infoButton": "Riscos e efeitos de {{name}}",
+    "copyOption": "Copiar só {{name}}",
+    "copiedOption": "Copiado: {{text}}",
+    "languagePlaceholder": "Escolha o idioma",
+    "example": "ex.: {{value}}",
+    "cfgExample": "minha_cfg",
+    "hints": {
+      "pair": "Marque -w e -h juntos: um só pode não mudar a resolução.",
+      "noborder": "-noborder precisa de -windowed (ou -sw). Marque um deles."
+    },
+    "outputLabel": "Texto para colar na Steam",
+    "emptyOutput": "Marque uma opção com valor válido.",
+    "missingValues": "Falta preencher: {{names}}",
+    "invalidValues": "Corrija o valor de: {{names}}",
+    "copyButton": "Copiar",
+    "copied": "Opções de arranque copiadas.",
+    "copyFailed": "Não foi possível copiar. Selecione o texto acima e pressione Ctrl+C.",
+    "stepsTitle": "Onde colar na Steam",
+    "steps": {
+      "one": "Abra a Steam e vá até a Biblioteca.",
+      "two": "Clique com o botão direito em Counter-Strike 2 e escolha Propriedades.",
+      "three": "Em Geral, encontre Opções de inicialização.",
+      "four": "Cole o texto no lugar do atual, mantendo as opções que quiser. Remova opções duplicadas."
+    },
+    "validation": {
+      "required": "Preencha o valor.",
+      "requiredLanguage": "Escolha um idioma.",
+      "invalidNumber": "Digite um número inteiro usando só algarismos.",
+      "outOfRange": "Use um número de {{min}} a {{max}}.",
+      "invalidCfgName": "Use até 60 letras de A a Z, números, hífens ou sublinhados. Comece com uma letra ou número. O final .cfg é opcional.",
+      "invalidMap": "Use só letras, números e sublinhados, como de_dust2.",
+      "invalidAddress": "Use o endereço e a porta, como 192.168.0.10:27015."
+    },
+    "items": {
+      "fpsMax": {
+        "description": "Limite de FPS ao abrir o CS2. Vale acima do perfil de vídeo.",
+        "valueLabel": "Limite de FPS",
+        "note": "Com 0, o CS2 abre sem limite de FPS toda vez, mesmo com um perfil de vídeo aplicado."
+      },
+      "console": {
+        "description": "Ativa o console de desenvolvedor ao abrir o jogo."
+      },
+      "exec": {
+        "description": "Executa uma CFG de game/csgo/cfg ao abrir o CS2. Use uma CFG sua, pois ela pode substituir ajustes do jogo.",
+        "valueLabel": "Nome do arquivo de configuração"
+      },
+      "fullscreen": {
+        "description": "Abre o CS2 em tela cheia. Não vai junto com -windowed."
+      },
+      "windowed": {
+        "description": "Abre o CS2 em janela. Não vai junto com -fullscreen."
+      },
+      "sw": {
+        "description": "Abre o CS2 em janela (nome curto).",
+        "note": "Há relatos de que faz o mesmo que -windowed. Use só um dos dois."
+      },
+      "noborder": {
+        "description": "Tira a borda da janela.",
+        "note": "O efeito ainda não foi confirmado em testes recentes."
+      },
+      "width": {
+        "description": "Largura da imagem em pixels.",
+        "valueLabel": "Largura em pixels"
+      },
+      "height": {
+        "description": "Altura da imagem em pixels.",
+        "valueLabel": "Altura em pixels"
+      },
+      "x": {
+        "description": "Distância da janela até a borda esquerda da tela, em pixels.",
+        "valueLabel": "Posição horizontal",
+        "note": "Só move o jogo em janela. Não há teste recente que confirme o efeito."
+      },
+      "y": {
+        "description": "Distância da janela até o topo da tela, em pixels.",
+        "valueLabel": "Posição vertical",
+        "note": "Só move o jogo em janela. Não há teste recente que confirme o efeito."
+      },
+      "freq": {
+        "description": "Frequência do monitor, em Hz.",
+        "valueLabel": "Taxa de atualização (Hz) de -freq",
+        "note": "-refresh é outro nome para a mesma opção. Use só um. Há relatos de o CS2 ignorar."
+      },
+      "refresh": {
+        "description": "Frequência do monitor, em Hz (outro nome).",
+        "valueLabel": "Taxa de atualização (Hz) de -refresh",
+        "note": "-freq é outro nome para a mesma opção. Use só um. Há relatos de o CS2 ignorar."
+      },
+      "displayIndex": {
+        "description": "Escolhe em qual monitor o jogo abre (0 é o primeiro).",
+        "valueLabel": "Número do monitor",
+        "note": "Só há relatos de jogadores, e o número pode não ser o mesmo que o Windows mostra."
+      },
+      "vulkan": {
+        "description": "Desenha o jogo com Vulkan em vez de DirectX 11.",
+        "note": "Há relatos de que em alguns PCs o FPS cai. Teste e, se piorar, desmarque."
+      },
+      "dx11": {
+        "description": "Desenha o jogo com DirectX 11.",
+        "note": "Há relatos de que o CS2 no Windows já usa DirectX 11, então não mudaria nada."
+      },
+      "high": {
+        "description": "Aumenta a prioridade do CS2 no Windows.",
+        "note": "O CS2 passa na frente dos outros programas. Há relatos de travadas no Discord, na música ou na gravação, e o ganho de FPS não foi comprovado."
+      },
+      "threads": {
+        "description": "Define quantas threads (núcleos lógicos) do processador o CS2 usa.",
+        "valueLabel": "Número de threads",
+        "note": "Há relatos de que o jogo já escolhe sozinho. Um número errado pode baixar o FPS ou causar travadas, e o ganho não foi comprovado."
+      },
+      "mainThreadPriority": {
+        "description": "Muda a prioridade da tarefa principal do jogo (0 a 2).",
+        "valueLabel": "Nível de prioridade",
+        "note": "Um teste publicado em 2026 mediu um pouco menos de FPS com o valor 2. Não há prova de ganho."
+      },
+      "noreflex": {
+        "description": "Desativa o NVIDIA Reflex.",
+        "note": "Sem o Reflex, o atraso entre o mouse e a tela pode aumentar. Não há prova de que ajude."
+      },
+      "language": {
+        "description": "Define o idioma do jogo.",
+        "valueLabel": "Idioma do jogo",
+        "note": "Há poucos relatos de que esta opção funcione. Se o idioma não mudar, veja as propriedades do jogo na Steam."
+      },
+      "condebug": {
+        "description": "Grava o console num arquivo de texto.",
+        "note": "O arquivo game/csgo/console.log cresce a cada partida e pode guardar o chat."
+      },
+      "novid": {
+        "description": "Pula o vídeo de abertura.",
+        "note": "Não há prova de efeito no CS2: há relatos de que deixou de funcionar em 2024."
+      },
+      "joy": {
+        "description": "Volta a aceitar controle (joystick).",
+        "note": "A Valve informa que controle não é um recurso oficialmente suportado no CS2."
+      },
+      "nojoy": {
+        "description": "Desativa controle (joystick).",
+        "note": "A Valve informa que o CS2 ignora controles por padrão desde maio de 2024, então esta opção não deve mudar nada."
+      },
+      "autoconfig": {
+        "description": "Volta as configurações de vídeo ao padrão.",
+        "note": "Há relatos de que volta o vídeo ao padrão a cada abertura enquanto estiver na Steam. Use uma vez e apague."
+      },
+      "map": {
+        "description": "Abre o jogo direto num mapa, offline. Não vai junto com +connect.",
+        "valueLabel": "Nome do mapa",
+        "note": "Enquanto estiver na Steam, o jogo tenta abrir o mapa a cada abertura. Tire quando não quiser mais."
+      },
+      "connect": {
+        "description": "Entra num servidor assim que o jogo abre.",
+        "valueLabel": "Endereço do servidor",
+        "note": "O jogo tenta entrar nesse servidor toda vez que abre. Use só um endereço de confiança."
+      },
+      "worldwide": {
+        "description": "Abre a versão mundial do CS2.",
+        "note": "É para quem está na China: pula a escolha entre a versão mundial e a chinesa."
+      },
+      "perfectworld": {
+        "description": "Abre a versão chinesa (Perfect World).",
+        "note": "Há relatos de que a versão chinesa usa outros servidores e pede cadastro com telefone da China."
+      },
+      "allowThirdParty": {
+        "description": "Deixa outros programas, como alguns de gravação, agirem dentro do jogo.",
+        "note": "Desliga o Modo Confiável. Há relatos de que isso pode baixar seu Fator de Confiança, o que leva a partidas piores."
+      },
+      "workshopFilter": {
+        "description": "Libera mais comandos para mapas da Oficina.",
+        "note": "Desde janeiro de 2026, a Valve limita os comandos que os mapas da Oficina podem usar. Sem o limite, um mapa mal-intencionado poderia mudar suas configurações."
+      },
+      "insecure": {
+        "description": "Abre o jogo sem o VAC, para testes offline.",
+        "note": "Desliga o VAC. Você não consegue jogar em servidores protegidos, como o matchmaking."
+      }
+    },
+    "autoexec": {
+      "create": "Criar o arquivo autoexec.cfg",
+      "createHint": "O CS2 carrega o arquivo ao abrir.",
+      "cfgFound": "{{name}}.cfg encontrado na pasta cfg.",
+      "cfgNotFound": "{{name}}.cfg não está na pasta game/csgo/cfg.",
+      "unbindall": "Sua CFG usa unbindall. Na próxima vez que o CS2 abrir, as teclas da CFG substituem as que você mudar no menu.",
+      "notInstalled": "A pasta cfg do CS2 não foi encontrada neste PC.",
+      "missing": "Ainda não existe um autoexec.cfg.",
+      "exists": "Seu autoexec.cfg continua, com backup e um bloco novo no fim.",
+      "runs": "O autoexec.cfg já executa {{name}}.cfg.",
+      "createdByApp": "autoexec.cfg criado pelo FreeBoost.",
+      "addedByApp": "O FreeBoost acrescentou um bloco no seu autoexec.cfg.",
+      "blockRuns": "Hoje o bloco do FreeBoost executa {{name}}.cfg.",
+      "damaged": "O bloco do FreeBoost no autoexec.cfg foi editado à mão. Corrija ou apague o bloco num editor de texto.",
+      "unsupported": "O FreeBoost não consegue mudar este autoexec.cfg (é um atalho, grande demais ou salvo em UTF-16).",
+      "selfName": "O autoexec não pode executar a si mesmo. Digite o nome da sua CFG.",
+      "loop": "{{name}}.cfg e autoexec.cfg ficariam chamando um ao outro. Remova a chamada ao autoexec da sua CFG.",
+      "createButton": "Criar autoexec.cfg",
+      "addButton": "Adicionar ao meu autoexec.cfg",
+      "updateButton": "Atualizar autoexec.cfg",
+      "undoButton": "Desfazer",
+      "checkAgain": "Verificar de novo",
+      "saved": "autoexec.cfg salvo. Cole a nova linha na Steam.",
+      "undone": "Desfeito. Se a Steam ainda tem +exec autoexec, cole a nova linha."
+    }
+  },
+  "cfgFile": {
+    "import": {
+      "pick": "Clique ou arraste um arquivo .cfg para importar",
+      "pickOnly": "Clique para importar um arquivo .cfg",
+      "dropHere": "Solte para importar",
+      "replace": "Trocar a CFG {{name}}",
+      "confirm": {
+        "title": "Trocar a CFG?",
+        "description": "As mudanças feitas na tela serão descartadas ao importar {{name}}.",
+        "cancel": "Cancelar",
+        "action": "Trocar",
+        "removeTitle": "Remover a CFG?",
+        "removeDescription": "As mudanças feitas na tela serão descartadas.",
+        "removeAction": "Remover"
+      },
+      "none": "Prévia com os padrões do jogo.",
+      "remove": "Remover arquivo",
+      "found_zero": "Nenhuma opção desta tela encontrada",
+      "found_one": "{{count}} opção desta tela",
+      "found_other": "{{count}} opções desta tela",
+      "kept_one": "{{count}} outra linha mantida",
+      "kept_other": "{{count}} outras linhas mantidas",
+      "missing_one": "{{count}} ausente usa o padrão do jogo",
+      "missing_other": "{{count}} ausentes usam o padrão do jogo",
+      "errors": {
+        "notCfg": "Escolha um arquivo terminado em .cfg.",
+        "tooLarge": "Escolha uma CFG de até 1 MB.",
+        "utf16": "Esse arquivo está salvo em UTF-16. Abra no Bloco de Notas, salve como UTF-8 e importe de novo.",
+        "binary": "Escolha uma CFG em texto simples.",
+        "readFailed": "Não foi possível ler a CFG. Tente abrir o arquivo no Bloco de Notas.",
+        "oneFile": "Solte só um arquivo .cfg."
+      }
+    },
+    "notices": {
+      "invalidValue": "{{name}} tem o valor “{{raw}}”, que a prévia não consegue mostrar. A exportação mantém o valor se você não o alterar.",
+      "exec": "O arquivo também executa “{{file}}”, que pode substituir estes ajustes: {{settings}}.",
+      "bind": "Uma tecla pode mudar {{name}} quando você a pressiona.",
+      "alias": "Um comando da CFG pode mudar {{name}} quando executado.",
+      "legacy_one": "Nome antigo não lido: {{names}}. A prévia usa o padrão do jogo.",
+      "legacy_other": "Nomes antigos não lidos: {{names}}. A prévia usa o padrão do jogo.",
+      "ignoredValue": "{{name}}: o CS2 ignora a linha com \"{{raw}}\", porque só aceita número inteiro aqui. A linha fica como está."
+    },
+    "export": {
+      "button": "Exportar CFG",
+      "title": "Exportar nova CFG",
+      "description": "A nova CFG inclui seus ajustes e as outras linhas do arquivo importado.",
+      "scratch": "Inclui todas as opções desta tela.",
+      "unchanged": "Os ajustes são iguais aos do arquivo importado.",
+      "setting": "Opção",
+      "before": "Antes",
+      "after": "Depois",
+      "value": "Valor",
+      "missing": "não está no arquivo",
+      "save": "Salvar arquivo novo",
+      "saved": "CFG salva",
+      "savedHint": "{{path}}. Feche o CS2 e copie o arquivo para a pasta cfg do jogo. Depois, abra o CS2 e digite exec {{name}} no console.",
+      "failed": "Não foi possível salvar a CFG"
+    }
+  },
+  "setup": {
+    "viewmodelPresets": {
+      "label": "Posição do viewmodel",
+      "desktop": "Monitor",
+      "classic": "Clássica"
+    },
+    "groups": "Grupos de opções",
+    "group": {
+      "crosshair": "Mira",
+      "viewmodel": "Viewmodel",
+      "radar": "Radar",
+      "hud": "HUD"
+    },
+    "more": "Mais opções",
+    "notInPreview": "Fora da prévia",
+    "restoreDefaults": "Restaurar padrões do jogo",
+    "restoreDefaultsShort": "Padrões",
+    "restoreImported": "Voltar aos valores importados",
+    "restoreImportedShort": "Importados",
+    "valueOf": "{{name}}: valor",
+    "accepts": "Aceita de {{min}} a {{max}}.",
+    "acceptsInteger": "Aceita números inteiros de {{min}} a {{max}}.",
+    "preview": {
+      "fullscreen": "Tela cheia",
+      "exitFullscreen": "Sair da tela cheia",
+      "label": "Prévia do jogo",
+      "screen": "Proporção da prévia",
+      "stretched": "4:3 esticado",
+      "only": "Só na prévia",
+      "scoreboard": "Placar aberto",
+      "yaw": "Direção da câmera",
+      "poor": "FPS e rede ruins",
+      "alive": "vivos",
+      "frameTime": "Máx. {{ms}}ms",
+      "fps": "Méd. {{fps}}FPS",
+      "ping": "{{ms}} ping",
+      "place": "Alvo de explosão A",
+      "magnifier": "Mover ou redimensionar a lupa da mira"
+    },
+    "option": {
+      "cl_crosshairstyle": "Estilo",
+      "cl_crosshaircolor_r": "Vermelho",
+      "cl_crosshaircolor_g": "Verde",
+      "cl_crosshaircolor_b": "Azul",
+      "cl_crosshaircolor_a": "Transparência",
+      "cl_crosshair_drawoutline": "Contorno",
+      "cl_crosshair_thickness": "Espessura",
+      "cl_crosshairdot": "Ponto central",
+      "cl_crosshair_length": "Tamanho",
+      "cl_crosshair_gap": "Espaçamento",
+      "cl_crosshair_t": "Estilo em T",
+      "cl_ironsight_usecrosshaircolor": "Manter cor da mira na luneta",
+      "cl_ironsight_dot_scale": "Tamanho do ponto na luneta",
+      "cl_crosshair_recoil": "Mira acompanha o recuo",
+      "viewmodel_fov": "Campo de visão da arma",
+      "viewmodel_offset_x": "Lados (x)",
+      "viewmodel_offset_y": "Frente e trás (y)",
+      "viewmodel_offset_z": "Altura (z)",
+      "cl_prefer_lefthanded": "Mão esquerda",
+      "cl_hud_radar_scale": "Tamanho do radar",
+      "cl_radar_scale": "Zoom do mapa",
+      "cl_radar_always_centered": "Jogador sempre no centro",
+      "cl_radar_rotate": "Radar gira",
+      "cl_radar_square_with_scoreboard": "Quadrado com o placar aberto",
+      "cl_hud_radar_background_alpha": "Opacidade do fundo do radar",
+      "cl_hud_radar_blur_background": "Desfocar o fundo do radar",
+      "cl_hud_radar_map_additive": "Somar o brilho do mapa ao fundo",
+      "cl_radar_square_always": "Radar sempre quadrado",
+      "cl_radar_scale_dynamic": "Zoom automático do radar",
+      "cl_radar_scale_alternate": "Zoom alternativo do mapa",
+      "cl_showloadout": "Mostrar sempre o inventário",
+      "hud_scaling": "Escala do HUD",
+      "safezonex": "Margem horizontal",
+      "safezoney": "Margem vertical",
+      "cl_hud_color": "Cor do HUD",
+      "cl_hud_telemetry_frametime_show": "Mostrar FPS",
+      "cl_hud_telemetry_ping_show": "Mostrar ping",
+      "cl_teamcounter_playercount_instead_of_avatars": "Número de jogadores no lugar dos avatares",
+      "cl_teammate_colors_show": "Cores dos companheiros",
+      "cl_hud_telemetry_net_misdelivery_show": "Mostrar perda de pacotes",
+      "cl_weapon_selection_rarity_color": "Cores de raridade na seleção de armas"
+    },
+    "style": {
+      "0": "Cruz dinâmica",
+      "1": "Círculo dinâmico",
+      "2": "Cruz dinâmica (legado)",
+      "3": "Círculo estático",
+      "4": "Cruz estática",
+      "5": "Cruz estática (retorno de disparo)",
+      "6": "Apenas ponto",
+      "7": "Quadrante dinâmico",
+      "8": "Quadrado estático",
+      "9": "Quadrante estático"
+    },
+    "outline": {
+      "0": "Sem contorno",
+      "1": "Contorno completo",
+      "2": "Meio contorno"
+    },
+    "hudColor": {
+      "0": "Cor do time",
+      "1": "Branco",
+      "2": "Branco forte",
+      "3": "Azul claro",
+      "4": "Azul",
+      "5": "Roxo",
+      "6": "Vermelho",
+      "7": "Laranja",
+      "8": "Amarelo",
+      "9": "Verde",
+      "10": "Ciano",
+      "11": "Rosa",
+      "12": "Cor de companheiro"
+    },
+    "telemetry": {
+      "0": "Nunca",
+      "1": "Só quando estiver ruim",
+      "2": "Sempre"
+    },
+    "teammateColors": {
+      "0": "Desligadas",
+      "1": "Cores",
+      "2": "Cores e letras"
+    },
+    "wholeOnly": "Use um número inteiro.",
+    "section": {
+      "shape": "Forma",
+      "color": "Cor e contorno",
+      "scope": "Luneta e recuo",
+      "position": "Posição",
+      "view": "Visão",
+      "radarSize": "Tamanho e zoom",
+      "radarBehavior": "Comportamento",
+      "radarBackground": "Fundo",
+      "radarShape": "Formato e zoom",
+      "hudScreen": "Tela",
+      "hudMargins": "Margens",
+      "network": "Desempenho e rede",
+      "team": "Equipe",
+      "other": "Outras"
+    },
+    "color": {
+      "green": "Verde",
+      "yellow": "Amarelo",
+      "cyan": "Ciano",
+      "white": "Branco",
+      "red": "Vermelho",
+      "pink": "Rosa"
+    }
+  }
+}

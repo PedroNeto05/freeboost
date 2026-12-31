@@ -1,0 +1,123 @@
+{
+  "title": "Optimizations",
+  "subtitle": {
+    "withCount": "{{active}} of {{total}} tweaks on."
+  },
+  "search": {
+    "placeholder": "Search",
+    "label": "Search optimizations"
+  },
+  "tabs": {
+    "toggle": "Tweaks",
+    "action": "Tools"
+  },
+  "empty": {
+    "loadFailed": "Couldn't load the optimizations",
+    "noMatch": "No results for “{{query}}”.",
+    "noneInTab": "No optimizations in this tab.",
+    "clearSearch": "Clear search",
+    "noDisabled": "No disabled tweaks"
+  },
+  "sections": {
+    "dualboot": {
+      "label": "Dual boot"
+    },
+    "gaming": {
+      "label": "Gaming"
+    },
+    "performance": {
+      "label": "Performance"
+    },
+    "network": {
+      "label": "Network"
+    },
+    "privacy": {
+      "label": "Privacy"
+    },
+    "appearance": {
+      "label": "Appearance"
+    },
+    "general": {
+      "label": "System"
+    }
+  },
+  "dualBoot": {
+    "found": "{{name}} found.",
+    "foundIn": "{{name}} found on {{locations}}.",
+    "list": "{{items}} and {{last}}"
+  },
+  "hvci": {
+    "pendingRestart": {
+      "faceit": "Memory Integrity (HVCI) is on, but only takes effect after a restart. FACEIT AC requires it: restart your PC before playing.",
+      "vanguard": "Memory Integrity (HVCI) is on, but only takes effect after a restart. Riot Vanguard may require it: restart your PC before playing.",
+      "both": "Memory Integrity (HVCI) is on, but only takes effect after a restart. FACEIT AC requires it, and Riot Vanguard may too: restart your PC before playing."
+    },
+    "off": {
+      "faceit": "Memory Integrity (HVCI) is off, and FACEIT AC requires it. Turn it on in Windows Security › Device security › Core isolation and restart your PC.",
+      "vanguard": "Memory Integrity (HVCI) is off, and Riot Vanguard may require it. Turn it on in Windows Security › Device security › Core isolation and restart your PC.",
+      "both": "Memory Integrity (HVCI) is off. FACEIT AC requires it, and Riot Vanguard may too. Turn it on in Windows Security › Device security › Core isolation and restart your PC."
+    },
+    "openCoreIsolation": "Open Core Isolation",
+    "openFailed": "Couldn't open Windows Security",
+    "toastTitle": "Turn on Memory Integrity in Windows Security",
+    "toastDescription": "Restart your PC after turning it on. Then select Check.",
+    "check": "Check"
+  },
+  "restorePoint": {
+    "creating": "Creating restore point…",
+    "created": "Restore point created",
+    "description": "Before {{name}}",
+    "failed": "Couldn't create the restore point ({{error}}). Nothing was changed — you can turn off this protection in Settings."
+  },
+  "toast": {
+    "failed": "“{{name}}” failed",
+    "turnedOn": "“{{name}}” turned on",
+    "turnedOff": "“{{name}}” turned off",
+    "restartToApply": "Restart your PC to apply the change."
+  },
+  "confirm": {
+    "hvciTitle": "Turn Memory Integrity back on",
+    "enableTitle": "Turn on “{{name}}”?",
+    "runTitle": "Run “{{name}}”?",
+    "systemRepairDuration": "It usually takes 10 to 30 minutes, but can take longer.",
+    "conflictsTitle": "This may affect programs you use",
+    "hvciBody": "Turn on Memory Integrity in Windows Security. Windows checks for incompatible drivers. Then restart your PC.",
+    "dangerousFallback": "This tweak could make your system unstable.",
+    "restorePointNote": "A restore point will be created before applying.",
+    "cautionLabel": "Use with caution.",
+    "conflictsHeading": "This may affect programs you use:",
+    "whenEnabling": "When applying “{{name}}”:",
+    "whenDisabling": "When turning off “{{name}}”:",
+    "openWindowsSecurity": "Open Windows Security",
+    "proceedAnyway": "Continue anyway",
+    "understandEnable": "I understand, turn on",
+    "understandRun": "I understand, run",
+    "enableWithoutPoint": "Turn on without a restore point",
+    "runWithoutPoint": "Run without a restore point"
+  },
+  "row": {
+    "recommended": "Recommended",
+    "whatItDoes": "What “{{name}}” does",
+    "needsRestart": "Restart your PC to apply the change.",
+    "lockedOnThisPc": "Locked on this PC: {{reason}}",
+    "mayAffectHere": "May affect on this PC",
+    "restartRequired": "Restart required",
+    "statusDone": "Done",
+    "statusLocked": "Locked",
+    "alreadyDone": "Already done",
+    "run": "Run",
+    "running": "Running"
+  },
+  "risk": {
+    "dangerous": "Dangerous",
+    "caution": "Use with caution"
+  },
+  "conflicts": {
+    "onEnable": "when turning on",
+    "onDisable": "when turning off",
+    "mayAffect": "May affect: {{names}}"
+  },
+  "filter": {
+    "disabledOnly": "Disabled only"
+  }
+}
