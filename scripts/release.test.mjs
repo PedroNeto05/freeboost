@@ -4,7 +4,15 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { checkConfig, checkSignedVersion, checkTag, checkUpdater, draftAssets, versionNotes } from "./release.mjs";
+import {
+  checkConfig,
+  checkSignedVersion,
+  checkTag,
+  checkUpdater,
+  draftAssets,
+  draftEdit,
+  versionNotes,
+} from "./release.mjs";
 
 const version = "0.1.0";
 const repo = "PedroNeto05/freeboost";
@@ -126,6 +134,13 @@ test("the draft needs all three non-empty uploads", () => {
   assert.throws(() => draftAssets({ ...draft, draft: false }, version), /must be a draft/);
   assert.throws(() => draftAssets({ ...draft, prerelease: true }, version), /must be marked stable/);
   assert.throws(() => draftAssets({ ...draft, tag_name: "v0.1.1" }, version), /draft tag/);
+});
+
+// Regression: editing only the body made GitHub rename the v0.1.0 draft to "untagged-...".
+test("editing the draft notes keeps its tag", () => {
+  const edit = draftEdit(version, "Notes");
+  assert.ok(edit.includes("tag_name=v0.1.0"));
+  assert.ok(edit.includes("body=Notes"));
 });
 
 test("latest.json must describe the shipped NSIS installer and both language sections", () => {

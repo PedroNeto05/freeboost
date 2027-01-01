@@ -106,6 +106,11 @@ export function draftAssets(draft, version) {
   );
 }
 
+// GitHub drops the tag of a draft when an edit leaves it out.
+export function draftEdit(version, body) {
+  return ["--method", "PATCH", "-f", `tag_name=v${version}`, "-f", `body=${body}`];
+}
+
 export function checkUpdater(latest, signature, installer, version, repo, notes) {
   assert.equal(latest.version, version, "latest.json version must match the app version");
   // Tauri prefers the installer-specific key and falls back to the generic one.
@@ -188,7 +193,8 @@ function main() {
   }
 
   const body = releaseBody(notes);
-  const updated = JSON.parse(gh(endpoint, "--method", "PATCH", "-f", `body=${body}`));
+  const updated = JSON.parse(gh(endpoint, ...draftEdit(version, body)));
+  assert.equal(updated.tag_name, `v${version}`, "The draft must keep its tag");
   assert.equal(updated.draft, true, "The release must stay a draft");
   assert.equal(normalized(updated.body), body, "GitHub draft body must contain the two language sections");
   console.log(`Verified draft v${version} and its three release assets.`);
